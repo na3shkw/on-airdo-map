@@ -4,6 +4,7 @@ import type {
   FilterSpecification,
   GeoJSONSource,
   Map as MapLibreMap,
+  PaddingOptions,
   SymbolLayerSpecification,
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
@@ -11,13 +12,25 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { INITIAL_BOUNDS, MAP_LABEL_FONT, MAP_STYLE_URL } from '../config';
 import type { Spot } from '../lib/data';
 
+/** 地図を移動させる指示。ids のスポットがすべて収まるように動く */
+export interface Camera {
+  ids: string[];
+  /** いまの縮尺のまま移動する（地図上のピンを押したとき） */
+  keepZoom?: boolean;
+}
+
 interface Props {
   spots: Spot[];
   selectedId: string | null;
   /** 強調するスポット（エピソードを選んだときなど） */
   highlightIds: string[];
+  camera: Camera | null;
+  /** パネルや検索バーに隠れない範囲を表す余白 */
+  getPadding: () => PaddingOptions;
   onSelect: (id: string | null) => void;
 }
+
+const SPOT_ZOOM = 14; // スポットへ移動するときの縮尺
 
 const COLOR = { pin: '#1971c2', highlight: '#e8590c', selected: '#e03131', label: '#1c3d5a' };
 // 上にあるレイヤーほど先に配置され、クリック判定でも優先される
@@ -146,7 +159,7 @@ function addSpotLayers(map: MapLibreMap) {
   });
 }
 
-export default function MapView({ spots, selectedId, highlightIds, onSelect }: Props) {
+export default function MapView({ spots, selectedId, highlightIds, camera, getPadding, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
@@ -238,6 +251,27 @@ export default function MapView({ spots, selectedId, highlightIds, onSelect }: P
     };
     for (const [layer, filter] of Object.entries(filters)) map.setFilter(layer, filter);
   }, [ready, selectedId, highlightIds]);
+
+  useEffect(() => {
+    if (!ready || !camera) return;
+    const map = mapRef.current!;
+    const points = camera.ids.flatMap((id) => spots.find((spot) => spot.id === id)?.coords ?? []);
+    if (!points.length) return;
+    const lngs = points.map((p) => p.lng);
+    const lats = points.map((p) => p.lat);
+    const zoom = map.getZoom();
+    map.fitBounds(
+      [
+        [Math.min(...lngs), Math.min(...lats)],
+        [Math.max(...lngs), Math.max(...lats)],
+      ],
+      {
+        padding: getPadding(),
+        maxZoom: points.length > 1 ? SPOT_ZOOM : camera.keepZoom ? zoom : Math.max(zoom, SPOT_ZOOM),
+        linear: camera.keepZoom,
+      },
+    );
+  }, [ready, camera, spots]);
 
   return <div ref={container} class="map" />;
 }

@@ -12,3 +12,9 @@ export const INITIAL_BOUNDS: [[number, number], [number, number]] = [
   [139.3, 41.3],
   [145.9, 45.6],
 ];
+
+// 番組のページ（Spotify for Creators）
+export const PODCAST_URL = 'https://podcasters.spotify.com/pod/show/airdo';
+
+// 広い画面（左パネル）と狭い画面（ボトムシート）の境目。src/styles/global.css と合わせること
+export const WIDE = '(min-width: 48rem)';

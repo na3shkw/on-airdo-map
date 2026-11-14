@@ -1,12 +1,22 @@
 :root {
   --gap: 0.75rem;
+  --panel-w: 24rem;
+  --peek: 5.5rem; /* ボトムシートが「少しだけ見える」ときの高さ */
   --surface: #fff;
   --text: #1f2933;
   --text-sub: #52606d;
+  --line: #e4e7eb;
+  --accent: #1971c2;
+  --accent-bg: #e7f5ff;
   --shadow: 0 1px 4px rgb(0 0 0 / 0.3);
   --target-size: 24px;
+  /* 検索バーの上端。ノッチやシステムバーを避ける */
+  --top-inset: max(var(--gap), env(safe-area-inset-top, 0px));
+  /* 検索バーの下端より少し下。パネルの中身とボトムシートはここから始まる */
+  --below-topbar: calc(var(--top-inset) + var(--topbar-h, 6.5rem) + var(--gap));
   color-scheme: light;
   font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  line-height: 1.5;
   color: var(--text);
 }
 
@@ -33,7 +43,78 @@ body {
   overflow-wrap: anywhere;
 }
 
-/* 地図は全画面。スマホのアドレスバーの出入りに追従させるため dvh を使う */
+a {
+  color: var(--accent);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+/* 画面には出さず、スクリーンリーダーには読ませる */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.sub {
+  font-size: 0.8125rem;
+  color: var(--text-sub);
+}
+
+.icon-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  min-inline-size: max(2rem, var(--target-size));
+  min-block-size: max(2rem, var(--target-size));
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text-sub);
+  cursor: pointer;
+}
+
+.icon-button:hover {
+  background: var(--line);
+}
+
+.link-button {
+  min-block-size: var(--target-size);
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--accent);
+  text-align: start;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.button {
+  min-block-size: max(2.25rem, var(--target-size));
+  padding: 0.375rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  font: inherit;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ---- 地図 ---- */
+
+/* 全画面。スマホのアドレスバーの出入りに追従させるため dvh を使う */
 .map {
   position: fixed;
   inset-block-start: 0;
@@ -42,35 +123,10 @@ body {
   block-size: 100dvh;
 }
 
-/* 左上に浮かせる見出し。ノッチやシステムバーを避ける */
-.site-header {
-  position: fixed;
-  z-index: 1;
-  inset-block-start: max(var(--gap), env(safe-area-inset-top, 0px));
-  inset-inline-start: max(var(--gap), env(safe-area-inset-left, 0px));
-  max-inline-size: calc(100% - 2 * var(--gap) - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
-  padding: 0.5rem 0.75rem;
-  border-radius: 0.75rem;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-}
-
-.site-header h1 {
-  margin: 0;
-  font-size: 1rem;
-  line-height: 1.4;
-}
-
-.site-header p {
-  margin: 0;
-  font-size: 0.75rem;
-  line-height: 1.4;
-  color: var(--text-sub);
-}
-
-/* MapLibre のコントロール */
+/* 下端のコントロール（帰属表示・ズーム）は、ボトムシートに隠れないよう上へ逃がす */
 .maplibregl-ctrl-bottom-left,
 .maplibregl-ctrl-bottom-right {
+  inset-block-end: min(var(--sheet-visible, 0px), 55dvh);
   padding-block-end: env(safe-area-inset-bottom, 0px);
 }
 
@@ -85,4 +141,349 @@ body {
 .maplibregl-ctrl-group button {
   inline-size: max(29px, var(--target-size));
   block-size: max(29px, var(--target-size));
+}
+
+/* ---- 左上に浮かせる検索バー ---- */
+
+.topbar {
+  position: fixed;
+  z-index: 3;
+  inset-block-start: var(--top-inset);
+  inset-inline-start: max(var(--gap), env(safe-area-inset-left, 0px));
+  inline-size: min(
+    var(--panel-w) - 2 * var(--gap),
+    100% - 2 * var(--gap) - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)
+  );
+  padding: 0.375rem 0.75rem 0.75rem;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.badge {
+  padding: 0.0625rem 0.5rem;
+  border-radius: 1rem;
+  background: var(--accent-bg);
+  font-size: 0.6875rem;
+  color: #1864ab;
+  white-space: nowrap;
+}
+
+.brand .icon-button {
+  margin-inline-start: auto;
+}
+
+.search {
+  position: relative;
+  display: flex;
+  border: 1px solid #7b8794;
+  border-radius: 0.5rem;
+}
+
+.search input {
+  flex: 1;
+  min-inline-size: 0;
+  min-block-size: max(2.25rem, var(--target-size));
+  padding: 0.25rem 0.75rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: none;
+  /* 16px 未満だと iOS で入力時に画面が拡大される */
+  font: inherit;
+  font-size: 1rem;
+  color: inherit;
+}
+
+.search-list {
+  position: absolute;
+  inset-block-start: calc(100% + 0.375rem);
+  inset-inline: -1px;
+  max-block-size: min(26rem, 100dvh - var(--below-topbar) - var(--gap));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-block: 0.25rem;
+  border-radius: 0.5rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.search-group {
+  padding: 0.5rem 0.75rem 0.125rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-sub);
+}
+
+.search-option {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-block-size: var(--target-size);
+  padding: 0.375rem 0.75rem;
+  cursor: pointer;
+}
+
+.search-option:hover {
+  background: var(--line);
+}
+
+/* キーボードで選択中の候補。色だけでなく左端の線でも示す */
+.search-option[aria-selected='true'] {
+  background: var(--accent-bg);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.search-empty {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  color: var(--text-sub);
+}
+
+/* ---- 詳細パネル（狭い画面：下からのボトムシート） ---- */
+
+/*
+ * .panel は検索バーの下から画面下端までを覆う縦スクロール領域。
+ * 中身は「余白（::before）→ シート」の順に並び、スクロール位置でシートの高さが決まる。
+ *   先頭            … シートが少しだけ見える
+ *   .panel-snap     … 半分
+ *   .panel-sheet    … 全画面（それより先はシートの中身のスクロール）
+ * 領域そのものは pointer-events: none にして、シート以外の場所では地図を操作できるようにする。
+ */
+.panel {
+  position: fixed;
+  z-index: 2;
+  inset: var(--below-topbar) 0 0;
+  overflow-y: auto;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+  scroll-snap-type: y mandatory;
+  pointer-events: none;
+  /* 閉じているあいだは操作も読み上げもされないようにする */
+  visibility: hidden;
+}
+
+.panel[data-open] {
+  visibility: visible;
+}
+
+.panel::before {
+  content: '';
+  display: block;
+  block-size: calc(100% - var(--peek));
+  scroll-snap-align: start;
+}
+
+.panel-snap {
+  position: absolute;
+  inset-block-start: calc(50% - var(--peek));
+  inline-size: 1px;
+  block-size: 1px;
+  scroll-snap-align: start;
+}
+
+.panel-sheet {
+  position: relative;
+  min-block-size: 100%;
+  padding: 0 1rem max(1.5rem, env(safe-area-inset-bottom, 0px));
+  border-radius: 1rem 1rem 0 0;
+  background: var(--surface);
+  box-shadow: 0 -1px 6px rgb(0 0 0 / 0.25);
+  pointer-events: auto;
+  scroll-snap-align: start;
+  translate: 0 100%;
+}
+
+.panel[data-open] .panel-sheet {
+  /* 0 ではなく none。変形が残っているとシートがスナップ位置として扱われない（Chromium で確認） */
+  translate: none;
+}
+
+/* 開閉の動き。動きを減らす設定のときは付けず、すぐに切り替える */
+@media (prefers-reduced-motion: no-preference) {
+  .panel {
+    scroll-behavior: smooth;
+    transition: visibility 0s linear 0.25s;
+  }
+
+  .panel[data-open] {
+    transition-delay: 0s;
+  }
+
+  .panel-sheet {
+    transition: translate 0.25s ease-out;
+  }
+}
+
+/* シートの高さを切り替えるつまみ */
+.panel-handle {
+  display: block;
+  inline-size: 100%;
+  block-size: 1.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.panel-handle::after {
+  content: '';
+  display: block;
+  inline-size: 2.5rem;
+  block-size: 0.25rem;
+  margin-inline: auto;
+  border-radius: 1rem;
+  background: #9aa5b1;
+}
+
+.panel-close {
+  position: absolute;
+  inset-block-start: 1.25rem;
+  inset-inline-end: 0.5rem;
+}
+
+.panel h2 {
+  margin: 0;
+  margin-inline-end: 2.5rem;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+/* 見出しへのフォーカスは読み上げ位置を移すためのもの。操作対象ではないので枠は出さない */
+.panel h2:focus {
+  outline: none;
+}
+
+.panel h3 {
+  margin: 1.25rem 0 0.25rem;
+  font-size: 0.875rem;
+  color: var(--text-sub);
+}
+
+.panel-sub {
+  margin: 0.125rem 0 0;
+  color: var(--text-sub);
+}
+
+.note {
+  margin: 0.5rem 0 0;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+  background: #fff9db;
+  font-size: 0.8125rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding-block: 0.5rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1rem;
+}
+
+/* ---- 詳細パネル（広い画面：左の縦長パネル） ---- */
+
+/* 境目は src/config.ts の WIDE と合わせること */
+@media (min-width: 48rem) {
+  .panel {
+    inset: 0 auto 0 0;
+    inline-size: var(--panel-w);
+    padding-block-start: var(--below-topbar);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+    pointer-events: auto;
+    translate: -100% 0;
+  }
+
+  .panel[data-open] {
+    translate: 0;
+  }
+
+  .panel::before,
+  .panel-snap,
+  .panel-handle {
+    display: none;
+  }
+
+  .panel-sheet {
+    min-block-size: 0;
+    border-radius: 0;
+    box-shadow: none;
+    translate: none;
+  }
+
+  .panel-close {
+    inset-block-start: -0.25rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .panel {
+      transition:
+        translate 0.25s ease-out,
+        visibility 0s linear 0.25s;
+    }
+
+    .panel-sheet {
+      transition: none;
+    }
+  }
+}
+
+/* ---- このサイトについて ---- */
+
+.about {
+  max-inline-size: min(32rem, 100% - 2rem);
+  padding: 1.25rem;
+  border: 0;
+  border-radius: 0.75rem;
+  color: inherit;
+  box-shadow: var(--shadow);
+}
+
+.about::backdrop {
+  background: rgb(0 0 0 / 0.4);
+}
+
+.about h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.about form {
+  display: flex;
+  justify-content: end;
 }
