@@ -2,7 +2,6 @@
 import spotsJson from '../../data/spots.json';
 import othersJson from '../../data/others.json';
 import episodesJson from '../../data/episodes.json';
-import coordsJson from '../../data/coords.json';
 
 export interface Coords {
   lat: number;
@@ -53,12 +52,10 @@ const episodes = episodesJson.filter((ep): ep is Episode => ep.number !== null);
 const episodesOf = (id: string, key: 'spotIds' | 'otherIds') =>
   episodes.filter((ep) => ep[key].includes(id)).map((ep) => ep.number);
 
-const coords: Record<string, Coords> = coordsJson;
-
 const spots = spotsJson
   .map(({ rss, ...spot }) => ({
     ...spot,
-    coords: coords[spot.id] ?? null,
+    coords: spot.coords as Coords | null,
     episodes: episodesOf(spot.id, 'spotIds'),
   }))
   .sort((a, b) => b.episodes.length - a.episodes.length || (b.episodes[0] ?? 0) - (a.episodes[0] ?? 0))

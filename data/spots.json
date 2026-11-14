@@ -4,6 +4,11 @@
     "name": "道の駅はなやか小清水",
     "region": "小清水町",
     "url": "https://www.town.koshimizu.hokkaido.jp/hanayaka/",
+    "coords": {
+      "lat": 43.85677,
+      "lng": 144.49912,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅「はなやか小清水」",
@@ -15,6 +20,11 @@
     "name": "小清水町ビジターセンター",
     "region": "小清水町",
     "url": "https://koshimizu-kanko.com/visitor/",
+    "coords": {
+      "lat": 43.87057,
+      "lng": 144.45418,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "鳥と旅するまち「小清水町ビジターセンター」"
@@ -25,6 +35,11 @@
     "name": "濤沸湖",
     "region": "小清水町",
     "url": "https://www.town.koshimizu.hokkaido.jp/sightseeing/detail/00007017.html",
+    "coords": {
+      "lat": 43.87864,
+      "lng": 144.43527,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ラムサール条約にも登録されている湖「濤沸湖」"
@@ -35,6 +50,11 @@
     "name": "足寄動物化石博物館",
     "region": "足寄町",
     "url": "http://www.museum.ashoro.hokkaido.jp/",
+    "coords": {
+      "lat": 43.23746,
+      "lng": 143.51671,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "足寄動物化石博物館（足寄町）",
@@ -46,6 +66,11 @@
     "name": "あしょろ銀河ホール21",
     "region": "足寄町",
     "url": "https://www.town.ashoro.hokkaido.jp/kanko/spot/spot-21.html",
+    "coords": {
+      "lat": 43.22256,
+      "lng": 143.51281,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "あしょろ銀河ホール21（足寄町）"
@@ -56,6 +81,11 @@
     "name": "野中温泉",
     "region": "足寄町",
     "url": "https://g.co/kgs/nTtJ5E3",
+    "coords": {
+      "lat": 43.22691,
+      "lng": 143.5187,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "野中温泉（足寄町・Google Map）"
@@ -66,6 +96,11 @@
     "name": "とかち帯広空港",
     "region": "帯広市",
     "url": "https://obihiro-airport.com/",
+    "coords": {
+      "lat": 42.94733,
+      "lng": 143.16375,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "とかち帯広空港（帯広市）",
@@ -77,6 +112,11 @@
     "name": "支笏湖",
     "region": "千歳市",
     "url": "https://lake-shikotsu.jp/",
+    "coords": {
+      "lat": 42.83793,
+      "lng": 141.67914,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "支笏湖（千歳市）",
@@ -88,6 +128,11 @@
     "name": "支笏湖温泉",
     "region": "千歳市",
     "url": "https://lake-shikotsu.jp/enjoy/enjoy03.html",
+    "coords": {
+      "lat": 42.81044,
+      "lng": 141.62469,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "支笏湖温泉（千歳市）"
@@ -98,6 +143,11 @@
     "name": "登別温泉",
     "region": "登別市",
     "url": "https://maps.app.goo.gl/6YT9KEYk2quwiS6Y7",
+    "coords": {
+      "lat": 42.3831,
+      "lng": 141.11378,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "登別温泉（登別市）"
@@ -108,6 +158,11 @@
     "name": "登別温泉の天然足湯",
     "region": "登別市",
     "url": "https://noboribetsu-spa.jp/spot/spot0068/",
+    "coords": {
+      "lat": 42.4042,
+      "lng": 141.13689,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "登別温泉の天然足湯（登別市）"
@@ -118,6 +173,11 @@
     "name": "登別クマ牧場",
     "region": "登別市",
     "url": "https://bearpark.jp/",
+    "coords": {
+      "lat": 42.40519,
+      "lng": 141.14849,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "登別クマ牧場（登別市）"
@@ -128,6 +188,11 @@
     "name": "第一滝本館",
     "region": "登別市",
     "url": "https://takimotokan.co.jp/ja/",
+    "coords": {
+      "lat": 42.39774,
+      "lng": 141.14463,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "第一滝本館（登別市）",
@@ -139,6 +204,11 @@
     "name": "登別地獄谷",
     "region": "登別市",
     "url": "https://noboribetsu-spa.jp/spot/spot0034/",
+    "coords": {
+      "lat": 42.44039,
+      "lng": 141.10075,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "登別地獄谷（登別市）"
@@ -149,6 +219,11 @@
     "name": "登別ゲートウェイセンター",
     "region": "登別市",
     "url": "https://gwc.noboribetsu.co.jp/",
+    "coords": {
+      "lat": 42.40437,
+      "lng": 141.1271,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "登別ゲートウェイセンター（登別市）"
@@ -159,6 +234,11 @@
     "name": "ウポポイ（民族共生象徴空間）",
     "region": "白老町",
     "url": "https://ainu-upopoy.jp/",
+    "coords": {
+      "lat": 42.52452,
+      "lng": 141.32626,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "アイヌ国立博物館 ウポポイ（白老町）",
@@ -170,6 +250,7 @@
     "name": "育成牧場展望台",
     "region": "八雲町",
     "url": "https://www.visit-hokkaido.jp/spot/detail_11182.html",
+    "coords": null,
     "categories": [],
     "rss": [
       "育成牧場展望台（八雲町）"
@@ -180,6 +261,11 @@
     "name": "国稀酒造",
     "region": "増毛町",
     "url": "https://www.kunimare.co.jp/",
+    "coords": {
+      "lat": 43.86908,
+      "lng": 141.50798,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "国稀酒造（増毛町）"
@@ -190,6 +276,7 @@
     "name": "小林酒造",
     "region": "栗山町",
     "url": "http://www.kitanonishiki.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "小林酒造（栗山町）"
@@ -200,6 +287,11 @@
     "name": "道の駅おとふけ なつぞらのふる里",
     "region": "音更町",
     "url": "https://michinoeki-otofuke.jp/",
+    "coords": {
+      "lat": 43.00739,
+      "lng": 143.22103,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅おとふけ なつぞらのふる里（音更町）"
@@ -210,6 +302,11 @@
     "name": "豚丼のぶたはげ",
     "region": "帯広市",
     "url": "https://www.butahage.com/",
+    "coords": {
+      "lat": 42.95366,
+      "lng": 143.19817,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "豚丼のぶたはげ（帯広市）"
@@ -220,6 +317,7 @@
     "name": "秦食堂のカレーそば",
     "region": "陸別町",
     "url": "https://tokachibare.jp/post_spot/post_spot-2601/",
+    "coords": null,
     "categories": [],
     "rss": [
       "秦食堂さんのカレーそば（陸別町）"
@@ -230,6 +328,11 @@
     "name": "ワールドブックカフェ",
     "region": "札幌市",
     "url": "https://g.co/kgs/vy4NVS2",
+    "coords": {
+      "lat": 43.03747,
+      "lng": 141.32189,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ワールドブックカフェ（札幌市）"
@@ -240,6 +343,11 @@
     "name": "FAbULOUS",
     "region": "札幌市",
     "url": "https://g.co/kgs/RB9Nkfg",
+    "coords": {
+      "lat": 43.06138,
+      "lng": 141.34111,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "FAbULOUS（札幌市）"
@@ -250,6 +358,11 @@
     "name": "カフェ倫敦館",
     "region": "札幌市",
     "url": "https://g.co/kgs/7pcUW5Z",
+    "coords": {
+      "lat": 43.07855,
+      "lng": 141.3395,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "カフェ倫敦館（札幌市）"
@@ -260,6 +373,11 @@
     "name": "パーラートモミ",
     "region": "札幌市",
     "url": "https://g.co/kgs/nyiR6c1",
+    "coords": {
+      "lat": 43.06058,
+      "lng": 141.31636,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "パーラートモミ（札幌市）"
@@ -270,6 +388,7 @@
     "name": "カシオペアの丘（嶺泊駐車場公園）",
     "region": null,
     "url": "https://g.co/kgs/1GA2DJq",
+    "coords": null,
     "categories": [],
     "rss": [
       "カシオペアの丘（嶺泊駐車場公園）"
@@ -280,6 +399,7 @@
     "name": "知床峠",
     "region": null,
     "url": "https://maps.app.goo.gl/bu3PELL2aosFfz2L9",
+    "coords": null,
     "categories": [],
     "rss": [
       "知床峠"
@@ -290,6 +410,11 @@
     "name": "丘のまち郷土学館 美宙",
     "region": "美瑛町",
     "url": "https://g.co/kgs/mFwUqCA",
+    "coords": {
+      "lat": 43.61568,
+      "lng": 142.45465,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "丘のまち郷土学館 美宙（美瑛町）"
@@ -300,6 +425,7 @@
     "name": "メロディロード",
     "region": "標津町",
     "url": "https://www.shibetsutown.jp/shokai/about/melody_road/",
+    "coords": null,
     "categories": [],
     "rss": [
       "メロディロード（標津町）"
@@ -310,6 +436,11 @@
     "name": "野付半島",
     "region": "別海町",
     "url": "https://maps.app.goo.gl/4Vx3So3bW7S12Qk7A",
+    "coords": {
+      "lat": 43.41647,
+      "lng": 145.1582,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "野付半島（別海町）"
@@ -320,6 +451,11 @@
     "name": "新千歳空港",
     "region": "千歳市",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/",
+    "coords": {
+      "lat": 42.83227,
+      "lng": 141.61442,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "新千歳空港（千歳市）"
@@ -330,6 +466,11 @@
     "name": "霧多布岬",
     "region": "浜中町",
     "url": "http://www.kiritappu.jp/spot/",
+    "coords": {
+      "lat": 43.07159,
+      "lng": 145.14167,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "霧多布岬（厚岸郡浜中町）",
@@ -341,6 +482,7 @@
     "name": "女満別空港",
     "region": "大空町",
     "url": "https://www.hokkaido-airports.com/ja/memanbetsu/",
+    "coords": null,
     "categories": [],
     "rss": [
       "女満別空港（大空町）"
@@ -351,6 +493,11 @@
     "name": "オホーツク流氷館",
     "region": "網走市",
     "url": "https://www.ryuhyokan.com/",
+    "coords": {
+      "lat": 44.03746,
+      "lng": 144.25354,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "オホーツク流氷館（網走市）",
@@ -363,6 +510,11 @@
     "name": "網走流氷観光砕氷船おーろら",
     "region": "網走市",
     "url": "https://www.ms-aurora.com/abashiri/",
+    "coords": {
+      "lat": 43.99267,
+      "lng": 144.25679,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "網走流氷観光砕氷船おーろら（網走市）"
@@ -373,6 +525,11 @@
     "name": "酒菜亭 喜八",
     "region": "網走市",
     "url": "https://g.co/kgs/6kqgtHo",
+    "coords": {
+      "lat": 44.01654,
+      "lng": 144.24333,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "酒菜亭 喜八（網走市）"
@@ -383,6 +540,11 @@
     "name": "ジアス ルーク＆タリー",
     "region": "新千歳空港",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/132/",
+    "coords": {
+      "lat": 42.77558,
+      "lng": 141.69315,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ジアス ルーク＆タリー（新千歳空港）"
@@ -393,6 +555,11 @@
     "name": "北方民族博物館",
     "region": "網走市",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/132/",
+    "coords": {
+      "lat": 44.02184,
+      "lng": 144.24123,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "北方民族博物館（網走市）"
@@ -403,6 +570,11 @@
     "name": "霧多布湿原センター",
     "region": "浜中町",
     "url": "https://www.kiritappu.or.jp/center/",
+    "coords": {
+      "lat": 43.10383,
+      "lng": 145.16661,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "霧多布湿原センター（浜中町）"
@@ -413,6 +585,11 @@
     "name": "パン屋「粉の実」",
     "region": "浜中町",
     "url": "https://g.co/kgs/PLEuRwm",
+    "coords": {
+      "lat": 43.07317,
+      "lng": 145.16302,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "パン屋「粉の実」（浜中町）"
@@ -423,6 +600,7 @@
     "name": "パン屋「きみかげ」",
     "region": "石狩市",
     "url": "https://g.co/kgs/UX431xX",
+    "coords": null,
     "categories": [],
     "rss": [
       "パン屋「きみかげ」（石狩市）"
@@ -433,6 +611,11 @@
     "name": "パン屋「マルコーブ」",
     "region": "白老町",
     "url": "https://g.co/kgs/kYRxBRE",
+    "coords": {
+      "lat": 42.54295,
+      "lng": 141.35846,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "パン屋「マルコーブ」（白老町）"
@@ -443,6 +626,11 @@
     "name": "道の駅 知床・らうす",
     "region": "羅臼町",
     "url": "https://hokkaido-michinoeki.jp/michinoeki/2217/",
+    "coords": {
+      "lat": 44.00621,
+      "lng": 145.18838,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅知床・らうす（羅臼町）",
@@ -454,6 +642,11 @@
     "name": "セセキの滝",
     "region": "羅臼町",
     "url": "https://kanko.rausu-town.jp/spots/view/2",
+    "coords": {
+      "lat": 44.00683,
+      "lng": 145.22951,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "セセキの滝（羅臼町）"
@@ -464,6 +657,7 @@
     "name": "利尻島",
     "region": "利尻町・利尻富士町",
     "url": "https://www.rishiri-plus.jp/",
+    "coords": null,
     "categories": [],
     "rss": [
       "利尻(りしり)島（利尻町＆利尻富士町）"
@@ -474,6 +668,7 @@
     "name": "礼文島",
     "region": "礼文町",
     "url": "https://www.rebun-island.jp/",
+    "coords": null,
     "categories": [],
     "rss": [
       "礼文(れぶん)島（礼文町）",
@@ -485,6 +680,11 @@
     "name": "天売島",
     "region": "羽幌町",
     "url": "https://www.teuri.jp/",
+    "coords": {
+      "lat": 44.3638,
+      "lng": 141.71825,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "天売(てうり)島（羽幌町）"
@@ -495,6 +695,11 @@
     "name": "焼尻島",
     "region": "羽幌町",
     "url": "https://teuri-yagishiri.jp/yagishiri.html",
+    "coords": {
+      "lat": 44.37854,
+      "lng": 141.72706,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "焼尻(やぎしり)島（羽幌町）",
@@ -506,6 +711,11 @@
     "name": "ラッキーピエロ",
     "region": "函館市",
     "url": "https://luckypierrot.jp/",
+    "coords": {
+      "lat": 41.74615,
+      "lng": 140.73366,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "函館ラッキーピエロ（函館市）",
@@ -517,6 +727,11 @@
     "name": "洞爺湖",
     "region": "洞爺湖町",
     "url": "http://www.town.toyako.hokkaido.jp/tourism/",
+    "coords": {
+      "lat": 42.59174,
+      "lng": 140.81663,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "洞爺湖（洞爺湖町：とうやこちょう）"
@@ -527,6 +742,7 @@
     "name": "昭和新山",
     "region": "壮瞥町",
     "url": "https://sobetsu-kanko.com/spot/showashinzan",
+    "coords": null,
     "categories": [],
     "rss": [
       "昭和新山（壮瞥町：そうべつちょう）"
@@ -537,6 +753,7 @@
     "name": "昭和新山クマ牧場",
     "region": "壮瞥町",
     "url": "https://kumakuma.co.jp/",
+    "coords": null,
     "categories": [],
     "rss": [
       "昭和新山クマ牧場（壮瞥町）"
@@ -547,6 +764,11 @@
     "name": "ラムヤート",
     "region": "洞爺湖町",
     "url": "https://fromtoya.shop-pro.jp/?mode=cate&cbid=2595359&csid=0",
+    "coords": {
+      "lat": 42.55063,
+      "lng": 140.82784,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ラムヤート（洞爺湖町）"
@@ -557,6 +779,11 @@
     "name": "洞爺水の駅",
     "region": "洞爺湖町",
     "url": "https://www.touyanet.com/",
+    "coords": {
+      "lat": 42.56261,
+      "lng": 140.79416,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "洞爺水の駅（洞爺湖町）"
@@ -567,6 +794,11 @@
     "name": "洞爺湖温泉",
     "region": "洞爺湖町",
     "url": "https://www.laketoya.com/",
+    "coords": {
+      "lat": 42.53888,
+      "lng": 140.81527,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "洞爺湖温泉（洞爺湖町）"
@@ -577,6 +809,11 @@
     "name": "Route148-西の町いこいの駅-",
     "region": "札幌市",
     "url": "https://route148.ishiya.co.jp/",
+    "coords": {
+      "lat": 43.06892,
+      "lng": 141.36937,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "Route148-西の町いこいの駅-（札幌市）"
@@ -587,6 +824,11 @@
     "name": "白い恋人パーク",
     "region": "札幌市",
     "url": "https://www.shiroikoibitopark.jp/",
+    "coords": {
+      "lat": 43.05939,
+      "lng": 141.33356,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "白い恋人パーク（札幌市）"
@@ -597,6 +839,11 @@
     "name": "Sanzenri",
     "region": "上士幌町",
     "url": "https://www.kamishihoro.jp/place/00000254",
+    "coords": {
+      "lat": 43.24454,
+      "lng": 143.25565,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "Sanzenri（上士幌町）"
@@ -607,6 +854,7 @@
     "name": "三国峠",
     "region": "上士幌町・士幌町",
     "url": "https://www.kamishihoro.jp/page/00000140",
+    "coords": null,
     "categories": [],
     "rss": [
       "三国峠（上士幌町・士幌町）"
@@ -617,6 +865,11 @@
     "name": "三国峠Cafe",
     "region": "上士幌町",
     "url": "https://kamishihoro.info/sg_detail.php?id=5",
+    "coords": {
+      "lat": 43.21191,
+      "lng": 143.31644,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "三国峠Cafe（上士幌町）"
@@ -627,6 +880,11 @@
     "name": "函館空港",
     "region": "函館市",
     "url": "https://www.hokkaido-airports.com/ja/hakodate/",
+    "coords": {
+      "lat": 41.75103,
+      "lng": 140.7155,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "函館空港（函館市）"
@@ -637,6 +895,11 @@
     "name": "アンジェリックヴォヤージュ",
     "region": "函館市",
     "url": "https://www.angeliquevoyage.com/",
+    "coords": {
+      "lat": 41.74616,
+      "lng": 140.70197,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "アンジェリックヴォヤージュ（函館市）"
@@ -647,6 +910,11 @@
     "name": "五稜郭公園",
     "region": "函館市",
     "url": "https://www.hakobura.jp/spots/355",
+    "coords": {
+      "lat": 41.77274,
+      "lng": 140.74887,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "五稜郭公園（函館市）"
@@ -657,6 +925,11 @@
     "name": "函館公園こどものくに",
     "region": "函館市",
     "url": "https://kodomonokuni.sakuraweb.com/",
+    "coords": {
+      "lat": 41.75334,
+      "lng": 140.77006,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "函館公園こどものくに（函館市）"
@@ -667,6 +940,11 @@
     "name": "倶多楽湖",
     "region": "白老町",
     "url": "https://shiraoi.net/see/kuttaralake/",
+    "coords": {
+      "lat": 42.55778,
+      "lng": 141.36073,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "倶多楽湖（白老町）"
@@ -677,6 +955,11 @@
     "name": "親水公園",
     "region": "白老町",
     "url": "https://g.co/kgs/Nmw28Pr",
+    "coords": {
+      "lat": 42.55898,
+      "lng": 141.35528,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "親水公園（白老町）"
@@ -687,6 +970,11 @@
     "name": "ナチュの森",
     "region": "白老町",
     "url": "https://nachunomori.jp/",
+    "coords": {
+      "lat": 42.57548,
+      "lng": 141.37166,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ナチュの森（白老町）"
@@ -697,6 +985,11 @@
     "name": "マザーズプラス",
     "region": "白老町",
     "url": "https://www.mothers-egg.com/",
+    "coords": {
+      "lat": 42.56423,
+      "lng": 141.3632,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "マザーズプラス（白老町）"
@@ -707,6 +1000,11 @@
     "name": "ピリカレラホテル",
     "region": "白老町",
     "url": "http://www.pirikarera.com/",
+    "coords": {
+      "lat": 42.5274,
+      "lng": 141.35479,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ピリカレラホテル（白老町）"
@@ -717,6 +1015,11 @@
     "name": "星野リゾート 界 ポロト",
     "region": "白老町",
     "url": "https://hoshinoresorts.com/ja/hotels/kaiporoto/",
+    "coords": {
+      "lat": 42.53227,
+      "lng": 141.38506,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "星野リゾート 界 ポロト（白老町）"
@@ -727,6 +1030,11 @@
     "name": "ポロト湖",
     "region": "白老町",
     "url": "https://shiraoi.net/see/porotolake/",
+    "coords": {
+      "lat": 42.54099,
+      "lng": 141.3278,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ポロト湖 （白老町）"
@@ -737,6 +1045,11 @@
     "name": "北海道ホテル",
     "region": "帯広市",
     "url": "https://www.hokkaidohotel.co.jp/",
+    "coords": {
+      "lat": 42.89734,
+      "lng": 143.20032,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "北海道ホテル（帯広市）"
@@ -747,6 +1060,11 @@
     "name": "カレーショップインデアン",
     "region": "帯広市",
     "url": "http://www.fujimori-kk.co.jp/indian/",
+    "coords": {
+      "lat": 42.93115,
+      "lng": 143.20575,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "カレーショップインデアン（帯広市）"
@@ -757,6 +1075,11 @@
     "name": "クランベリーのスイートポテト",
     "region": "帯広市",
     "url": "https://www.cranberry.jp/about/",
+    "coords": {
+      "lat": 42.915,
+      "lng": 143.18992,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "クランベリーのスイートポテト（帯広市）"
@@ -767,6 +1090,11 @@
     "name": "柳月スイートピア・ガーデン",
     "region": "音更町",
     "url": "https://www.ryugetsu.co.jp/sweetpia",
+    "coords": {
+      "lat": 42.98035,
+      "lng": 143.17103,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "柳月スイートピア・ガーデン（帯広市）",
@@ -779,6 +1107,11 @@
     "name": "ナイタイテラス",
     "region": "帯広市",
     "url": "https://karch.jp/naitai.php",
+    "coords": {
+      "lat": 42.89907,
+      "lng": 143.20194,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ナイタイテラス（帯広市）"
@@ -789,6 +1122,7 @@
     "name": "多和平展望台",
     "region": "標茶町",
     "url": "https://hokkaido.shibecha.jp/tawadaira",
+    "coords": null,
     "categories": [],
     "rss": [
       "多和平展望台（標茶町）"
@@ -799,6 +1133,11 @@
     "name": "マリーさんの木",
     "region": "紋別市",
     "url": "https://www.instagram.com/explore/locations/300991808/marisanno-mu-chi-cha/",
+    "coords": {
+      "lat": 44.37412,
+      "lng": 143.33178,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "マリーさんの木（紋別市）"
@@ -809,6 +1148,11 @@
     "name": "カニの爪オブジェ",
     "region": "紋別市",
     "url": "https://mombetsu.furusato-direct.jp/spot/37/",
+    "coords": {
+      "lat": 44.35543,
+      "lng": 143.31416,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "カニの爪オブジェ（紋別市）"
@@ -819,6 +1163,11 @@
     "name": "オホーツクとっかりセンター",
     "region": "紋別市",
     "url": "https://www.instagram.com/tokkaricenter_official/",
+    "coords": {
+      "lat": 44.34115,
+      "lng": 143.32214,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "オホーツクとっかりセンター（紋別市）"
@@ -829,6 +1178,11 @@
     "name": "北海道大学植物園",
     "region": "札幌市",
     "url": "https://www.hokudai.ac.jp/fsc/bg/",
+    "coords": {
+      "lat": 43.04698,
+      "lng": 141.39349,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "北海道大学植物園（札幌市）"
@@ -839,6 +1193,11 @@
     "name": "AOAO SAPPORO",
     "region": "札幌市",
     "url": "https://aoao-sapporo.blue/",
+    "coords": {
+      "lat": 43.03831,
+      "lng": 141.33316,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "AOAO SAPPORO（札幌市）"
@@ -849,6 +1208,11 @@
     "name": "遠藤水産",
     "region": "増毛町",
     "url": "https://www.marukoendh.com/",
+    "coords": {
+      "lat": 43.88248,
+      "lng": 141.50045,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "遠藤水産（増毛町）"
@@ -859,6 +1223,11 @@
     "name": "甘エビファクトリー",
     "region": "羽幌町",
     "url": "https://amaebi.life/factory/",
+    "coords": {
+      "lat": 44.38079,
+      "lng": 141.73122,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "甘エビファクトリー（羽幌町）"
@@ -869,6 +1238,11 @@
     "name": "渋谷水産直売所・北のにしん屋さん",
     "region": "羽幌町",
     "url": "https://haboro.tv/gourmet/1978.html",
+    "coords": {
+      "lat": 44.3377,
+      "lng": 141.71175,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "渋谷水産直売所・北のにしん屋さん（羽幌町）"
@@ -879,6 +1253,11 @@
     "name": "長田鮮魚店",
     "region": "留萌市",
     "url": "https://nagatasengyoten.main.jp/",
+    "coords": {
+      "lat": 43.96891,
+      "lng": 141.65675,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "長田鮮魚店（留萌市）"
@@ -889,6 +1268,11 @@
     "name": "さくらの滝",
     "region": "清里町",
     "url": "https://www.kiyosatokankou.com/sakuranotaki.html",
+    "coords": {
+      "lat": 43.83965,
+      "lng": 144.5698,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "さくらの滝（清里町）"
@@ -899,6 +1283,11 @@
     "name": "道の駅パパスランド",
     "region": "清里町",
     "url": "https://papasland-satturu.com/",
+    "coords": {
+      "lat": 43.81982,
+      "lng": 144.61748,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅パパスランド（清里町）"
@@ -909,6 +1298,11 @@
     "name": "硫黄山",
     "region": "弟子屈町",
     "url": "https://www.kawayu-eco-museum.com/mtiwo/",
+    "coords": {
+      "lat": 43.48552,
+      "lng": 144.4652,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "硫黄山（弟子屈町）"
@@ -919,6 +1313,11 @@
     "name": "川湯温泉",
     "region": "弟子屈町",
     "url": "https://www.kawayu-onsen.com/",
+    "coords": {
+      "lat": 43.46251,
+      "lng": 144.48078,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "川湯温泉（弟子屈町）",
@@ -930,6 +1329,11 @@
     "name": "ジョブキタ北八劇場",
     "region": "札幌市",
     "url": "https://kita8theater.com/",
+    "coords": {
+      "lat": 43.08456,
+      "lng": 141.32264,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ジョブキタ北八劇場（札幌市）"
@@ -940,6 +1344,11 @@
     "name": "函館朝市のかにまん",
     "region": "函館市",
     "url": "http://www.asaichi.jp/shopping/kaniman.htm",
+    "coords": {
+      "lat": 41.74757,
+      "lng": 140.76828,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "函館朝市のかにまん（函館市）"
@@ -950,6 +1359,11 @@
     "name": "ファミリー居酒屋河庄",
     "region": "白老町",
     "url": "https://shiraoi.net/gourmet/kawashoizakaya/",
+    "coords": {
+      "lat": 42.56575,
+      "lng": 141.35699,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ファミリー居酒屋河庄（白老町）"
@@ -960,6 +1374,11 @@
     "name": "おたる水族館",
     "region": "小樽市",
     "url": "https://otaru-aq.jp/",
+    "coords": {
+      "lat": 43.16853,
+      "lng": 140.96946,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "おたる水族館（小樽市）"
@@ -970,6 +1389,11 @@
     "name": "おたる水族館 ペン太のおみやげや",
     "region": "小樽市",
     "url": "https://otaruaq.stores.jp/",
+    "coords": {
+      "lat": 43.21451,
+      "lng": 140.96856,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "おたる水族館 ペン太のおみやげや"
@@ -980,6 +1404,11 @@
     "name": "かま栄",
     "region": "小樽市",
     "url": "https://kamaei.co.jp/",
+    "coords": {
+      "lat": 43.19998,
+      "lng": 140.99943,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "かま栄（小樽市）"
@@ -990,6 +1419,11 @@
     "name": "小樽運河",
     "region": "小樽市",
     "url": "https://otaru.gr.jp/shop/otarucanal",
+    "coords": {
+      "lat": 43.219,
+      "lng": 141.02312,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "小樽運河（小樽市）"
@@ -1000,6 +1434,11 @@
     "name": "羊ヶ丘展望台",
     "region": "札幌市",
     "url": "https://www.hitsujigaoka.jp/",
+    "coords": {
+      "lat": 43.06321,
+      "lng": 141.32398,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "羊ヶ丘展望台（札幌市）",
@@ -1011,6 +1450,11 @@
     "name": "日晴堂",
     "region": "札幌市",
     "url": "https://www.hibarido.jp/",
+    "coords": {
+      "lat": 43.05249,
+      "lng": 141.32428,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "日晴堂(札幌)"
@@ -1021,6 +1465,11 @@
     "name": "パフェ佐藤",
     "region": "札幌市",
     "url": "https://www.instagram.com/honten_pf_sato_do/?hl=ja",
+    "coords": {
+      "lat": 43.07982,
+      "lng": 141.38259,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "パフェ佐藤(札幌)"
@@ -1031,6 +1480,11 @@
     "name": "札幌もいわ山ロープウェイ",
     "region": "札幌市",
     "url": "https://mt-moiwa.jp/",
+    "coords": {
+      "lat": 43.08845,
+      "lng": 141.3139,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "札幌もいわ山ロープウェイ(札幌)",
@@ -1042,6 +1496,11 @@
     "name": "BURGER INDUSTRY",
     "region": "札幌市",
     "url": "https://www.instagram.com/burgerindustrymaruyama/",
+    "coords": {
+      "lat": 43.0885,
+      "lng": 141.31415,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "BURGER INDUSTRY(札幌)"
@@ -1052,6 +1511,7 @@
     "name": "梅屋菓子店のみそまんじゅう",
     "region": "留寿都村",
     "url": "https://share.google/IJ6zCDRFzc6lXRKj9",
+    "coords": null,
     "categories": [],
     "rss": [
       "梅屋菓子店のみそまんじゅう（留寿都村）"
@@ -1062,6 +1522,11 @@
     "name": "菓子工房モンパリのげんこつパイ",
     "region": "室蘭市",
     "url": "https://kashikoubou-monparis.com/",
+    "coords": {
+      "lat": 42.33843,
+      "lng": 141.00441,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "菓子工房モンパリのげんこつパイ（室蘭市）"
@@ -1072,6 +1537,11 @@
     "name": "グランマの、ノンシュガーチョコレート",
     "region": "白老町",
     "url": "https://green-owl-hokkaido.com/ ",
+    "coords": {
+      "lat": 42.55801,
+      "lng": 141.38227,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "グランマの、ノンシュガーチョコレート（白老町）"
@@ -1082,6 +1552,11 @@
     "name": "のぼりべつ酪農館の、のぼりべつ牛乳プリン",
     "region": "登別市",
     "url": "https://www.rakunoukan.com/icecreem-pudding/milk-pudding.html ",
+    "coords": {
+      "lat": 42.42898,
+      "lng": 141.13631,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "のぼりべつ酪農館の、のぼりべつ牛乳プリン（登別市）"
@@ -1092,6 +1567,11 @@
     "name": "ほがじゃの、ほがじゃ",
     "region": "小清水町",
     "url": "https://www.hogaja.com/ ",
+    "coords": {
+      "lat": 43.82961,
+      "lng": 144.48579,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ほがじゃの、ほがじゃ（小清水町）"
@@ -1102,6 +1582,11 @@
     "name": "金作屋本店の「こぶし」",
     "region": "岩見沢市",
     "url": "https://iwamizawa-kankou.jp/facility_post/725/",
+    "coords": {
+      "lat": 43.18636,
+      "lng": 141.77368,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "金作屋本店の、こぶし（岩見沢市）",
@@ -1114,6 +1599,11 @@
     "name": "コープはまなかの「ヨンゼロソフト」",
     "region": "浜中町",
     "url": "https://www.ja-hamanaka.or.jp/wp/archives/1928",
+    "coords": {
+      "lat": 43.09436,
+      "lng": 145.13073,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "コープはまなかの「ヨンゼロソフト」（浜中町）"
@@ -1124,6 +1614,11 @@
     "name": "ベジポタラーメンJill",
     "region": "千歳市",
     "url": "https://share.google/E59oLGxUAamvBG33I",
+    "coords": {
+      "lat": 42.80313,
+      "lng": 141.6482,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ベジポタラーメンJill（千歳市）"
@@ -1134,6 +1629,11 @@
     "name": "らーめん泰我",
     "region": "千歳市",
     "url": "https://share.google/4ep7vVJnVXEeP8lcq",
+    "coords": {
+      "lat": 42.84567,
+      "lng": 141.64459,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "らーめん泰我（千歳市）"
@@ -1144,6 +1644,11 @@
     "name": "IORI",
     "region": "千歳市",
     "url": "https://share.google/8ZxrZHq9jnKowia2Q",
+    "coords": {
+      "lat": 42.79991,
+      "lng": 141.66059,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "IORI（千歳市）"
@@ -1154,6 +1659,11 @@
     "name": "柳ばし",
     "region": "千歳市",
     "url": "https://share.google/fGfEfHWLhWOGzgOoI",
+    "coords": {
+      "lat": 42.80466,
+      "lng": 141.62058,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "柳ばし（千歳市）"
@@ -1164,6 +1674,11 @@
     "name": "ドレモルタオ",
     "region": "千歳市",
     "url": "https://share.google/RHdzWHoxV8bxAC9cM",
+    "coords": {
+      "lat": 42.83734,
+      "lng": 141.66548,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ドレモルタオ（千歳市）"
@@ -1174,6 +1689,11 @@
     "name": "クレープ＆カフェ ヴァーチュ",
     "region": "千歳市",
     "url": "https://share.google/fAlF1sPGKuV2nFuht",
+    "coords": {
+      "lat": 42.81264,
+      "lng": 141.66263,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "クレープ＆カフェ ヴァーチュ（千歳市）"
@@ -1184,6 +1704,11 @@
     "name": "道の駅「サーモンパーク千歳」",
     "region": "千歳市",
     "url": "https://www.salmonpark.com/",
+    "coords": {
+      "lat": 42.8154,
+      "lng": 141.62584,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅「サーモンパーク千歳」（千歳市）"
@@ -1194,6 +1719,11 @@
     "name": "サケのふるさと 千歳水族館",
     "region": "千歳市",
     "url": "https://chitose-aq.jp/",
+    "coords": {
+      "lat": 42.84233,
+      "lng": 141.68981,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "サケのふるさと 千歳水族館（千歳市）"
@@ -1204,6 +1734,11 @@
     "name": "佐藤水産 新千歳空港店",
     "region": "千歳市",
     "url": "https://www.sato-suisan.co.jp/shop-info/kukou.html",
+    "coords": {
+      "lat": 42.8122,
+      "lng": 141.64768,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "佐藤水産 新千歳空港店（千歳市）"
@@ -1214,6 +1749,11 @@
     "name": "白樺山荘 新千歳空港店",
     "region": "新千歳空港",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/141/",
+    "coords": {
+      "lat": 42.77463,
+      "lng": 141.69334,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "白樺山荘（新千歳空港店）"
@@ -1224,6 +1764,11 @@
     "name": "雪印パーラー 新千歳空港店",
     "region": "新千歳空港",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/66/",
+    "coords": {
+      "lat": 42.77566,
+      "lng": 141.69327,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "雪印パーラー（新千歳空港店）",
@@ -1235,6 +1780,11 @@
     "name": "フェルム ラ・テール美瑛",
     "region": "美瑛町",
     "url": "https://shop.laterre.com/collections/fermelaterre",
+    "coords": {
+      "lat": 43.57046,
+      "lng": 142.43672,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "フェルム ラ・テール美瑛（美瑛町）"
@@ -1245,6 +1795,11 @@
     "name": "北海道本舗 総合土産店",
     "region": "新千歳空港",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/42/",
+    "coords": {
+      "lat": 42.77513,
+      "lng": 141.69272,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "北海道本舗 総合土産店（新千歳空港）"
@@ -1255,6 +1810,7 @@
     "name": "中川森林公園",
     "region": "中川町",
     "url": "https://share.google/FLB9lGz8WxkrRmb8w",
+    "coords": null,
     "categories": [],
     "rss": [
       "中川森林公園（中川町）"
@@ -1265,6 +1821,11 @@
     "name": "白い道",
     "region": "稚内市",
     "url": "https://www.north-hokkaido.com/spot/detail_1021.html",
+    "coords": {
+      "lat": 45.40989,
+      "lng": 141.68873,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "白い道(稚内市)"
@@ -1275,6 +1836,11 @@
     "name": "宗谷岬",
     "region": "稚内市",
     "url": "https://www.north-hokkaido.com/spot/detail_1018.html",
+    "coords": {
+      "lat": 45.39292,
+      "lng": 141.71202,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "宗谷岬(稚内市)"
@@ -1285,6 +1851,11 @@
     "name": "食堂最北端",
     "region": "稚内市",
     "url": "https://maps.app.goo.gl/ca63tvmaLR7hXenu6",
+    "coords": {
+      "lat": 45.41587,
+      "lng": 141.69631,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "食堂最北端(稚内市)"
@@ -1295,6 +1866,11 @@
     "name": "稚内港北防波堤ドーム",
     "region": "稚内市",
     "url": "https://www.north-hokkaido.com/spot/detail_1075.html",
+    "coords": {
+      "lat": 45.44058,
+      "lng": 141.65309,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "稚内港北防波堤ドーム(稚内市)"
@@ -1305,6 +1881,7 @@
     "name": "利尻富士",
     "region": "利尻富士町",
     "url": "https://www.north-hokkaido.com/spot/detail_1110.html",
+    "coords": null,
     "categories": [],
     "rss": [
       "利尻富士(利尻富士町)"
@@ -1315,6 +1892,11 @@
     "name": "ノシャップ岬",
     "region": "稚内市",
     "url": "https://www.north-hokkaido.com/spot/detail_1082.html",
+    "coords": {
+      "lat": 45.41181,
+      "lng": 141.67163,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ノシャップ岬（稚内市）"
@@ -1325,6 +1907,11 @@
     "name": "稚内市立ノシャップ寒流水族館",
     "region": "稚内市",
     "url": "https://www.city.wakkanai.hokkaido.jp/suizokukan/",
+    "coords": {
+      "lat": 45.42096,
+      "lng": 141.64897,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "稚内市立ノシャップ寒流水族館（稚内市）"
@@ -1335,6 +1922,11 @@
     "name": "サロベツ湿原センター",
     "region": "豊富町",
     "url": "https://www.north-hokkaido.com/spot/detail_1009.html",
+    "coords": {
+      "lat": 45.09397,
+      "lng": 141.73916,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "サロベツ湿原センター（豊富町）"
@@ -1345,6 +1937,11 @@
     "name": "豊富温泉",
     "region": "豊富町",
     "url": "https://toyotomi-onsen.com/",
+    "coords": {
+      "lat": 45.11759,
+      "lng": 141.76824,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "豊富温泉（豊富町）"
@@ -1355,6 +1952,11 @@
     "name": "川島旅館",
     "region": "豊富町",
     "url": "https://kawashimaryokan.co.jp/",
+    "coords": {
+      "lat": 45.08225,
+      "lng": 141.75325,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "川島旅館（豊富町）"
@@ -1365,6 +1967,7 @@
     "name": "いわないオートキャンプ場マリンビュー",
     "region": "岩内町",
     "url": "https://www.iwanai-kanko.jp/iwanai_camp/",
+    "coords": null,
     "categories": [],
     "rss": [
       "いわないオートキャンプ場マリンビュー （岩内町）"
@@ -1375,6 +1978,7 @@
     "name": "トムラウシ温泉 東大雪荘",
     "region": "新得町",
     "url": "https://www.tomuraushionsen.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "トムラウシ温泉 東大雪荘（新得町）"
@@ -1385,6 +1989,11 @@
     "name": "スープカレー奥芝商店 おくしばぁちゃん",
     "region": "札幌市",
     "url": "https://okushiba.net/okushibachan/",
+    "coords": {
+      "lat": 43.05349,
+      "lng": 141.38922,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "スープカレー奥芝商店 おくしばぁちゃん（札幌市）"
@@ -1395,6 +2004,11 @@
     "name": "Rimo HOKKAIDO",
     "region": "網走市",
     "url": "https://risunomori.com/",
+    "coords": {
+      "lat": 44.04563,
+      "lng": 144.25668,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "Rimo HOKKAIDO（網走市）"
@@ -1405,6 +2019,11 @@
     "name": "月見湯",
     "region": "札幌市",
     "url": "https://www.instagram.com/sapporotsukimiyu/",
+    "coords": {
+      "lat": 43.06041,
+      "lng": 141.37669,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "月見湯（札幌市）"
@@ -1415,6 +2034,11 @@
     "name": "道の駅 北前船松前",
     "region": "松前町",
     "url": "https://michinoeki-matsumae.jp/",
+    "coords": {
+      "lat": 41.4262,
+      "lng": 140.12149,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅 北前船松前（松前町）"
@@ -1425,6 +2049,11 @@
     "name": "釧路市丹頂鶴自然公園",
     "region": "釧路市",
     "url": "https://www.kushiro-park.com/pages/72/",
+    "coords": {
+      "lat": 43.01251,
+      "lng": 144.39842,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "釧路市丹頂鶴自然公園（釧路市）"
@@ -1435,6 +2064,11 @@
     "name": "利尻の見える小さなお宿ばっかす",
     "region": "稚内市",
     "url": "https://bakkai.com/",
+    "coords": {
+      "lat": 45.41431,
+      "lng": 141.65531,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "利尻の見える小さなお宿ばっかす（稚内市）"
@@ -1445,6 +2079,11 @@
     "name": "寿司のまつくら",
     "region": "増毛町",
     "url": "https://share.google/jESfXZUspcMngQQeD",
+    "coords": {
+      "lat": 43.84154,
+      "lng": 141.49043,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "寿司のまつくら（増毛町）"
@@ -1455,6 +2094,11 @@
     "name": "登別マリンパークニクス",
     "region": "登別市",
     "url": "https://nixe-aqua.com/",
+    "coords": {
+      "lat": 42.40751,
+      "lng": 141.11926,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "登別マリンパークニクス（登別市）"
@@ -1465,6 +2109,11 @@
     "name": "登別伊達時代村",
     "region": "登別市",
     "url": "https://edo-trip.jp/",
+    "coords": {
+      "lat": 42.42431,
+      "lng": 141.1389,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "登別伊達時代村（登別市）"
@@ -1475,6 +2124,11 @@
     "name": "万里長城・桜ヶ丘公園",
     "region": "下川町",
     "url": "https://www.shimokawa-time.net/sightseeingspot/%E4%B8%87%E9%87%8C%E9%95%B7%E5%9F%8E%E3%83%BB%E6%A1%9C%E3%83%B6%E4%B8%98%E5%85%AC%E5%9C%92/",
+    "coords": {
+      "lat": 44.28886,
+      "lng": 142.63108,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "万里長城・桜ヶ丘公園（下川町）"
@@ -1485,6 +2139,11 @@
     "name": "矢内菓子舗",
     "region": "下川町",
     "url": "https://www.instagram.com/yanaikashiho/",
+    "coords": {
+      "lat": 44.32326,
+      "lng": 142.64275,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "矢内菓子舗（下川町）"
@@ -1495,6 +2154,11 @@
     "name": "食パンがおいしいベーカリー風花風花",
     "region": "岩見沢市",
     "url": "https://www.instagram.com/bakery.hukahuka/",
+    "coords": {
+      "lat": 43.18431,
+      "lng": 141.81082,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "食パンがおいしいベーカリー風花風花（岩見沢市）"
@@ -1505,6 +2169,11 @@
     "name": "落石岬",
     "region": "根室市",
     "url": null,
+    "coords": {
+      "lat": 43.3134,
+      "lng": 145.60203,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "落石岬（根室市）"
@@ -1515,6 +2184,7 @@
     "name": "エサヌカ線",
     "region": "猿払村",
     "url": "https://sarufutsu.jp/sightseeing/%E3%82%A8%E3%82%B5%E3%83%8C%E3%82%AB%E7%B7%9A/",
+    "coords": null,
     "categories": [],
     "rss": [
       "エサヌカ線（猿払村）"
@@ -1525,6 +2195,11 @@
     "name": "津村製麺所",
     "region": "北見市",
     "url": "https://tsumura-seimen.co.jp/",
+    "coords": {
+      "lat": 43.82994,
+      "lng": 143.91125,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "津村製麺所（北見市）"
@@ -1535,6 +2210,11 @@
     "name": "TumuLab（ツムラボ）",
     "region": "北見市",
     "url": "https://tumugu.tsumura-seimen.co.jp/",
+    "coords": {
+      "lat": 43.78638,
+      "lng": 143.86513,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ツムラボ（北見市）",
@@ -1546,6 +2226,7 @@
     "name": "フゴッペ洞窟",
     "region": "余市町",
     "url": "https://www.town.yoichi.hokkaido.jp/machi/syoukai/fugoppe.html",
+    "coords": null,
     "categories": [],
     "rss": [
       "フゴッペ洞窟（余市町）"
@@ -1556,6 +2237,11 @@
     "name": "旭山動物園",
     "region": "旭川市",
     "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+    "coords": {
+      "lat": 43.74445,
+      "lng": 142.35401,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "旭山動物園（旭川市）"
@@ -1566,6 +2252,11 @@
     "name": "旭川市科学館サイパル",
     "region": "旭川市",
     "url": "https://www.city.asahikawa.hokkaido.jp/science/",
+    "coords": {
+      "lat": 43.75481,
+      "lng": 142.40458,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "旭川市科学館サイパル（旭川市）"
@@ -1576,6 +2267,11 @@
     "name": "Pudding-TaBa",
     "region": "旭川市",
     "url": "https://pudding-taba.com/",
+    "coords": {
+      "lat": 43.7873,
+      "lng": 142.38425,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "Pudding-TaBa（旭川市）"
@@ -1586,6 +2282,11 @@
     "name": "焼鳥専門 ぎんねこ",
     "region": "旭川市",
     "url": "https://www.ginneko.co.jp/",
+    "coords": {
+      "lat": 43.76704,
+      "lng": 142.37462,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "焼鳥専門 ぎんねこ（旭川市）"
@@ -1596,6 +2297,11 @@
     "name": "道の駅びえい「丘のくら」",
     "region": "美瑛町",
     "url": "https://www.biei-hokkaido.jp/ja/facility/okanokura",
+    "coords": {
+      "lat": 43.57077,
+      "lng": 142.42645,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅「丘のくら」（美瑛町）",
@@ -1607,6 +2313,11 @@
     "name": "旭川 大黒屋ジンギスカン本店",
     "region": "旭川市",
     "url": "https://daikoku-jgs.com/free/asahikawa",
+    "coords": {
+      "lat": 43.78874,
+      "lng": 142.37108,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "旭川 大黒屋ジンギスカン本店（旭川市）"
@@ -1617,6 +2328,11 @@
     "name": "道の駅ライスランドふかがわ",
     "region": "深川市",
     "url": "https://hokkaido-michinoeki.jp/michinoeki/2390/",
+    "coords": {
+      "lat": 43.72878,
+      "lng": 142.07717,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅ライスランドふかがわ（深川市）"
@@ -1627,6 +2343,11 @@
     "name": "味しるべ駅逓",
     "region": "深川市",
     "url": "https://www.city.fukagawa.lg.jp/kankou/pages2/ne5dau00000007gq.html",
+    "coords": {
+      "lat": 43.74112,
+      "lng": 142.01857,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "味しるべ駅逓（深川市）"
@@ -1637,6 +2358,11 @@
     "name": "GOSHー自家焙煎珈琲店",
     "region": "東川町",
     "url": "https://gosh-coffee.com/",
+    "coords": {
+      "lat": 43.68506,
+      "lng": 142.52199,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "GOSHー自家焙煎珈琲店（東川町）"
@@ -1647,6 +2373,11 @@
     "name": "中国茶とおかゆと点心 奥泉",
     "region": "東川町",
     "url": "https://www.instagram.com/okuizumi_s/",
+    "coords": {
+      "lat": 43.67703,
+      "lng": 142.47425,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "中国茶とおかゆと点心 奥泉（東川町）"
@@ -1657,6 +2388,11 @@
     "name": "玄米おむすび ちゃみせ",
     "region": "東川町",
     "url": "https://www.instagram.com/chamise_higashikawa/",
+    "coords": {
+      "lat": 43.67349,
+      "lng": 142.5453,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "玄米おむすび ちゃみせ（東川町）"
@@ -1667,6 +2403,11 @@
     "name": "せんとぴゅあ",
     "region": "東川町",
     "url": "https://higashikawa-town.jp/CENTPURE",
+    "coords": {
+      "lat": 43.70333,
+      "lng": 142.54326,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "せんとぴゅあ（東川町）"
@@ -1677,6 +2418,7 @@
     "name": "幌延町トナカイ観光牧場",
     "region": "幌延町",
     "url": "http://tonakai-farm.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "幌延町トナカイ観光牧場（幌延町）"
@@ -1687,6 +2429,11 @@
     "name": "室蘭民報みんなの水族館",
     "region": "室蘭市",
     "url": "https://iburi.net/murosui/index.html",
+    "coords": {
+      "lat": 42.28564,
+      "lng": 141.00236,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "室蘭民報みんなの水族館（室蘭市）"
@@ -1697,6 +2444,11 @@
     "name": "小樽洋菓子舗ルタオ本店",
     "region": "小樽市",
     "url": "https://www.letao-brand.jp/shop/letao/",
+    "coords": {
+      "lat": 43.18376,
+      "lng": 140.96607,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "小樽洋菓子舗ルタオ本店(小樽市)"
@@ -1707,6 +2459,11 @@
     "name": "小樽三角市場",
     "region": "小樽市",
     "url": "http://otaru-sankaku.com/",
+    "coords": {
+      "lat": 43.2067,
+      "lng": 141.02047,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "小樽三角市場(小樽市)"
@@ -1717,6 +2474,11 @@
     "name": "北一硝子",
     "region": "小樽市",
     "url": "https://kitaichiglass.co.jp/",
+    "coords": {
+      "lat": 43.17528,
+      "lng": 140.99144,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "北一硝子(小樽市)"
@@ -1727,6 +2489,11 @@
     "name": "北一ホール",
     "region": "小樽市",
     "url": "https://kitaichiglass.co.jp/kitaichihall/",
+    "coords": {
+      "lat": 43.16191,
+      "lng": 140.99442,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "北一ホール(小樽市)"
@@ -1737,6 +2504,7 @@
     "name": "ルスツリゾート",
     "region": "留寿都村",
     "url": "https://rusutsu.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "ルスツリゾート（留寿都村）"
@@ -1747,6 +2515,7 @@
     "name": "緑の風リゾートきたゆざわ",
     "region": "伊達市",
     "url": "https://midorinokaze-resort.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "緑の風リゾートきたゆざわ（伊達市）"
@@ -1757,6 +2526,11 @@
     "name": "カレーの子くろしお",
     "region": "札幌市",
     "url": "https://www.instagram.com/currynoko_kuroshio_/?hl=ja",
+    "coords": {
+      "lat": 43.0861,
+      "lng": 141.3471,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "カレーの子くろしお（札幌市）"
@@ -1767,6 +2541,11 @@
     "name": "カレー屋KEN",
     "region": "札幌市",
     "url": "https://share.google/J3s8L5QhXjBkHQ92p",
+    "coords": {
+      "lat": 43.05744,
+      "lng": 141.3378,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "カレー屋KEN（札幌市）"
@@ -1777,6 +2556,11 @@
     "name": "カリーハウスコロンボ",
     "region": "札幌市",
     "url": "https://share.google/X2ocFOrkrlabiQqTF",
+    "coords": {
+      "lat": 43.07677,
+      "lng": 141.34358,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "カリーハウスコロンボ（札幌市）"
@@ -1787,6 +2571,11 @@
     "name": "マカリ亭",
     "region": "札幌市",
     "url": "https://makaritei.com/",
+    "coords": {
+      "lat": 43.04927,
+      "lng": 141.39498,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "マカリ亭（札幌市）"
@@ -1797,6 +2586,11 @@
     "name": "円山教授",
     "region": "札幌市",
     "url": "http://www.syakotan.net/maruyamakyoujyu/",
+    "coords": {
+      "lat": 43.04662,
+      "lng": 141.35215,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "円山教授（札幌市）"
@@ -1807,6 +2601,11 @@
     "name": "フーズバラエティすぎはら",
     "region": "札幌市",
     "url": "https://www.f-sugihara.com/",
+    "coords": {
+      "lat": 43.05634,
+      "lng": 141.33478,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "フーズバラエティすぎはら（札幌市）"
@@ -1817,6 +2616,7 @@
     "name": "ノースプレインファーム",
     "region": "興部町",
     "url": "https://northplainfarm.co.jp/wp/",
+    "coords": null,
     "categories": [],
     "rss": [
       "ノースプレインファーム（興部町）"
@@ -1827,6 +2627,11 @@
     "name": "オホーツクタワー",
     "region": "紋別市",
     "url": "https://o-tower.co.jp/okhotsktower.html",
+    "coords": {
+      "lat": 44.35095,
+      "lng": 143.33199,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "オホーツクタワー（紋別市）"
@@ -1837,6 +2642,7 @@
     "name": "芝ざくら滝上公園",
     "region": "滝上町",
     "url": "https://town.takinoue.hokkaido.jp/shokai/shisetsu/kankou/takinouekouen.html",
+    "coords": null,
     "categories": [],
     "rss": [
       "芝ざくら滝上公園（滝上町）"
@@ -1847,6 +2653,11 @@
     "name": "道の駅遠軽 森のオホーツク",
     "region": "遠軽町",
     "url": "https://engaru-mori-no-okhotsk.jp/",
+    "coords": {
+      "lat": 44.07538,
+      "lng": 143.50508,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "道の駅遠軽 森のオホーツク（遠軽町）"
@@ -1857,6 +2668,11 @@
     "name": "丸瀬布森林公園いこいの森",
     "region": "遠軽町",
     "url": "https://engaru.jp/tourism/page.php?id=431",
+    "coords": {
+      "lat": 44.06683,
+      "lng": 143.50803,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "丸瀬布森林公園いこいの森（遠軽町）"
@@ -1867,6 +2683,7 @@
     "name": "ファーム富田",
     "region": "中富良野町",
     "url": "https://www.farm-tomita.co.jp/",
+    "coords": null,
     "categories": [],
     "rss": [
       "ファーム富田（中富良野町）"
@@ -1877,6 +2694,7 @@
     "name": "トリックアート美術館",
     "region": "上富良野町",
     "url": "https://www.miyama-ap.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "トリックアート美術館（上富良野町）"
@@ -1887,6 +2705,11 @@
     "name": "富良野チーズ工房",
     "region": "富良野市",
     "url": "https://www.furano-cheese.jp/",
+    "coords": {
+      "lat": 43.31865,
+      "lng": 142.37886,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "富良野チーズ工房（富良野市）"
@@ -1897,6 +2720,11 @@
     "name": "フラノマルシェ",
     "region": "富良野市",
     "url": "https://marche.furano.jp/",
+    "coords": {
+      "lat": 43.31566,
+      "lng": 142.38868,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "フラノマルシェ（富良野市）"
@@ -1907,6 +2735,11 @@
     "name": "五稜郭タワー",
     "region": "函館市",
     "url": "https://www.goryokaku-tower.co.jp/",
+    "coords": {
+      "lat": 41.77047,
+      "lng": 140.71765,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "五稜郭タワー（函館市）"
@@ -1917,6 +2750,11 @@
     "name": "タイエー",
     "region": "根室市",
     "url": "https://www.taie1965.com/",
+    "coords": {
+      "lat": 43.3438,
+      "lng": 145.62038,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "タイエー（根室市）"
@@ -1927,6 +2765,7 @@
     "name": "道の駅 上ノ国もんじゅ",
     "region": "上ノ国町",
     "url": "https://www.kaminokuni.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "道の駅 上ノ国もんじゅ（上ノ国町）"
@@ -1937,6 +2776,11 @@
     "name": "焼立てノースマン",
     "region": "札幌市",
     "url": "https://senshuan.co.jp/northman/",
+    "coords": {
+      "lat": 43.05204,
+      "lng": 141.32374,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "焼立てノースマン（札幌千秋庵本店 限定）"
@@ -1947,6 +2791,11 @@
     "name": "トドワラ",
     "region": "別海町",
     "url": "https://betsukai.jp/kanko/kanko_spot/keikan_spot/10kei/todowara/",
+    "coords": {
+      "lat": 43.39748,
+      "lng": 145.08232,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "トドワラ（別海町）"
@@ -1957,6 +2806,11 @@
     "name": "はねもん屋",
     "region": "札幌市",
     "url": "・はねもん屋（札幌市）",
+    "coords": {
+      "lat": 43.06631,
+      "lng": 141.33929,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "はねもん屋（札幌市）"
@@ -1967,6 +2821,11 @@
     "name": "若鳥時代なると本店",
     "region": "小樽市",
     "url": "http://otaru-naruto.jp/naruto/",
+    "coords": {
+      "lat": 43.16809,
+      "lng": 140.95406,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "若鳥時代なると本店（小樽市）"
@@ -1977,6 +2836,11 @@
     "name": "釧路市博物館",
     "region": "釧路市",
     "url": "https://www.city.kushiro.lg.jp/museum/",
+    "coords": {
+      "lat": 42.99728,
+      "lng": 144.41346,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "釧路市博物館（釧路市）"
@@ -1987,6 +2851,11 @@
     "name": "釧路湿原",
     "region": "釧路市",
     "url": "https://ja.kushiro-lakeakan.com/overview/23739/",
+    "coords": {
+      "lat": 42.97868,
+      "lng": 144.42342,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "釧路湿原（釧路市）"
@@ -1997,6 +2866,11 @@
     "name": "くしろ水族館 ぷくぷく",
     "region": "釧路市",
     "url": "https://www.sennosuke.net/pukupuku/",
+    "coords": {
+      "lat": 42.99618,
+      "lng": 144.36706,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "くしろ水族館 ぷくぷく（釧路市）"
@@ -2007,6 +2881,11 @@
     "name": "炉ばた煉瓦",
     "region": "釧路市",
     "url": "http://www.renga.jp/",
+    "coords": {
+      "lat": 43.00496,
+      "lng": 144.35991,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "炉ばた煉瓦（釧路市）"
@@ -2017,6 +2896,11 @@
     "name": "神の子池",
     "region": "清里町",
     "url": "https://www.kiyosatokankou.com/kaminokoike.html",
+    "coords": {
+      "lat": 43.81534,
+      "lng": 144.63739,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "神の子池（清里町）"
@@ -2027,6 +2911,11 @@
     "name": "新千歳空港ANA FESTA７番ゲート店",
     "region": "新千歳空港",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/17/",
+    "coords": {
+      "lat": 42.77503,
+      "lng": 141.69174,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "新千歳空港ANA FESTA７番ゲート店（新千歳空港）"
@@ -2037,6 +2926,11 @@
     "name": "函館洋菓子スナッフルス",
     "region": "函館市",
     "url": "https://www.snaffles.jp/",
+    "coords": {
+      "lat": 41.75553,
+      "lng": 140.76252,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "函館洋菓子スナッフルス（函館市）"
@@ -2047,6 +2941,11 @@
     "name": "中島公園",
     "region": "札幌市",
     "url": "https://www.sapporo.travel/spot/facility/nakajima_park/",
+    "coords": {
+      "lat": 43.08465,
+      "lng": 141.39332,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "中島公園（札幌市）"
@@ -2057,6 +2956,11 @@
     "name": "サンドイッチ工房 サンドリア",
     "region": "札幌市",
     "url": "https://www.s-sandwich.com/",
+    "coords": {
+      "lat": 43.04304,
+      "lng": 141.36004,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "サンドイッチ工房 サンドリア（札幌）"
@@ -2067,6 +2971,7 @@
     "name": "橘コーヒー店",
     "region": "伊達市",
     "url": "https://www.tachibana-coffee.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "橘コーヒー店（伊達市大滝）"
@@ -2077,6 +2982,11 @@
     "name": "能取湖",
     "region": "網走市",
     "url": "https://visit-abashiri.jp/scenery/ab85b317b07f8abd9ba4c196ebddea9a9ddd65c2.html",
+    "coords": {
+      "lat": 44.00212,
+      "lng": 144.28547,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "能取湖（網走市）"
@@ -2087,6 +2997,11 @@
     "name": "UDON NEXT",
     "region": "網走市",
     "url": "https://www.instagram.com/udonnext.abashiri/",
+    "coords": {
+      "lat": 44.0461,
+      "lng": 144.24614,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "UDON NEXT（網走市）"
@@ -2097,6 +3012,11 @@
     "name": "そば切り 温",
     "region": "網走市",
     "url": "https://visit-abashiri.jp/meal/4f801b02ac431204d8644ef1275d3def468aa470.html",
+    "coords": {
+      "lat": 44.04551,
+      "lng": 144.28236,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "そば切り 温（網走市）"
@@ -2107,6 +3027,11 @@
     "name": "就実の丘",
     "region": "旭川市",
     "url": "https://www.atca.jp/kankouspoy/%E5%B0%B1%E5%AE%9F%E3%81%AE%E4%B8%98/",
+    "coords": {
+      "lat": 43.77795,
+      "lng": 142.40309,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "就実の丘（旭川市）"
@@ -2117,6 +3042,11 @@
     "name": "菓子工房shiga",
     "region": "北見市",
     "url": "http://shiga1917.com/",
+    "coords": {
+      "lat": 43.80785,
+      "lng": 143.8658,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "菓子工房shiga（北見市）"
@@ -2127,6 +3057,11 @@
     "name": "北見ハッカ記念館",
     "region": "北見市",
     "url": "https://www.city.kitami.lg.jp/administration/education/detail.php?content=9567",
+    "coords": {
+      "lat": 43.82707,
+      "lng": 143.90972,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "北見ハッカ記念館（北見市）"
@@ -2137,6 +3072,11 @@
     "name": "そらのわ",
     "region": "女満別空港",
     "url": "https://www.hokkaido-airports.com/ja/memanbetsu/spend/shop/restaurant-soranowa/",
+    "coords": {
+      "lat": 43.88032,
+      "lng": 144.16435,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "そらのわ（女満別空港）"
@@ -2147,6 +3087,11 @@
     "name": "ポロトミンタㇻのソフトクリーム",
     "region": "白老町",
     "url": "https://shiraoi.net/porotomintar/",
+    "coords": {
+      "lat": 42.54584,
+      "lng": 141.37299,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ポロトミンタㇻのソフトクリーム（白老町）"
@@ -2157,6 +3102,11 @@
     "name": "熊の湯",
     "region": "羅臼町",
     "url": "https://kanko.rausu-town.jp/spots/view/28 ",
+    "coords": {
+      "lat": 44.01547,
+      "lng": 145.19258,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "熊の湯（羅臼町）"
@@ -2167,6 +3117,11 @@
     "name": "コタンの湯",
     "region": "弟子屈町",
     "url": "https://www.masyuko.or.jp/enjoy/kotannoyu/",
+    "coords": {
+      "lat": 43.49918,
+      "lng": 144.45455,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "コタンの湯（弟子屈町）"
@@ -2177,6 +3132,7 @@
     "name": "ユンニの湯",
     "region": "由仁町",
     "url": "https://www.yunni-spa.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "ユンニの湯（由仁町）"
@@ -2187,6 +3143,7 @@
     "name": "ハイジ牧場",
     "region": "長沼町",
     "url": "https://www.heidi-farm.com/",
+    "coords": null,
     "categories": [],
     "rss": [
       "ハイジ牧場（長沼町）"
@@ -2197,6 +3154,11 @@
     "name": "エコミュージアムおさしまセンター",
     "region": "音威子府村",
     "url": "https://bikkyatelier3more.wixsite.com/atelier3more",
+    "coords": {
+      "lat": 44.74057,
+      "lng": 142.27905,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "エコミュージアムおさしまセンター（音威子府村）"
@@ -2207,6 +3169,11 @@
     "name": "音威子府そば",
     "region": "音威子府村",
     "url": "https://www.instagram.com/ekisoba.otoineppu/",
+    "coords": {
+      "lat": 44.73468,
+      "lng": 142.27978,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "音威子府そば（音威子府村）"
@@ -2217,6 +3184,7 @@
     "name": "ビバアルパカ牧場",
     "region": "剣淵町",
     "url": "https://www.viva-alpaca.jp/",
+    "coords": null,
     "categories": [],
     "rss": [
       "ビバアルパカ牧場（剣淵町）"
@@ -2227,6 +3195,7 @@
     "name": "道の駅 もち米の里なよろ",
     "region": "名寄市",
     "url": "https://mochigome.jp/eki/",
+    "coords": null,
     "categories": [],
     "rss": [
       "道の駅 もち米の里なよろ（名寄市）"
@@ -2237,6 +3206,7 @@
     "name": "レストラン羊飼いの家",
     "region": "士別市",
     "url": "https://hitsujitokumo.net/hitsujikainoie.html",
+    "coords": null,
     "categories": [],
     "rss": [
       "レストラン羊飼いの家（士別市）"
@@ -2247,6 +3217,11 @@
     "name": "タウシュベツ川橋梁",
     "region": "上士幌町",
     "url": "https://www.kamishihoro.jp/place/00000072",
+    "coords": {
+      "lat": 43.23024,
+      "lng": 143.30861,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "タウシュベツ川橋梁（上士幌町）"
@@ -2257,6 +3232,11 @@
     "name": "もち 一力",
     "region": "札幌市",
     "url": "https://1riki.jp/",
+    "coords": {
+      "lat": 43.03262,
+      "lng": 141.33882,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "もち 一力（札幌市）"
@@ -2267,6 +3247,11 @@
     "name": "ミルクハウス",
     "region": "別海町",
     "url": "https://www.ja-doutouasahi.or.jp/local/%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%8F%E3%82%A6%E3%82%B9/",
+    "coords": {
+      "lat": 43.3786,
+      "lng": 145.11129,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ミルクハウス（別海町）"
@@ -2277,6 +3262,11 @@
     "name": "温根内ビジターセンター",
     "region": "釧路市",
     "url": "https://www.kushiro-shitsugen-np.jp/kansatu/onnenaiv/",
+    "coords": {
+      "lat": 42.95998,
+      "lng": 144.41745,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "温根内ビジターセンター（釧路市）"
@@ -2287,6 +3277,11 @@
     "name": "やきとりの一平 本店",
     "region": "室蘭市",
     "url": "https://www.e-ippei.com/",
+    "coords": {
+      "lat": 42.32283,
+      "lng": 140.9474,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "やきとりの一平 本店（室蘭市）"
@@ -2297,6 +3292,11 @@
     "name": "つるつる屋",
     "region": "室蘭市",
     "url": "https://share.google/4s7lTNVUlWWT6umR5",
+    "coords": {
+      "lat": 42.31727,
+      "lng": 140.97779,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "つるつる屋（室蘭市）"
@@ -2307,6 +3307,11 @@
     "name": "宮越屋珈琲 MUTEKIROU",
     "region": "室蘭市",
     "url": "https://muro-kanko.com/eat-buy/mutekirou.html",
+    "coords": {
+      "lat": 42.33947,
+      "lng": 140.95499,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "宮越屋珈琲 MUTEKIROU（室蘭市）"
@@ -2317,6 +3322,11 @@
     "name": "回転寿司割烹 伊達和さび 室蘭店",
     "region": "室蘭市",
     "url": "https://muro-kanko.com/eat-buy/wasabi.html",
+    "coords": {
+      "lat": 42.32031,
+      "lng": 140.94162,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "回転寿司割烹 伊達和さび 室蘭店（室蘭市）"
@@ -2327,6 +3337,11 @@
     "name": "ノンシャラン",
     "region": "室蘭市",
     "url": "https://restaurant-nonchalant.com/",
+    "coords": {
+      "lat": 42.32824,
+      "lng": 141.00425,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "ノンシャラン（室蘭市）"
@@ -2337,6 +3352,11 @@
     "name": "1598食堂",
     "region": "室蘭市",
     "url": "https://share.google/G5z23Ow0DgW3b4eWM",
+    "coords": {
+      "lat": 42.30742,
+      "lng": 140.987,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "1598食堂（室蘭市）"
@@ -2347,6 +3367,11 @@
     "name": "肉鍋 乃ざ喜",
     "region": "室蘭市",
     "url": "https://www.instagram.com/nozaki1949/",
+    "coords": {
+      "lat": 42.3173,
+      "lng": 141.00978,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "肉鍋 乃ざ喜（室蘭市）"
@@ -2357,6 +3382,11 @@
     "name": "焼鳥 のかおい",
     "region": "室蘭市",
     "url": "https://www.instagram.com/yakitori_nokaoi/",
+    "coords": {
+      "lat": 42.30602,
+      "lng": 140.94938,
+      "sample": true
+    },
     "categories": [],
     "rss": [
       "焼鳥 のかおい（室蘭市）"

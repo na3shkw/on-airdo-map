@@ -108,7 +108,7 @@ for (const ep of episodes) {
         variants.push(`${label} → ${entry.name}`);
       } else {
         // 初めて出てきた紹介物。IDを発行して spots.json の末尾に足す
-        entry = { id: newId(), name, region, url, categories: [], rss: [label] };
+        entry = { id: newId(), name, region, url, coords: null, categories: [], rss: [label] };
         spots.push(entry);
         added.push(`${entry.id} ${label}`);
       }
