@@ -8,7 +8,8 @@
       "bl7xharuv9",
       "t6asaf2b2z",
       "10xppgk7g0"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 98,
@@ -21,14 +22,16 @@
       "1ezdowkijo",
       "tiw5pt3iqx",
       "r8d0s2fp75"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 97,
     "title": "#97 AIRDO機の「翼イラスト」とぬいぐるみ回 • ᴥ • ベア・ドゥってどう数えるの？【おんえあどぅ】",
     "date": "2026-10-29T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/97-AIRDO-e3ramcu",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "763enu4jlx"
     ]
   },
@@ -38,10 +41,12 @@
     "date": "2026-10-22T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/96-e3qpbvd",
     "spotIds": [
-      "7tmy74xikh",
-      "50d08crkaj",
       "1segli8lpr",
       "fwbi7sad1n"
+    ],
+    "otherIds": [
+      "7tmy74xikh",
+      "50d08crkaj"
     ]
   },
   {
@@ -50,10 +55,11 @@
     "date": "2026-10-15T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/95-e3qhe8i",
     "spotIds": [
-      "drssxkceko",
       "834m3ich8s",
+      "drssxkceko",
       "df6z21z4r5"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 94,
@@ -66,14 +72,16 @@
       "qkgrp2wwgv",
       "kzc9mv3lg1",
       "3tdvfz65jp"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": null,
     "title": "🎉100回記念告知🎉「北海道イチオシグルメ」キャンペーン【おんえあどぅ】",
     "date": "2026-10-08T10:55:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/100-e3q4c7g",
-    "spotIds": []
+    "spotIds": [],
+    "otherIds": []
   },
   {
     "number": 93,
@@ -81,12 +89,13 @@
     "date": "2026-10-01T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/93-e3pjlo5",
     "spotIds": [
-      "53puplqcet",
       "p8m8s2ovmx",
+      "53puplqcet",
       "9plhj1i836",
       "p3axq069sk",
       "h1s0cpzw4v"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 92,
@@ -94,11 +103,12 @@
     "date": "2026-09-24T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/92-ON-AIRDO-e3p5jc6",
     "spotIds": [
+      "ar5oqjovy6",
       "f3hss4jdys",
       "73own2y1fe",
-      "nrlpy3sky4",
-      "ar5oqjovy6"
-    ]
+      "nrlpy3sky4"
+    ],
+    "otherIds": []
   },
   {
     "number": 91,
@@ -110,7 +120,8 @@
       "wg73hejw4n",
       "v1v1e61e9z",
       "cgucfimmlb"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 90,
@@ -122,7 +133,8 @@
       "lm79i27b5e",
       "8exnbcb0zq",
       "indd8ve09p"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 89,
@@ -133,8 +145,10 @@
       "tw0nv4tia6",
       "3se2bsqg40",
       "7ieckflr2b",
-      "6ge70pwqlx",
       "xet51fhui1"
+    ],
+    "otherIds": [
+      "6ge70pwqlx"
     ]
   },
   {
@@ -145,7 +159,9 @@
     "spotIds": [
       "i9g76ua62g",
       "j6wy4olkpc",
-      "7edhfksezh",
+      "7edhfksezh"
+    ],
+    "otherIds": [
       "84azo2madj"
     ]
   },
@@ -160,7 +176,8 @@
       "qota4av3gs",
       "4wfcuckz3e",
       "ilw117gigd"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 86,
@@ -168,17 +185,19 @@
     "date": "2026-08-13T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/86-AIRDO-e3n06f6",
     "spotIds": [
+      "ar5oqjovy6",
       "7qy030bbt2",
-      "xajnko7a9r",
-      "ar5oqjovy6"
-    ]
+      "xajnko7a9r"
+    ],
+    "otherIds": []
   },
   {
     "number": 85,
     "title": "#85 AIRDO人事部長がゲスト参戦！30年の経験と、面接で問いかけること【おんえあどぅ】",
     "date": "2026-08-06T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/85-AIRDO30-e3n06f0",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "7mpp7keoqi"
     ]
   },
@@ -188,9 +207,11 @@
     "date": "2026-07-30T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/84-AIRDO-e3l8oqt",
     "spotIds": [
-      "xiq51u5v1d",
       "m1ht4gyk9v",
-      "blgo8ufl62",
+      "blgo8ufl62"
+    ],
+    "otherIds": [
+      "xiq51u5v1d",
       "53iigetmzm"
     ]
   },
@@ -201,9 +222,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/83-e3l5n1s",
     "spotIds": [
       "4l8cbqoy7a",
-      "myzv82nbfl",
       "yp8m253iha",
       "jjfcec6jmx"
+    ],
+    "otherIds": [
+      "myzv82nbfl"
     ]
   },
   {
@@ -212,12 +235,13 @@
     "date": "2026-07-16T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/82-e3l8mkt",
     "spotIds": [
-      "hw5z63zjwe",
       "vhbr1moma1",
+      "hw5z63zjwe",
       "x513fqn25h",
       "mahper721d",
       "mb927256d7"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 81,
@@ -228,7 +252,8 @@
       "0yqc8rzxjr",
       "e8fuyrtio0",
       "8wn6aev31v"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 80,
@@ -238,7 +263,8 @@
     "spotIds": [
       "ux2ftlvzrp",
       "gjrpeyh2eg"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 79,
@@ -246,7 +272,9 @@
     "date": "2026-06-25T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/79-e3jmfst",
     "spotIds": [
-      "iwyqd1oxrv",
+      "iwyqd1oxrv"
+    ],
+    "otherIds": [
       "crer1tp9zi",
       "031rvu8m3g"
     ]
@@ -257,10 +285,11 @@
     "date": "2026-06-18T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/78-AIRDO-e3jt9uu",
     "spotIds": [
+      "w8nge6w9y0",
       "ioddz158bt",
-      "2empwdm93t",
-      "w8nge6w9y0"
-    ]
+      "2empwdm93t"
+    ],
+    "otherIds": []
   },
   {
     "number": 77,
@@ -268,10 +297,11 @@
     "date": "2026-06-11T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/77-e3jmcvt",
     "spotIds": [
+      "b1z9cm5jva",
       "51h66441my",
-      "pg0k0ob11j",
-      "b1z9cm5jva"
-    ]
+      "pg0k0ob11j"
+    ],
+    "otherIds": []
   },
   {
     "number": 76,
@@ -281,7 +311,8 @@
     "spotIds": [
       "vtl3zram8s",
       "lm0q517m2a"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 75,
@@ -289,9 +320,11 @@
     "date": "2026-05-28T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/75-e3iihuv",
     "spotIds": [
-      "7wwhvlwdc4",
       "6dv0kcjtio",
       "mv7ynv20md"
+    ],
+    "otherIds": [
+      "7wwhvlwdc4"
     ]
   },
   {
@@ -301,10 +334,12 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/74-e3igtd2",
     "spotIds": [
       "0kfxc2dvi1",
-      "uq1dqt7haw",
       "118qezmy7x",
       "jfdw2flcs0",
       "hbu0tlhj3d"
+    ],
+    "otherIds": [
+      "uq1dqt7haw"
     ]
   },
   {
@@ -313,9 +348,11 @@
     "date": "2026-05-14T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/73-e3icsic",
     "spotIds": [
-      "7h8wmmiqwn",
       "kfso4vbcm8",
       "8nnsgdl9g0"
+    ],
+    "otherIds": [
+      "7h8wmmiqwn"
     ]
   },
   {
@@ -327,7 +364,9 @@
       "x0iv2w219a",
       "8cifstegoe",
       "245rh8gx68",
-      "pbgntz0iii",
+      "pbgntz0iii"
+    ],
+    "otherIds": [
       "c23auknyri"
     ]
   },
@@ -339,7 +378,8 @@
     "spotIds": [
       "09qegbddl5",
       "ioddz158bt"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 70,
@@ -349,7 +389,8 @@
     "spotIds": [
       "09qegbddl5",
       "ioddz158bt"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 69,
@@ -361,7 +402,8 @@
       "zh2s3dilrm",
       "cmmwzhazxv",
       "adfoylsyh9"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 68,
@@ -373,7 +415,8 @@
       "s4a8p8jjtv",
       "oqmu53dhz6",
       "asyyhkr1a7"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 67,
@@ -385,7 +428,8 @@
       "15x70vyy1l",
       "83ehonlown",
       "aq9ogjceip"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 66,
@@ -397,7 +441,8 @@
       "6perg8adta",
       "w8nge6w9y0",
       "rc1ywrdfp9"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 65,
@@ -405,10 +450,11 @@
     "date": "2026-03-19T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/65-e3fvahr",
     "spotIds": [
-      "9etx71nf54",
       "2ot1ctrgcv",
+      "9etx71nf54",
       "b9qw44x60g"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 64,
@@ -420,7 +466,8 @@
       "edgv0i05ea",
       "gleiquotma",
       "2n1nlmjz5j"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 63,
@@ -430,7 +477,9 @@
     "spotIds": [
       "k4r96iuk55",
       "26qkw6cj52",
-      "sj30t76731",
+      "sj30t76731"
+    ],
+    "otherIds": [
       "0z1srl21ua"
     ]
   },
@@ -440,10 +489,12 @@
     "date": "2026-02-26T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/6210-e3f56f6",
     "spotIds": [
-      "n5jp93zrau",
-      "2xzr3elaw1",
       "i7eu4cym5k",
       "40m6cy59xo"
+    ],
+    "otherIds": [
+      "n5jp93zrau",
+      "2xzr3elaw1"
     ]
   },
   {
@@ -452,9 +503,11 @@
     "date": "2026-02-19T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/61AIRDO-e3e0vu2",
     "spotIds": [
-      "cb4scjuxcx",
       "mxth9rf90z",
-      "pebprbb0mm",
+      "cb4scjuxcx",
+      "pebprbb0mm"
+    ],
+    "otherIds": [
       "2roarukx79",
       "5mtcgvifer"
     ]
@@ -464,7 +517,8 @@
     "title": "#60仕事の8割はフライト前に。AIRDOパイロットの1日で知る「機長というお仕事」【おんえあどぅ】",
     "date": "2026-02-12T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/608AIRDO1-e3dv9ur",
-    "spotIds": []
+    "spotIds": [],
+    "otherIds": []
   },
   {
     "number": 59,
@@ -473,7 +527,8 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/59AIRDO-e3dbjj8",
     "spotIds": [
       "bjpcsr7pnl"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 58,
@@ -481,11 +536,13 @@
     "date": "2026-01-29T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/582-e3e9p7o",
     "spotIds": [
-      "0b5ufg6ty9",
-      "spuxyejebf",
       "r7oodk8tr0",
-      "hq0hqwusgq",
+      "spuxyejebf",
       "qn9ygaqxzr"
+    ],
+    "otherIds": [
+      "0b5ufg6ty9",
+      "hq0hqwusgq"
     ]
   },
   {
@@ -494,18 +551,20 @@
     "date": "2026-01-22T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/57AIRDO-e3cdvdi",
     "spotIds": [
+      "hrkiqy2ctc",
       "b6x17m9602",
       "5fpffoninj",
-      "gllewdynvx",
-      "hrkiqy2ctc"
-    ]
+      "gllewdynvx"
+    ],
+    "otherIds": []
   },
   {
     "number": 56,
     "title": "#56パイロットになるまでの長い道のりと、AIRDO独自のサポート【おんえあどぅ】",
     "date": "2026-01-15T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/56AIRDO-e3cdvin",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "8x8ycuhabf",
       "zuymcbbqwu"
     ]
@@ -515,7 +574,8 @@
     "title": "#55文系もパイロットになれる！AIRDOパイロット養成プロジェクト「Lakseløp」を社内ゲストと深掘り【おんえあどぅ】",
     "date": "2026-01-08T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/55AIRDOLakselp-e3cc7n7",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "8x8ycuhabf",
       "zuymcbbqwu"
     ]
@@ -526,11 +586,13 @@
     "date": "2025-12-25T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/54ON-AIRDO-e3cc2qe",
     "spotIds": [
-      "e9w333aqoh",
-      "3inazkn7qt",
-      "ay7brc1erh",
+      "tha37knunc",
       "xx6lsm2u8o",
-      "tha37knunc"
+      "3inazkn7qt",
+      "ay7brc1erh"
+    ],
+    "otherIds": [
+      "e9w333aqoh"
     ]
   },
   {
@@ -539,8 +601,10 @@
     "date": "2025-12-18T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/53AIRDO-e3bq3h5",
     "spotIds": [
+      "33k5fhe7wv"
+    ],
+    "otherIds": [
       "2d4iroop28",
-      "33k5fhe7wv",
       "6kbz46f1jp"
     ]
   },
@@ -555,7 +619,8 @@
       "b0krkcxtj6",
       "fsxu30drs3",
       "0mtnivb7oz"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 51,
@@ -568,7 +633,8 @@
       "28jmxel7qd",
       "5xtngs64hu",
       "tojo581bum"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 50,
@@ -578,7 +644,8 @@
     "spotIds": [
       "b1z9cm5jva",
       "4ers9cjave"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 49,
@@ -589,7 +656,8 @@
       "5cd3p0hr2a",
       "jgniu9bpqz",
       "fgjitngqot"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 48,
@@ -599,7 +667,8 @@
     "spotIds": [
       "wq0scvwm7z",
       "hrkiqy2ctc"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 47,
@@ -607,7 +676,9 @@
     "date": "2025-11-06T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/47-AIRDO-e39vgv7",
     "spotIds": [
-      "prn47vttlq",
+      "prn47vttlq"
+    ],
+    "otherIds": [
       "7mpp7keoqi"
     ]
   },
@@ -617,7 +688,9 @@
     "date": "2025-10-30T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/46-AIRDO-e39liv9",
     "spotIds": [
-      "ce248pgahq",
+      "ce248pgahq"
+    ],
+    "otherIds": [
       "22ur5moxwl"
     ]
   },
@@ -629,7 +702,8 @@
     "spotIds": [
       "ix8trqq66i",
       "fn7ybuhbvn"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 44,
@@ -639,7 +713,8 @@
     "spotIds": [
       "4mhrlppugu",
       "gin6zseeia"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 43,
@@ -647,8 +722,10 @@
     "date": "2025-10-09T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/43-e38u9ls",
     "spotIds": [
-      "yj3mnqmsxk",
       "4y6lmqmk16"
+    ],
+    "otherIds": [
+      "yj3mnqmsxk"
     ]
   },
   {
@@ -660,7 +737,8 @@
       "s9i9or9iqx",
       "4nj6jdh4xy",
       "23ur29c9lg"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 41,
@@ -669,8 +747,10 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/41-e37mbih",
     "spotIds": [
       "i0467ls850",
-      "t8memggyx5",
       "a7amrvklzp"
+    ],
+    "otherIds": [
+      "t8memggyx5"
     ]
   },
   {
@@ -679,8 +759,10 @@
     "date": "2025-09-18T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/40-e37b012",
     "spotIds": [
-      "yqy16iuepm",
       "ar5oqjovy6"
+    ],
+    "otherIds": [
+      "yqy16iuepm"
     ]
   },
   {
@@ -692,7 +774,8 @@
       "dcrwh4c9fw",
       "065t3rif4m",
       "76y6suvhud"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 38,
@@ -701,8 +784,10 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/38-e372vs0",
     "spotIds": [
       "riunz8hg2m",
-      "e9w333aqoh",
       "r2p1yfguj8"
+    ],
+    "otherIds": [
+      "e9w333aqoh"
     ]
   },
   {
@@ -711,12 +796,13 @@
     "date": "2025-08-28T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/37-e36gscj",
     "spotIds": [
+      "32ltat6n9x",
       "m715hv9wbg",
       "dtnn4h7czo",
       "mxth9rf90z",
-      "32ltat6n9x",
       "eoioicmy66"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 36,
@@ -726,7 +812,8 @@
     "spotIds": [
       "br6fm7k7sc",
       "32ltat6n9x"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 35,
@@ -738,14 +825,16 @@
       "ay7brc1erh",
       "2k830922kf",
       "uui1xp60fy"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 34,
     "title": "#34 絶品アスパラにロコンジェット！「AIRDO北海道室」が盛り上げる北海道の食と旅【おんえあどぅ】",
     "date": "2025-08-07T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/34-AIRDO-e36adba",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "c7xfaevned",
       "s0kryzfdzt",
       "3iwmabh58w",
@@ -758,7 +847,8 @@
     "title": "#33 SNSの「#おんえあどぅ」感想ポストを見てみよう！な番外編【おんえあどぅ】",
     "date": "2025-07-31T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/33-SNS-e35c3p7",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "7mpp7keoqi"
     ]
   },
@@ -767,7 +857,8 @@
     "title": "#32 制服のスカーフから\"耳が痛くならない方法\"まで。飛行機を楽しく過ごす豆知識＆ふつおた回【おんえあどぅ】",
     "date": "2025-07-24T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/32-e354mlo",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "7mpp7keoqi"
     ]
   },
@@ -778,9 +869,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/31-8-e34hp39",
     "spotIds": [
       "jante5ko1b",
-      "npxxybfefq",
       "ib2hj2qe6r",
       "jc22pdi81q"
+    ],
+    "otherIds": [
+      "npxxybfefq"
     ]
   },
   {
@@ -793,7 +886,8 @@
       "jpphn0zmmm",
       "if91hvhkev",
       "g6g6qf3gxw"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 29,
@@ -801,13 +895,15 @@
     "date": "2025-07-03T11:00:01.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/29-e34hgam",
     "spotIds": [
-      "vrc4rlf7b6",
+      "h2o7jo1ot6",
       "y0wkzryfm7",
       "br0edctkk7",
-      "h2o7jo1ot6",
       "s9rtaicuz5",
       "wla32ccfsi",
       "o0dxhrr4dl"
+    ],
+    "otherIds": [
+      "vrc4rlf7b6"
     ]
   },
   {
@@ -817,7 +913,9 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/28-e33tr46",
     "spotIds": [
       "xai9inu3wp",
-      "k1vp53diu2",
+      "k1vp53diu2"
+    ],
+    "otherIds": [
       "eil82waaog",
       "c23auknyri"
     ]
@@ -832,7 +930,8 @@
       "5sfdn0m64y",
       "usxtf2n63h",
       "kmhw4eadfk"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 26,
@@ -841,7 +940,9 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/26-e33dmn5",
     "spotIds": [
       "834m3ich8s",
-      "dlb21e4foa",
+      "dlb21e4foa"
+    ],
+    "otherIds": [
       "z9rz0bqlqu",
       "gb9ia43w17"
     ]
@@ -856,14 +957,16 @@
       "0ob0733jy3",
       "ke4q81z05j",
       "b1z9cm5jva"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 24,
     "title": "#24 過去回をふり返ろう！集まり続ける北海道のおいしさと楽しさ【おんえあどぅ】",
     "date": "2025-05-29T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/24-e32cmnh",
-    "spotIds": []
+    "spotIds": [],
+    "otherIds": []
   },
   {
     "number": 23,
@@ -871,10 +974,11 @@
     "date": "2025-05-22T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/23--15-e32cmeb",
     "spotIds": [
-      "bjpcsr7pnl",
       "hdca7n59dk",
+      "bjpcsr7pnl",
       "xx6lsm2u8o"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 22,
@@ -885,7 +989,8 @@
       "p66hct71mc",
       "zqvh1b4bov",
       "45pban3dtr"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 21,
@@ -898,7 +1003,8 @@
       "fqu1jdfiyj",
       "1t0u8z2umy",
       "vivrbp4cno"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 20,
@@ -910,14 +1016,16 @@
       "b2uqt8s3wv",
       "fjbi0qdvto",
       "xxhiogftua"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 19,
     "title": "#19 エアライン用語祭り！空港の動く橋と、世界共通の空港コード。ちょっと専門的な\"座席番号\"の読み方【おんえあどぅ】",
     "date": "2025-04-24T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/19-e30l311",
-    "spotIds": []
+    "spotIds": [],
+    "otherIds": []
   },
   {
     "number": 18,
@@ -925,14 +1033,13 @@
     "date": "2025-04-17T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/18----e30j17l",
     "spotIds": [
-      "masb4fpr0v",
       "u5udkxeti4",
       "4hggarilft",
-      "1ly1mhu2th",
       "dqxdc4f3ws",
       "yy2cyj4btf",
       "v2q0vfoe3k"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 17,
@@ -947,7 +1054,8 @@
       "7ehgqy2mx3",
       "e58ory906g",
       "1hieseq0p3"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 16,
@@ -955,9 +1063,9 @@
     "date": "2025-04-03T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/16-e30e48l",
     "spotIds": [
-      "33k5fhe7wv",
-      "qtka1m00t3"
-    ]
+      "33k5fhe7wv"
+    ],
+    "otherIds": []
   },
   {
     "number": 15,
@@ -967,12 +1075,12 @@
     "spotIds": [
       "p8m8s2ovmx",
       "fpktyfy050",
-      "98poobgpq2",
       "10vptmw1ny",
       "iwyqd1oxrv",
       "obs1xolzb9",
       "2ot1ctrgcv"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 14,
@@ -980,13 +1088,14 @@
     "date": "2025-03-20T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/14-e2v1cao",
     "spotIds": [
-      "d9t1ekcza7",
-      "qgf0rg5akt",
       "f4uubwimab",
-      "q82xyw5iwp",
+      "qgf0rg5akt",
       "lh2v73c7n7",
       "t2s26zwjqn",
       "n2asr6ausx"
+    ],
+    "otherIds": [
+      "q82xyw5iwp"
     ]
   },
   {
@@ -995,7 +1104,6 @@
     "date": "2025-03-13T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/13-e2uultg",
     "spotIds": [
-      "co0o04270s",
       "hdca7n59dk",
       "r7oodk8tr0",
       "e1pl13uadq",
@@ -1004,7 +1112,8 @@
       "n3y7ggd9vq",
       "9gveroyohk",
       "ifms7g1nqr"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 12,
@@ -1013,10 +1122,10 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/12--AIRDO-e2uuh6u",
     "spotIds": [
       "tha37knunc",
-      "vbn9o8fk3p",
       "85q7se3s2h",
       "f4uubwimab"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 11,
@@ -1024,7 +1133,9 @@
     "date": "2025-02-27T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/11-AIRDO-e2tv802",
     "spotIds": [
-      "prn47vttlq",
+      "prn47vttlq"
+    ],
+    "otherIds": [
       "iw6vfj8ly5"
     ]
   },
@@ -1035,12 +1146,13 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/10-e2tv7su",
     "spotIds": [
       "7lkf68t07y",
-      "vrc4rlf7b6",
       "pxcgkcebhg",
-      "habyl04ctj",
       "4ew8axxrzu",
       "8jnkrjhfhh",
       "1wgqeciqqa"
+    ],
+    "otherIds": [
+      "vrc4rlf7b6"
     ]
   },
   {
@@ -1053,7 +1165,8 @@
       "6nsim5tj2z",
       "aijqkqyybt",
       "oownz6badf"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 8,
@@ -1062,9 +1175,10 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/8-AIRDO-e2u9ohg",
     "spotIds": [
       "0ph11hu9o0",
+      "845o2pk45w"
+    ],
+    "otherIds": [
       "9n64lhi26d",
-      "845o2pk45w",
-      "zqy1spgwix",
       "41awpdepve",
       "oo2akmypb6"
     ]
@@ -1074,7 +1188,8 @@
     "title": "#7 番外編・ポッドキャストへの反響とハーフマラソン談義、AIRDO機内音楽のはなし【おんえあどぅ】",
     "date": "2025-01-30T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/7-AIRDO-e2u4tr4",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "ben0ryvov0",
       "icrludwzf5",
       "7f5q7mop8j"
@@ -1086,11 +1201,12 @@
     "date": "2025-01-23T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/6-AIRDO-e2t2qtl",
     "spotIds": [
+      "dfwouszc8e",
       "t43e1sgag1",
       "9507ro3esa",
-      "dfwouszc8e",
       "mkxkhczl19"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 5,
@@ -1099,12 +1215,14 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/5-ON-AIRDO-e2svlnl",
     "spotIds": [
       "2jfj82u7rn",
-      "yzi3sz9q0z",
       "h2o7jo1ot6",
       "62czyouvmt",
       "xycdlm7juq",
       "ho6epgtady",
       "ss43x5tt4q"
+    ],
+    "otherIds": [
+      "yzi3sz9q0z"
     ]
   },
   {
@@ -1120,7 +1238,8 @@
       "1mdj48cv8d",
       "1z69ixhybl",
       "5ybznrp8yp"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 3,
@@ -1131,7 +1250,8 @@
       "jwevryorln",
       "zx3zqfxwco",
       "p41v1jxtzd"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 2,
@@ -1142,9 +1262,11 @@
       "4yf00vgv3w",
       "6fznwro0sg",
       "0nsia8n2fq",
-      "9fr68k1grp",
       "ungt4io3b6",
       "834m3ich8s"
+    ],
+    "otherIds": [
+      "9fr68k1grp"
     ]
   },
   {
@@ -1158,13 +1280,15 @@
       "9507ro3esa",
       "ll1k7kg6ad",
       "wm58j9uzmx"
-    ]
+    ],
+    "otherIds": []
   },
   {
     "number": 0,
     "title": "【#0予告編 】 北海道のニッチな魅力を深ぼる-「北海道の翼」AIRDOの番組が始まります！",
     "date": "2024-12-11T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/0---AIRDO-e2s6e8m",
-    "spotIds": []
+    "spotIds": [],
+    "otherIds": []
   }
 ]
