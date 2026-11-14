@@ -1,0 +1,19 @@
+{
+  "name": "on-airdo-map",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch-episodes.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.4.12",
+    "fast-xml-parser": "^5.12.1",
+    "nanoid": "^6.0.2"
+  }
+}
