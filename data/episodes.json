@@ -104,11 +104,12 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/92-ON-AIRDO-e3p5jc6",
     "spotIds": [
       "ar5oqjovy6",
-      "f3hss4jdys",
-      "73own2y1fe",
-      "nrlpy3sky4"
+      "73own2y1fe"
     ],
-    "otherIds": []
+    "otherIds": [
+      "nrlpy3sky4",
+      "f3hss4jdys"
+    ]
   },
   {
     "number": 91,
@@ -131,10 +132,11 @@
     "spotIds": [
       "zbjgkxl1n3",
       "lm79i27b5e",
-      "8exnbcb0zq",
-      "indd8ve09p"
+      "8exnbcb0zq"
     ],
-    "otherIds": []
+    "otherIds": [
+      "indd8ve09p"
+    ]
   },
   {
     "number": 89,
@@ -143,12 +145,12 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/89-e3np5rn",
     "spotIds": [
       "tw0nv4tia6",
-      "3se2bsqg40",
       "7ieckflr2b",
       "xet51fhui1"
     ],
     "otherIds": [
-      "6ge70pwqlx"
+      "6ge70pwqlx",
+      "3se2bsqg40"
     ]
   },
   {
@@ -157,12 +159,12 @@
     "date": "2026-08-27T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/88-e3n06ff",
     "spotIds": [
-      "i9g76ua62g",
       "j6wy4olkpc",
       "7edhfksezh"
     ],
     "otherIds": [
-      "84azo2madj"
+      "84azo2madj",
+      "i9g76ua62g"
     ]
   },
   {
@@ -286,10 +288,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/78-AIRDO-e3jt9uu",
     "spotIds": [
       "w8nge6w9y0",
-      "ioddz158bt",
-      "2empwdm93t"
+      "ioddz158bt"
     ],
-    "otherIds": []
+    "otherIds": [
+      "2empwdm93t"
+    ]
   },
   {
     "number": 77,
@@ -297,22 +300,23 @@
     "date": "2026-06-11T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/77-e3jmcvt",
     "spotIds": [
-      "b1z9cm5jva",
+      "b1z9cm5jva"
+    ],
+    "otherIds": [
       "51h66441my",
       "pg0k0ob11j"
-    ],
-    "otherIds": []
+    ]
   },
   {
     "number": 76,
     "title": "#76 北海道のおまつりを巡ろう！サンマまつりにサケつかみ取り祭り【おんえあどぅ】",
     "date": "2026-06-04T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/76-e3jj1eb",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "vtl3zram8s",
       "lm0q517m2a"
-    ],
-    "otherIds": []
+    ]
   },
   {
     "number": 75,
@@ -451,10 +455,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/65-e3fvahr",
     "spotIds": [
       "2ot1ctrgcv",
-      "9etx71nf54",
       "b9qw44x60g"
     ],
-    "otherIds": []
+    "otherIds": [
+      "9etx71nf54"
+    ]
   },
   {
     "number": 64,
@@ -464,10 +469,11 @@
     "spotIds": [
       "f6c7of221m",
       "edgv0i05ea",
-      "gleiquotma",
-      "2n1nlmjz5j"
+      "gleiquotma"
     ],
-    "otherIds": []
+    "otherIds": [
+      "2n1nlmjz5j"
+    ]
   },
   {
     "number": 63,
@@ -537,12 +543,12 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/582-e3e9p7o",
     "spotIds": [
       "r7oodk8tr0",
-      "spuxyejebf",
-      "qn9ygaqxzr"
+      "spuxyejebf"
     ],
     "otherIds": [
       "0b5ufg6ty9",
-      "hq0hqwusgq"
+      "hq0hqwusgq",
+      "qn9ygaqxzr"
     ]
   },
   {
@@ -586,13 +592,13 @@
     "date": "2025-12-25T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/54ON-AIRDO-e3cc2qe",
     "spotIds": [
-      "tha37knunc",
-      "xx6lsm2u8o",
       "3inazkn7qt",
       "ay7brc1erh"
     ],
     "otherIds": [
-      "e9w333aqoh"
+      "e9w333aqoh",
+      "tha37knunc",
+      "xx6lsm2u8o"
     ]
   },
   {
@@ -654,10 +660,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/49-AIRDO-e3b2ain",
     "spotIds": [
       "5cd3p0hr2a",
-      "jgniu9bpqz",
       "fgjitngqot"
     ],
-    "otherIds": []
+    "otherIds": [
+      "jgniu9bpqz"
+    ]
   },
   {
     "number": 48,
@@ -746,11 +753,11 @@
     "date": "2025-09-25T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/41-e37mbih",
     "spotIds": [
-      "i0467ls850",
       "a7amrvklzp"
     ],
     "otherIds": [
-      "t8memggyx5"
+      "t8memggyx5",
+      "i0467ls850"
     ]
   },
   {
@@ -810,10 +817,11 @@
     "date": "2025-08-21T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/36-e3661e2",
     "spotIds": [
-      "br6fm7k7sc",
       "32ltat6n9x"
     ],
-    "otherIds": []
+    "otherIds": [
+      "br6fm7k7sc"
+    ]
   },
   {
     "number": 35,
@@ -897,13 +905,13 @@
     "spotIds": [
       "h2o7jo1ot6",
       "y0wkzryfm7",
-      "br0edctkk7",
       "s9rtaicuz5",
       "wla32ccfsi",
       "o0dxhrr4dl"
     ],
     "otherIds": [
-      "vrc4rlf7b6"
+      "vrc4rlf7b6",
+      "br0edctkk7"
     ]
   },
   {
@@ -975,10 +983,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/23--15-e32cmeb",
     "spotIds": [
       "hdca7n59dk",
-      "bjpcsr7pnl",
-      "xx6lsm2u8o"
+      "bjpcsr7pnl"
     ],
-    "otherIds": []
+    "otherIds": [
+      "xx6lsm2u8o"
+    ]
   },
   {
     "number": 22,
@@ -1050,12 +1059,13 @@
       "lmpfw4q6gj",
       "2tdu7cyas5",
       "tg9ezkawfr",
-      "1uu8gny22w",
       "7ehgqy2mx3",
       "e58ory906g",
       "1hieseq0p3"
     ],
-    "otherIds": []
+    "otherIds": [
+      "1uu8gny22w"
+    ]
   },
   {
     "number": 16,
@@ -1106,8 +1116,6 @@
     "spotIds": [
       "hdca7n59dk",
       "r7oodk8tr0",
-      "e1pl13uadq",
-      "8l77ibvsfu",
       "hlesrbifzm",
       "n3y7ggd9vq",
       "9gveroyohk",
@@ -1121,11 +1129,12 @@
     "date": "2025-03-06T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/12--AIRDO-e2uuh6u",
     "spotIds": [
-      "tha37knunc",
-      "85q7se3s2h",
       "f4uubwimab"
     ],
-    "otherIds": []
+    "otherIds": [
+      "tha37knunc",
+      "85q7se3s2h"
+    ]
   },
   {
     "number": 11,
@@ -1173,14 +1182,13 @@
     "title": "#8 北海道おかし談義！AIRDO社員リオが推す北の銘菓３選【おんえあどぅ】",
     "date": "2025-02-06T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/8-AIRDO-e2u9ohg",
-    "spotIds": [
-      "0ph11hu9o0",
-      "845o2pk45w"
-    ],
+    "spotIds": [],
     "otherIds": [
       "9n64lhi26d",
       "41awpdepve",
-      "oo2akmypb6"
+      "oo2akmypb6",
+      "0ph11hu9o0",
+      "845o2pk45w"
     ]
   },
   {
@@ -1202,11 +1210,12 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/6-AIRDO-e2t2qtl",
     "spotIds": [
       "dfwouszc8e",
-      "t43e1sgag1",
-      "9507ro3esa",
       "mkxkhczl19"
     ],
-    "otherIds": []
+    "otherIds": [
+      "t43e1sgag1",
+      "9507ro3esa"
+    ]
   },
   {
     "number": 5,
@@ -1218,11 +1227,11 @@
       "h2o7jo1ot6",
       "62czyouvmt",
       "xycdlm7juq",
-      "ho6epgtady",
       "ss43x5tt4q"
     ],
     "otherIds": [
-      "yzi3sz9q0z"
+      "yzi3sz9q0z",
+      "ho6epgtady"
     ]
   },
   {
@@ -1248,10 +1257,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/3-e2spps8",
     "spotIds": [
       "jwevryorln",
-      "zx3zqfxwco",
       "p41v1jxtzd"
     ],
-    "otherIds": []
+    "otherIds": [
+      "zx3zqfxwco"
+    ]
   },
   {
     "number": 2,
@@ -1260,13 +1270,13 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/2-e2soido",
     "spotIds": [
       "4yf00vgv3w",
-      "6fznwro0sg",
       "0nsia8n2fq",
       "ungt4io3b6",
       "834m3ich8s"
     ],
     "otherIds": [
-      "9fr68k1grp"
+      "9fr68k1grp",
+      "6fznwro0sg"
     ]
   },
   {
@@ -1276,12 +1286,13 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/1-AIRDO-e2sh336",
     "spotIds": [
       "dfwouszc8e",
-      "t43e1sgag1",
-      "9507ro3esa",
       "ll1k7kg6ad",
       "wm58j9uzmx"
     ],
-    "otherIds": []
+    "otherIds": [
+      "t43e1sgag1",
+      "9507ro3esa"
+    ]
   },
   {
     "number": 0,
