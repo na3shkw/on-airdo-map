@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { Episode, Spot } from '../lib/data';
 import { episodeTitle, formatDate } from '../lib/format';
 import { search, type SearchIndex } from '../lib/search';
+import { Icon, type IconName } from './Icons';
 
 interface Props {
   index: SearchIndex | undefined;
@@ -65,10 +66,11 @@ export default function SearchBox({ index, onSpot, onEpisode }: Props) {
     }
   };
 
-  const group = (title: string, id: string, items: Option[], offset: number) =>
+  const group = (title: string, icon: IconName, id: string, items: Option[], offset: number) =>
     items.length > 0 && (
       <div role="group" aria-labelledby={id}>
         <div id={id} class="search-group">
+          <Icon name={icon} />
           {title}
         </div>
         {items.map((option, i) => (
@@ -81,16 +83,17 @@ export default function SearchBox({ index, onSpot, onEpisode }: Props) {
             onMouseDown={(event) => event.preventDefault()}
             onClick={() => choose(option)}
           >
+            <Icon name={icon} />
             {option.type === 'spot' ? (
-              <>
+              <span class="search-option-text">
                 <span>{option.spot.name}</span>
                 {option.spot.region && <span class="sub">{option.spot.region}</span>}
-              </>
+              </span>
             ) : (
-              <>
+              <span class="search-option-text">
                 <span>{episodeTitle(option.episode.title)}</span>
                 <span class="sub">{formatDate(option.episode.date)}</span>
-              </>
+              </span>
             )}
           </div>
         ))}
@@ -132,15 +135,13 @@ export default function SearchBox({ index, onSpot, onEpisode }: Props) {
         onKeyDown={onKeyDown}
       />
       <button type="submit" class="icon-button" aria-label="検索">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
-          <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2" />
-          <path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-        </svg>
+        <Icon name="search" />
       </button>
       <div id="search-list" role="listbox" aria-label="検索候補" class="search-list" hidden={!expanded}>
-        {group('スポット', 'search-group-spots', options.slice(0, result.spots.length), 0)}
+        {group('スポット', 'pin', 'search-group-spots', options.slice(0, result.spots.length), 0)}
         {group(
           query.trim() ? 'エピソード' : '最新のエピソード',
+          'headphones',
           'search-group-episodes',
           options.slice(result.spots.length),
           result.spots.length,

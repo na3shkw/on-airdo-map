@@ -2,6 +2,7 @@
 import spotsJson from '../../data/spots.json';
 import othersJson from '../../data/others.json';
 import episodesJson from '../../data/episodes.json';
+import airportsJson from '../../data/airports.json';
 
 export interface Coords {
   lat: number;
@@ -40,10 +41,20 @@ export interface Episode {
   otherIds: string[];
 }
 
+export interface Airport {
+  iata: string;
+  name: string;
+  lat: number;
+  lng: number;
+  /** AIRDO が就航しているか */
+  airdo: boolean;
+}
+
 export interface SiteData {
   spots: Spot[];
   others: Other[];
   episodes: Episode[];
+  airports: Airport[];
 }
 
 // 話数のない回（告知回）はサイトでは扱わない
@@ -65,7 +76,7 @@ const others = othersJson.map(
   ({ rss, ...other }): Other => ({ ...other, episodes: episodesOf(other.id, 'otherIds') }),
 );
 
-export const siteData: SiteData = { spots, others, episodes };
+export const siteData: SiteData = { spots, others, episodes, airports: airportsJson };
 
 // 個別ページのHTMLに埋め込む、そのページの表示に必要な分だけのデータ。
 // 全データ（/data.json）は表示後に読み込まれる。
@@ -74,6 +85,7 @@ export function spotPageData(spot: Spot): SiteData {
     spots: [spot],
     others: others.filter((other) => other.spotId === spot.id),
     episodes: episodes.filter((ep) => spot.episodes.includes(ep.number)),
+    airports: [],
   };
 }
 
@@ -84,5 +96,6 @@ export function episodePageData(episode: Episode): SiteData {
     spots: spots.filter((spot) => spotIds.includes(spot.id)),
     others: pageOthers,
     episodes: [episode],
+    airports: [],
   };
 }

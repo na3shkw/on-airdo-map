@@ -9,8 +9,9 @@ import type {
 } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-import { INITIAL_BOUNDS, MAP_LABEL_FONT, MAP_STYLE_URL } from '../config';
-import type { Spot } from '../lib/data';
+import { INITIAL_BOUNDS, MAP_LABEL_FONT, MAP_STYLE_URL, MAX_BOUNDS } from '../config';
+import type { Airport, Spot } from '../lib/data';
+import { PLANE_PATH } from './Icons';
 
 /** 地図を移動させる指示。ids のスポットがすべて収まるように動く */
 export interface Camera {
@@ -21,6 +22,7 @@ export interface Camera {
 
 interface Props {
   spots: Spot[];
+  airports: Airport[];
   selectedId: string | null;
   /** 強調するスポット（エピソードを選んだときなど） */
   highlightIds: string[];
@@ -47,9 +49,18 @@ function boundsOf(ids: string[], spots: Spot[]): { bounds: [[number, number], [n
   };
 }
 
-const COLOR = { pin: '#1971c2', highlight: '#e8590c', selected: '#e03131', label: '#1c3d5a' };
+const COLOR = {
+  pin: '#1971c2',
+  hover: '#0b4a85',
+  highlight: '#e8590c',
+  selected: '#e03131',
+  label: '#1c3d5a',
+  airport: '#1c3d5a',
+  airportOff: '#6c757d',
+};
 // 上にあるレイヤーほど先に配置され、クリック判定でも優先される
-const LAYERS = ['spot-selected', 'spot-highlights', 'spot-pins', 'spot-dots'];
+const LAYERS = ['spot-selected', 'spot-highlights', 'spot-hover', 'spot-pins', 'spot-dots'];
+const DIMMED = 0.35; // エピソードを開いているあいだの、その回以外のピンの濃さ
 const SCALE = 2; // ピン画像の解像度
 
 function draw(width: number, height: number, paint: (ctx: CanvasRenderingContext2D) => void) {
@@ -79,9 +90,10 @@ const roundPin = (color: string, radius: number) =>
     dot(ctx, radius + 2, radius + 2, radius * 0.35, '#fff');
   });
 
-// 選択中のピン（しずく形。先端が地点を指す）
-const dropPin = (color: string) =>
-  draw(32, 42, (ctx) => {
+// しずく形のピン（先端が地点を指す）。選択中と、エピソードで強調中のピンに使う
+const dropPin = (color: string, scale = 1) =>
+  draw(32 * scale, 42 * scale, (ctx) => {
+    ctx.scale(scale, scale);
     ctx.beginPath();
     ctx.arc(16, 16, 13, 0.75 * Math.PI, 0.25 * Math.PI);
     ctx.lineTo(16, 40);
@@ -90,6 +102,19 @@ const dropPin = (color: string) =>
     ctx.fill();
     ctx.stroke();
     dot(ctx, 16, 16, 5, '#fff');
+  });
+
+// 空港のアイコン。AIRDO が就航している空港は塗りつぶし、していない空港は白抜きにする
+const airportIcon = (served: boolean) =>
+  draw(26, 26, (ctx) => {
+    dot(ctx, 13, 13, 11, served ? COLOR.airport : '#fff');
+    ctx.strokeStyle = served ? '#fff' : COLOR.airportOff;
+    ctx.stroke();
+    ctx.translate(13, 13);
+    ctx.scale(0.62, 0.62);
+    ctx.translate(-12, -12);
+    ctx.fillStyle = served ? '#fff' : COLOR.airportOff;
+    ctx.fill(new Path2D(PLANE_PATH));
   });
 
 // 背景地図の地名を日本語にする（OpenMapTiles系のスタイルは「ローマ字＋現地語」の併記のため）
@@ -103,10 +128,15 @@ function localizeLabels(map: MapLibreMap) {
 }
 
 function addSpotLayers(map: MapLibreMap) {
-  map.addImage('pin', roundPin(COLOR.pin, 9), { pixelRatio: SCALE });
-  map.addImage('pin-highlight', roundPin(COLOR.highlight, 11), { pixelRatio: SCALE });
-  map.addImage('pin-selected', dropPin(COLOR.selected), { pixelRatio: SCALE });
+  // 画像名は、地図のスタイルが持っている画像と重ならないよう app- を付ける
+  map.addImage('app-pin', roundPin(COLOR.pin, 9), { pixelRatio: SCALE });
+  map.addImage('app-pin-hover', roundPin(COLOR.hover, 11), { pixelRatio: SCALE });
+  map.addImage('app-pin-highlight', dropPin(COLOR.highlight, 0.85), { pixelRatio: SCALE });
+  map.addImage('app-pin-selected', dropPin(COLOR.selected), { pixelRatio: SCALE });
+  map.addImage('app-airport', airportIcon(false), { pixelRatio: SCALE });
+  map.addImage('app-airport-airdo', airportIcon(true), { pixelRatio: SCALE });
   map.addSource('spots', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+  map.addSource('airports', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
 
   const label: SymbolLayerSpecification['layout'] = {
     'text-field': ['get', 'name'],
@@ -122,6 +152,39 @@ function addSpotLayers(map: MapLibreMap) {
     'text-color': color,
     'text-halo-color': '#fff',
     'text-halo-width': 1.5,
+  });
+  // しずく形のピンの下に出すラベル
+  const dropLabel: SymbolLayerSpecification['layout'] = {
+    'text-field': ['get', 'name'],
+    'text-font': MAP_LABEL_FONT,
+    'text-size': 13,
+    'text-max-width': 9,
+    'text-anchor': 'top',
+    'text-offset': [0, 0.3],
+    'icon-anchor': 'bottom',
+    'icon-allow-overlap': true,
+  };
+
+  // 空港。ピンより下に置き、常に表示する
+  map.addLayer({
+    id: 'airports',
+    type: 'symbol',
+    source: 'airports',
+    layout: {
+      'icon-image': ['case', ['get', 'airdo'], 'app-airport-airdo', 'app-airport'],
+      'icon-allow-overlap': true,
+      'text-field': ['case', ['get', 'airdo'], ['concat', ['get', 'name'], '\nAIRDO就航'], ['get', 'name']],
+      'text-font': MAP_LABEL_FONT,
+      'text-size': 11,
+      'text-anchor': 'top',
+      'text-offset': [0, 1.1],
+      'text-optional': true,
+    },
+    paint: {
+      'text-color': ['case', ['get', 'airdo'], COLOR.airport, COLOR.airportOff],
+      'text-halo-color': '#fff',
+      'text-halo-width': 1.5,
+    },
   });
 
   // 間引かれたピンの位置に残す小さな点
@@ -141,8 +204,17 @@ function addSpotLayers(map: MapLibreMap) {
     id: 'spot-pins',
     type: 'symbol',
     source: 'spots',
-    layout: { ...label, 'icon-image': 'pin', 'symbol-sort-key': ['get', 'rank'] },
+    layout: { ...label, 'icon-image': 'app-pin', 'symbol-sort-key': ['get', 'rank'] },
     paint: labelPaint(COLOR.label),
+  });
+  // マウスを乗せたピン。大きくして、間引かれていた場合も名前を出す
+  map.addLayer({
+    id: 'spot-hover',
+    type: 'symbol',
+    source: 'spots',
+    filter: false,
+    layout: { ...label, 'icon-image': 'app-pin-hover', 'icon-allow-overlap': true, 'text-allow-overlap': true },
+    paint: { ...labelPaint(COLOR.hover), 'text-halo-width': 2 },
   });
   // 強調中・選択中のピンは衝突判定を無視して必ず表示する
   map.addLayer({
@@ -150,37 +222,27 @@ function addSpotLayers(map: MapLibreMap) {
     type: 'symbol',
     source: 'spots',
     filter: false,
-    layout: { ...label, 'icon-image': 'pin-highlight', 'icon-allow-overlap': true, 'symbol-sort-key': ['get', 'rank'] },
-    paint: labelPaint(COLOR.highlight),
+    layout: { ...dropLabel, 'icon-image': 'app-pin-highlight', 'text-optional': true, 'symbol-sort-key': ['get', 'rank'] },
+    paint: { ...labelPaint(COLOR.highlight), 'text-halo-width': 2 },
   });
   map.addLayer({
     id: 'spot-selected',
     type: 'symbol',
     source: 'spots',
     filter: false,
-    layout: {
-      'text-field': ['get', 'name'],
-      'text-font': MAP_LABEL_FONT,
-      'text-size': 13,
-      'text-max-width': 9,
-      'text-anchor': 'top',
-      'text-offset': [0, 0.3],
-      'text-allow-overlap': true,
-      'icon-image': 'pin-selected',
-      'icon-anchor': 'bottom',
-      'icon-allow-overlap': true,
-    },
-    paint: labelPaint(COLOR.selected),
+    layout: { ...dropLabel, 'icon-image': 'app-pin-selected', 'text-allow-overlap': true },
+    paint: { ...labelPaint(COLOR.selected), 'text-halo-width': 2 },
   });
 }
 
-export default function MapView({ spots, selectedId, highlightIds, camera, getPadding, onSelect }: Props) {
+export default function MapView({ spots, airports, selectedId, highlightIds, camera, getPadding, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const appliedCamera = useRef<Camera | null>(null);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const [ready, setReady] = useState(false);
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   useEffect(() => {
     let created: MapLibreMap | undefined;
@@ -196,6 +258,7 @@ export default function MapView({ spots, selectedId, highlightIds, camera, getPa
         style: MAP_STYLE_URL,
         bounds: initial ? initial.bounds : INITIAL_BOUNDS,
         fitBoundsOptions: initial ? { padding: getPadding(), maxZoom: SPOT_ZOOM } : { padding: 24 },
+        maxBounds: MAX_BOUNDS,
         // 北を上に固定する
         dragRotate: false,
         pitchWithRotate: false,
@@ -227,8 +290,11 @@ export default function MapView({ spots, selectedId, highlightIds, camera, getPa
         addSpotLayers(map);
         map.on('click', (e) => onSelectRef.current(spotAt(e.point)?.properties.id ?? null));
         map.on('mousemove', (e) => {
-          map.getCanvas().style.cursor = spotAt(e.point) ? 'pointer' : '';
+          const id: string | null = spotAt(e.point)?.properties.id ?? null;
+          map.getCanvas().style.cursor = id ? 'pointer' : '';
+          setHoveredId(id);
         });
+        map.on('mouseout', () => setHoveredId(null));
         mapRef.current = map;
         setReady(true);
       });
@@ -259,17 +325,44 @@ export default function MapView({ spots, selectedId, highlightIds, camera, getPa
 
   useEffect(() => {
     if (!ready) return;
+    mapRef.current!.getSource<GeoJSONSource>('airports')!.setData({
+      type: 'FeatureCollection',
+      features: airports.map((airport) => ({
+        type: 'Feature' as const,
+        geometry: { type: 'Point' as const, coordinates: [airport.lng, airport.lat] },
+        properties: { name: airport.name, airdo: airport.airdo },
+      })),
+    });
+  }, [ready, airports]);
+
+  useEffect(() => {
+    if (!ready) return;
     const map = mapRef.current!;
     const id: ExpressionSpecification = ['get', 'id'];
     const selected = selectedId ?? '';
+    // しずく形で出すピン（選択中・強調中）は、丸いピンと点を出さない
+    const drops = [...highlightIds, selected];
+    const hovered = hoveredId && !drops.includes(hoveredId) ? hoveredId : '';
     const filters: Record<string, FilterSpecification> = {
-      'spot-dots': ['!=', id, selected],
-      'spot-pins': ['!', ['in', id, ['literal', [...highlightIds, selected]]]],
+      'spot-dots': ['!', ['in', id, ['literal', drops]]],
+      'spot-pins': ['!', ['in', id, ['literal', [...drops, hovered]]]],
+      'spot-hover': ['==', id, hovered],
       'spot-highlights': ['all', ['in', id, ['literal', highlightIds]], ['!=', id, selected]],
       'spot-selected': ['==', id, selected],
     };
     for (const [layer, filter] of Object.entries(filters)) map.setFilter(layer, filter);
-  }, [ready, selectedId, highlightIds]);
+  }, [ready, selectedId, highlightIds, hoveredId]);
+
+  // エピソードを開いているあいだは、その回以外のピンを薄くして強調中のピンを目立たせる
+  useEffect(() => {
+    if (!ready) return;
+    const map = mapRef.current!;
+    const opacity = highlightIds.length ? DIMMED : 1;
+    map.setPaintProperty('spot-pins', 'icon-opacity', opacity);
+    map.setPaintProperty('spot-pins', 'text-opacity', opacity);
+    map.setPaintProperty('spot-dots', 'circle-opacity', opacity);
+    map.setPaintProperty('spot-dots', 'circle-stroke-opacity', opacity);
+  }, [ready, highlightIds]);
 
   useEffect(() => {
     // 同じ指示では一度だけ動かす（あとから全データが届いても動かし直さない）

@@ -1,0 +1,86 @@
+[
+  {
+    "iata": "CTS",
+    "name": "新千歳空港",
+    "lat": 42.784,
+    "lng": 141.68329,
+    "airdo": true
+  },
+  {
+    "iata": "OKD",
+    "name": "札幌丘珠空港",
+    "lat": 43.11637,
+    "lng": 141.38146,
+    "airdo": false
+  },
+  {
+    "iata": "HKD",
+    "name": "函館空港",
+    "lat": 41.77027,
+    "lng": 140.82384,
+    "airdo": true
+  },
+  {
+    "iata": "AKJ",
+    "name": "旭川空港",
+    "lat": 43.66869,
+    "lng": 142.44705,
+    "airdo": true
+  },
+  {
+    "iata": "KUH",
+    "name": "釧路空港",
+    "lat": 43.04286,
+    "lng": 144.19262,
+    "airdo": true
+  },
+  {
+    "iata": "OBO",
+    "name": "とかち帯広空港",
+    "lat": 42.7313,
+    "lng": 143.21793,
+    "airdo": true
+  },
+  {
+    "iata": "MMB",
+    "name": "女満別空港",
+    "lat": 43.88087,
+    "lng": 144.16359,
+    "airdo": true
+  },
+  {
+    "iata": "SHB",
+    "name": "中標津空港",
+    "lat": 43.57685,
+    "lng": 144.95709,
+    "airdo": false
+  },
+  {
+    "iata": "MBE",
+    "name": "オホーツク紋別空港",
+    "lat": 44.30265,
+    "lng": 143.40528,
+    "airdo": false
+  },
+  {
+    "iata": "WKJ",
+    "name": "稚内空港",
+    "lat": 45.40377,
+    "lng": 141.79937,
+    "airdo": false
+  },
+  {
+    "iata": "RIS",
+    "name": "利尻空港",
+    "lat": 45.24327,
+    "lng": 141.19104,
+    "airdo": false
+  },
+  {
+    "iata": "OIR",
+    "name": "奥尻空港",
+    "lat": 42.07153,
+    "lng": 139.43314,
+    "airdo": false
+  }
+]

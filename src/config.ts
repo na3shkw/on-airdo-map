@@ -8,6 +8,12 @@ export const MAP_STYLE_URL: string =
   import.meta.env.PUBLIC_MAP_STYLE_URL ?? 'https://tiles.openfreemap.org/styles/liberty';
 export const MAP_LABEL_FONT = ['Noto Sans Regular'];
 
+// 地図を動かせる範囲。縦長・横長どちらの画面でも北海道全体が収まるよう、広めに取っている
+export const MAX_BOUNDS: [[number, number], [number, number]] = [
+  [132, 36],
+  [153, 51],
+];
+
 // 初期表示の範囲（北海道全体）。[西, 南], [東, 北]
 export const INITIAL_BOUNDS: [[number, number], [number, number]] = [
   [139.3, 41.3],

@@ -1,6 +1,7 @@
 import type { ComponentChildren } from 'preact';
 import { useEffect, useRef } from 'preact/hooks';
 import { WIDE } from '../config';
+import { Icon } from './Icons';
 
 interface Props {
   open: boolean;
@@ -80,9 +81,7 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
       <div ref={sheet} class="panel-sheet">
         <button type="button" class="panel-handle" aria-label="パネルの高さを切り替える" onClick={toggleHeight} />
         <button type="button" class="panel-close icon-button" aria-label="閉じる" onClick={onClose}>
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
-            <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          </svg>
+          <Icon name="close" />
         </button>
         {children}
       </div>

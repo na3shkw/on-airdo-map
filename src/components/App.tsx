@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { SITE_NAME, WIDE } from '../config';
-import type { Episode, SiteData, Spot } from '../lib/data';
+import type { Airport, Episode, SiteData, Spot } from '../lib/data';
 import { pageTitle, panelPath, parsePath, type PanelState } from '../lib/route';
 import { buildIndex } from '../lib/search';
 import About from './About';
+import { IconSprite } from './Icons';
 import MapView, { type Camera } from './MapView';
 import Panel from './Panel';
 import { EpisodePanel, type Lookup, SpotPanel } from './PanelContent';
@@ -16,6 +17,7 @@ interface Props {
 
 const NO_IDS: string[] = [];
 const NO_SPOTS: Spot[] = [];
+const NO_AIRPORTS: Airport[] = [];
 const MARGIN = 48; // 地図を動かすとき、ピンとラベルが端で切れないための余白
 
 const cameraFor = (panel: PanelState | null, data: SiteData | undefined): Camera | null =>
@@ -127,17 +129,19 @@ export default function App({ initial }: Props) {
 
   return (
     <>
+      <IconSprite />
       <header ref={topbar} class="topbar">
         <div class="brand">
           <h1>{SITE_NAME}</h1>
           <span class="badge">非公式ファンサイト</span>
-          <About />
+          <About airports={data?.airports ?? NO_AIRPORTS} />
         </div>
         <SearchBox index={index} onSpot={openSpot} onEpisode={openEpisode} />
       </header>
       <main>
         <MapView
           spots={data?.spots ?? NO_SPOTS}
+          airports={data?.airports ?? NO_AIRPORTS}
           selectedId={panel?.type === 'spot' ? panel.id : null}
           highlightIds={highlightIds}
           camera={camera}
