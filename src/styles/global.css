@@ -1,0 +1,88 @@
+:root {
+  --gap: 0.75rem;
+  --surface: #fff;
+  --text: #1f2933;
+  --text-sub: #52606d;
+  --shadow: 0 1px 4px rgb(0 0 0 / 0.3);
+  --target-size: 24px;
+  color-scheme: light;
+  font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  color: var(--text);
+}
+
+/* タッチ操作では操作対象を大きくする */
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+/* 地図は全画面。スマホのアドレスバーの出入りに追従させるため dvh を使う */
+.map {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  inline-size: 100%;
+  block-size: 100dvh;
+}
+
+/* 左上に浮かせる見出し。ノッチやシステムバーを避ける */
+.site-header {
+  position: fixed;
+  z-index: 1;
+  inset-block-start: max(var(--gap), env(safe-area-inset-top, 0px));
+  inset-inline-start: max(var(--gap), env(safe-area-inset-left, 0px));
+  max-inline-size: calc(100% - 2 * var(--gap) - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.site-header p {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--text-sub);
+}
+
+/* MapLibre のコントロール */
+.maplibregl-ctrl-bottom-left,
+.maplibregl-ctrl-bottom-right {
+  padding-block-end: env(safe-area-inset-bottom, 0px);
+}
+
+.maplibregl-ctrl-bottom-left {
+  padding-inline-start: env(safe-area-inset-left, 0px);
+}
+
+.maplibregl-ctrl-bottom-right {
+  padding-inline-end: env(safe-area-inset-right, 0px);
+}
+
+.maplibregl-ctrl-group button {
+  inline-size: max(29px, var(--target-size));
+  block-size: max(29px, var(--target-size));
+}

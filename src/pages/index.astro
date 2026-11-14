@@ -1,15 +1,15 @@
 ---
-import episodes from '../../data/episodes.json';
-import spots from '../../data/spots.json';
+import App from '../components/App';
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, SITE_NOTICE } from '../config';
 ---
-<html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ON-AIRDO マップ</title>
-  </head>
-  <body>
-    <h1>ON-AIRDO マップ</h1>
-    <p>エピソード {episodes.length} 件 / スポット {spots.length} 件</p>
-  </body>
-</html>
+
+<Base description={`ポッドキャスト「ON-AIRDO 声で旅する北海道」で紹介された場所を地図で探せます。${SITE_NOTICE}`}>
+  <header class="site-header">
+    <h1>{SITE_NAME}</h1>
+    <p>{SITE_NOTICE}</p>
+  </header>
+  <main>
+    <App client:load />
+  </main>
+</Base>

@@ -1,1 +1,997 @@
-{}
+{
+  "dfwouszc8e": {
+    "lat": 43.85677,
+    "lng": 144.49912,
+    "sample": true
+  },
+  "ll1k7kg6ad": {
+    "lat": 43.87057,
+    "lng": 144.45418,
+    "sample": true
+  },
+  "wm58j9uzmx": {
+    "lat": 43.87864,
+    "lng": 144.43527,
+    "sample": true
+  },
+  "4yf00vgv3w": {
+    "lat": 43.23746,
+    "lng": 143.51671,
+    "sample": true
+  },
+  "0nsia8n2fq": {
+    "lat": 43.22256,
+    "lng": 143.51281,
+    "sample": true
+  },
+  "ungt4io3b6": {
+    "lat": 43.22691,
+    "lng": 143.5187,
+    "sample": true
+  },
+  "834m3ich8s": {
+    "lat": 42.94733,
+    "lng": 143.16375,
+    "sample": true
+  },
+  "jwevryorln": {
+    "lat": 42.83793,
+    "lng": 141.67914,
+    "sample": true
+  },
+  "p41v1jxtzd": {
+    "lat": 42.81044,
+    "lng": 141.62469,
+    "sample": true
+  },
+  "nqj8u5uzrj": {
+    "lat": 42.3831,
+    "lng": 141.11378,
+    "sample": true
+  },
+  "cjnu37vmk2": {
+    "lat": 42.4042,
+    "lng": 141.13689,
+    "sample": true
+  },
+  "jo24nxck2x": {
+    "lat": 42.40519,
+    "lng": 141.14849,
+    "sample": true
+  },
+  "truxjradqr": {
+    "lat": 42.39774,
+    "lng": 141.14463,
+    "sample": true
+  },
+  "1mdj48cv8d": {
+    "lat": 42.44039,
+    "lng": 141.10075,
+    "sample": true
+  },
+  "1z69ixhybl": {
+    "lat": 42.40437,
+    "lng": 141.1271,
+    "sample": true
+  },
+  "5ybznrp8yp": {
+    "lat": 42.52452,
+    "lng": 141.32626,
+    "sample": true
+  },
+  "h2o7jo1ot6": {
+    "lat": 43.86908,
+    "lng": 141.50798,
+    "sample": true
+  },
+  "xycdlm7juq": {
+    "lat": 43.00739,
+    "lng": 143.22103,
+    "sample": true
+  },
+  "ss43x5tt4q": {
+    "lat": 42.95366,
+    "lng": 143.19817,
+    "sample": true
+  },
+  "ex11wamrju": {
+    "lat": 43.03747,
+    "lng": 141.32189,
+    "sample": true
+  },
+  "6nsim5tj2z": {
+    "lat": 43.06138,
+    "lng": 141.34111,
+    "sample": true
+  },
+  "aijqkqyybt": {
+    "lat": 43.07855,
+    "lng": 141.3395,
+    "sample": true
+  },
+  "oownz6badf": {
+    "lat": 43.06058,
+    "lng": 141.31636,
+    "sample": true
+  },
+  "4ew8axxrzu": {
+    "lat": 43.61568,
+    "lng": 142.45465,
+    "sample": true
+  },
+  "1wgqeciqqa": {
+    "lat": 43.41647,
+    "lng": 145.1582,
+    "sample": true
+  },
+  "prn47vttlq": {
+    "lat": 42.83227,
+    "lng": 141.61442,
+    "sample": true
+  },
+  "f4uubwimab": {
+    "lat": 43.07159,
+    "lng": 145.14167,
+    "sample": true
+  },
+  "r7oodk8tr0": {
+    "lat": 44.03746,
+    "lng": 144.25354,
+    "sample": true
+  },
+  "hlesrbifzm": {
+    "lat": 43.99267,
+    "lng": 144.25679,
+    "sample": true
+  },
+  "n3y7ggd9vq": {
+    "lat": 44.01654,
+    "lng": 144.24333,
+    "sample": true
+  },
+  "9gveroyohk": {
+    "lat": 42.77558,
+    "lng": 141.69315,
+    "sample": true
+  },
+  "ifms7g1nqr": {
+    "lat": 44.02184,
+    "lng": 144.24123,
+    "sample": true
+  },
+  "qgf0rg5akt": {
+    "lat": 43.10383,
+    "lng": 145.16661,
+    "sample": true
+  },
+  "lh2v73c7n7": {
+    "lat": 43.07317,
+    "lng": 145.16302,
+    "sample": true
+  },
+  "n2asr6ausx": {
+    "lat": 42.54295,
+    "lng": 141.35846,
+    "sample": true
+  },
+  "p8m8s2ovmx": {
+    "lat": 44.00621,
+    "lng": 145.18838,
+    "sample": true
+  },
+  "fpktyfy050": {
+    "lat": 44.00683,
+    "lng": 145.22951,
+    "sample": true
+  },
+  "obs1xolzb9": {
+    "lat": 44.3638,
+    "lng": 141.71825,
+    "sample": true
+  },
+  "2ot1ctrgcv": {
+    "lat": 44.37854,
+    "lng": 141.72706,
+    "sample": true
+  },
+  "33k5fhe7wv": {
+    "lat": 41.74615,
+    "lng": 140.73366,
+    "sample": true
+  },
+  "lmpfw4q6gj": {
+    "lat": 42.59174,
+    "lng": 140.81663,
+    "sample": true
+  },
+  "7ehgqy2mx3": {
+    "lat": 42.55063,
+    "lng": 140.82784,
+    "sample": true
+  },
+  "e58ory906g": {
+    "lat": 42.56261,
+    "lng": 140.79416,
+    "sample": true
+  },
+  "1hieseq0p3": {
+    "lat": 42.53888,
+    "lng": 140.81527,
+    "sample": true
+  },
+  "u5udkxeti4": {
+    "lat": 43.06892,
+    "lng": 141.36937,
+    "sample": true
+  },
+  "4hggarilft": {
+    "lat": 43.05939,
+    "lng": 141.33356,
+    "sample": true
+  },
+  "dqxdc4f3ws": {
+    "lat": 43.24454,
+    "lng": 143.25565,
+    "sample": true
+  },
+  "v2q0vfoe3k": {
+    "lat": 43.21191,
+    "lng": 143.31644,
+    "sample": true
+  },
+  "r3d5nj05dt": {
+    "lat": 41.75103,
+    "lng": 140.7155,
+    "sample": true
+  },
+  "b2uqt8s3wv": {
+    "lat": 41.74616,
+    "lng": 140.70197,
+    "sample": true
+  },
+  "fjbi0qdvto": {
+    "lat": 41.77274,
+    "lng": 140.74887,
+    "sample": true
+  },
+  "xxhiogftua": {
+    "lat": 41.75334,
+    "lng": 140.77006,
+    "sample": true
+  },
+  "kh2l97y4rs": {
+    "lat": 42.55778,
+    "lng": 141.36073,
+    "sample": true
+  },
+  "fqu1jdfiyj": {
+    "lat": 42.55898,
+    "lng": 141.35528,
+    "sample": true
+  },
+  "1t0u8z2umy": {
+    "lat": 42.57548,
+    "lng": 141.37166,
+    "sample": true
+  },
+  "vivrbp4cno": {
+    "lat": 42.56423,
+    "lng": 141.3632,
+    "sample": true
+  },
+  "p66hct71mc": {
+    "lat": 42.5274,
+    "lng": 141.35479,
+    "sample": true
+  },
+  "zqvh1b4bov": {
+    "lat": 42.53227,
+    "lng": 141.38506,
+    "sample": true
+  },
+  "45pban3dtr": {
+    "lat": 42.54099,
+    "lng": 141.3278,
+    "sample": true
+  },
+  "bjpcsr7pnl": {
+    "lat": 42.89734,
+    "lng": 143.20032,
+    "sample": true
+  },
+  "0ob0733jy3": {
+    "lat": 42.93115,
+    "lng": 143.20575,
+    "sample": true
+  },
+  "ke4q81z05j": {
+    "lat": 42.915,
+    "lng": 143.18992,
+    "sample": true
+  },
+  "b1z9cm5jva": {
+    "lat": 42.98035,
+    "lng": 143.17103,
+    "sample": true
+  },
+  "dlb21e4foa": {
+    "lat": 42.89907,
+    "lng": 143.20194,
+    "sample": true
+  },
+  "5sfdn0m64y": {
+    "lat": 44.37412,
+    "lng": 143.33178,
+    "sample": true
+  },
+  "usxtf2n63h": {
+    "lat": 44.35543,
+    "lng": 143.31416,
+    "sample": true
+  },
+  "kmhw4eadfk": {
+    "lat": 44.34115,
+    "lng": 143.32214,
+    "sample": true
+  },
+  "xai9inu3wp": {
+    "lat": 43.04698,
+    "lng": 141.39349,
+    "sample": true
+  },
+  "k1vp53diu2": {
+    "lat": 43.03831,
+    "lng": 141.33316,
+    "sample": true
+  },
+  "y0wkzryfm7": {
+    "lat": 43.88248,
+    "lng": 141.50045,
+    "sample": true
+  },
+  "s9rtaicuz5": {
+    "lat": 44.38079,
+    "lng": 141.73122,
+    "sample": true
+  },
+  "wla32ccfsi": {
+    "lat": 44.3377,
+    "lng": 141.71175,
+    "sample": true
+  },
+  "o0dxhrr4dl": {
+    "lat": 43.96891,
+    "lng": 141.65675,
+    "sample": true
+  },
+  "4y2b12i4vy": {
+    "lat": 43.83965,
+    "lng": 144.5698,
+    "sample": true
+  },
+  "jpphn0zmmm": {
+    "lat": 43.81982,
+    "lng": 144.61748,
+    "sample": true
+  },
+  "if91hvhkev": {
+    "lat": 43.48552,
+    "lng": 144.4652,
+    "sample": true
+  },
+  "g6g6qf3gxw": {
+    "lat": 43.46251,
+    "lng": 144.48078,
+    "sample": true
+  },
+  "jante5ko1b": {
+    "lat": 43.08456,
+    "lng": 141.32264,
+    "sample": true
+  },
+  "ib2hj2qe6r": {
+    "lat": 41.74757,
+    "lng": 140.76828,
+    "sample": true
+  },
+  "jc22pdi81q": {
+    "lat": 42.56575,
+    "lng": 141.35699,
+    "sample": true
+  },
+  "3inazkn7qt": {
+    "lat": 43.16853,
+    "lng": 140.96946,
+    "sample": true
+  },
+  "ay7brc1erh": {
+    "lat": 43.21451,
+    "lng": 140.96856,
+    "sample": true
+  },
+  "2k830922kf": {
+    "lat": 43.19998,
+    "lng": 140.99943,
+    "sample": true
+  },
+  "uui1xp60fy": {
+    "lat": 43.219,
+    "lng": 141.02312,
+    "sample": true
+  },
+  "32ltat6n9x": {
+    "lat": 43.06321,
+    "lng": 141.32398,
+    "sample": true
+  },
+  "m715hv9wbg": {
+    "lat": 43.05249,
+    "lng": 141.32428,
+    "sample": true
+  },
+  "dtnn4h7czo": {
+    "lat": 43.07982,
+    "lng": 141.38259,
+    "sample": true
+  },
+  "mxth9rf90z": {
+    "lat": 43.08845,
+    "lng": 141.3139,
+    "sample": true
+  },
+  "eoioicmy66": {
+    "lat": 43.0885,
+    "lng": 141.31415,
+    "sample": true
+  },
+  "r2p1yfguj8": {
+    "lat": 42.33843,
+    "lng": 141.00441,
+    "sample": true
+  },
+  "dcrwh4c9fw": {
+    "lat": 42.55801,
+    "lng": 141.38227,
+    "sample": true
+  },
+  "065t3rif4m": {
+    "lat": 42.42898,
+    "lng": 141.13631,
+    "sample": true
+  },
+  "76y6suvhud": {
+    "lat": 43.82961,
+    "lng": 144.48579,
+    "sample": true
+  },
+  "ar5oqjovy6": {
+    "lat": 43.18636,
+    "lng": 141.77368,
+    "sample": true
+  },
+  "a7amrvklzp": {
+    "lat": 43.09436,
+    "lng": 145.13073,
+    "sample": true
+  },
+  "s9i9or9iqx": {
+    "lat": 42.80313,
+    "lng": 141.6482,
+    "sample": true
+  },
+  "4nj6jdh4xy": {
+    "lat": 42.84567,
+    "lng": 141.64459,
+    "sample": true
+  },
+  "23ur29c9lg": {
+    "lat": 42.79991,
+    "lng": 141.66059,
+    "sample": true
+  },
+  "4y6lmqmk16": {
+    "lat": 42.80466,
+    "lng": 141.62058,
+    "sample": true
+  },
+  "4mhrlppugu": {
+    "lat": 42.83734,
+    "lng": 141.66548,
+    "sample": true
+  },
+  "gin6zseeia": {
+    "lat": 42.81264,
+    "lng": 141.66263,
+    "sample": true
+  },
+  "ix8trqq66i": {
+    "lat": 42.8154,
+    "lng": 141.62584,
+    "sample": true
+  },
+  "fn7ybuhbvn": {
+    "lat": 42.84233,
+    "lng": 141.68981,
+    "sample": true
+  },
+  "ce248pgahq": {
+    "lat": 42.8122,
+    "lng": 141.64768,
+    "sample": true
+  },
+  "wq0scvwm7z": {
+    "lat": 42.77463,
+    "lng": 141.69334,
+    "sample": true
+  },
+  "hrkiqy2ctc": {
+    "lat": 42.77566,
+    "lng": 141.69327,
+    "sample": true
+  },
+  "5cd3p0hr2a": {
+    "lat": 43.57046,
+    "lng": 142.43672,
+    "sample": true
+  },
+  "fgjitngqot": {
+    "lat": 42.77513,
+    "lng": 141.69272,
+    "sample": true
+  },
+  "ej2zt4k9x8": {
+    "lat": 45.40989,
+    "lng": 141.68873,
+    "sample": true
+  },
+  "uumakfrh7h": {
+    "lat": 45.39292,
+    "lng": 141.71202,
+    "sample": true
+  },
+  "28jmxel7qd": {
+    "lat": 45.41587,
+    "lng": 141.69631,
+    "sample": true
+  },
+  "5xtngs64hu": {
+    "lat": 45.44058,
+    "lng": 141.65309,
+    "sample": true
+  },
+  "udt4ezcufk": {
+    "lat": 45.41181,
+    "lng": 141.67163,
+    "sample": true
+  },
+  "uz2nhckmu9": {
+    "lat": 45.42096,
+    "lng": 141.64897,
+    "sample": true
+  },
+  "b0krkcxtj6": {
+    "lat": 45.09397,
+    "lng": 141.73916,
+    "sample": true
+  },
+  "fsxu30drs3": {
+    "lat": 45.11759,
+    "lng": 141.76824,
+    "sample": true
+  },
+  "0mtnivb7oz": {
+    "lat": 45.08225,
+    "lng": 141.75325,
+    "sample": true
+  },
+  "gllewdynvx": {
+    "lat": 43.05349,
+    "lng": 141.38922,
+    "sample": true
+  },
+  "spuxyejebf": {
+    "lat": 44.04563,
+    "lng": 144.25668,
+    "sample": true
+  },
+  "cb4scjuxcx": {
+    "lat": 43.06041,
+    "lng": 141.37669,
+    "sample": true
+  },
+  "pebprbb0mm": {
+    "lat": 41.4262,
+    "lng": 140.12149,
+    "sample": true
+  },
+  "i7eu4cym5k": {
+    "lat": 43.01251,
+    "lng": 144.39842,
+    "sample": true
+  },
+  "40m6cy59xo": {
+    "lat": 45.41431,
+    "lng": 141.65531,
+    "sample": true
+  },
+  "k4r96iuk55": {
+    "lat": 43.84154,
+    "lng": 141.49043,
+    "sample": true
+  },
+  "26qkw6cj52": {
+    "lat": 42.40751,
+    "lng": 141.11926,
+    "sample": true
+  },
+  "sj30t76731": {
+    "lat": 42.42431,
+    "lng": 141.1389,
+    "sample": true
+  },
+  "f6c7of221m": {
+    "lat": 44.28886,
+    "lng": 142.63108,
+    "sample": true
+  },
+  "edgv0i05ea": {
+    "lat": 44.32326,
+    "lng": 142.64275,
+    "sample": true
+  },
+  "gleiquotma": {
+    "lat": 43.18431,
+    "lng": 141.81082,
+    "sample": true
+  },
+  "b9qw44x60g": {
+    "lat": 43.3134,
+    "lng": 145.60203,
+    "sample": true
+  },
+  "6perg8adta": {
+    "lat": 43.82994,
+    "lng": 143.91125,
+    "sample": true
+  },
+  "w8nge6w9y0": {
+    "lat": 43.78638,
+    "lng": 143.86513,
+    "sample": true
+  },
+  "4xr19g0xtj": {
+    "lat": 43.74445,
+    "lng": 142.35401,
+    "sample": true
+  },
+  "15x70vyy1l": {
+    "lat": 43.75481,
+    "lng": 142.40458,
+    "sample": true
+  },
+  "83ehonlown": {
+    "lat": 43.7873,
+    "lng": 142.38425,
+    "sample": true
+  },
+  "aq9ogjceip": {
+    "lat": 43.76704,
+    "lng": 142.37462,
+    "sample": true
+  },
+  "vhbr1moma1": {
+    "lat": 43.57077,
+    "lng": 142.42645,
+    "sample": true
+  },
+  "s4a8p8jjtv": {
+    "lat": 43.78874,
+    "lng": 142.37108,
+    "sample": true
+  },
+  "oqmu53dhz6": {
+    "lat": 43.72878,
+    "lng": 142.07717,
+    "sample": true
+  },
+  "asyyhkr1a7": {
+    "lat": 43.74112,
+    "lng": 142.01857,
+    "sample": true
+  },
+  "j1w322a797": {
+    "lat": 43.68506,
+    "lng": 142.52199,
+    "sample": true
+  },
+  "zh2s3dilrm": {
+    "lat": 43.67703,
+    "lng": 142.47425,
+    "sample": true
+  },
+  "cmmwzhazxv": {
+    "lat": 43.67349,
+    "lng": 142.5453,
+    "sample": true
+  },
+  "adfoylsyh9": {
+    "lat": 43.70333,
+    "lng": 142.54326,
+    "sample": true
+  },
+  "ioddz158bt": {
+    "lat": 42.28564,
+    "lng": 141.00236,
+    "sample": true
+  },
+  "x0iv2w219a": {
+    "lat": 43.18376,
+    "lng": 140.96607,
+    "sample": true
+  },
+  "8cifstegoe": {
+    "lat": 43.2067,
+    "lng": 141.02047,
+    "sample": true
+  },
+  "245rh8gx68": {
+    "lat": 43.17528,
+    "lng": 140.99144,
+    "sample": true
+  },
+  "pbgntz0iii": {
+    "lat": 43.16191,
+    "lng": 140.99442,
+    "sample": true
+  },
+  "0kfxc2dvi1": {
+    "lat": 43.0861,
+    "lng": 141.3471,
+    "sample": true
+  },
+  "118qezmy7x": {
+    "lat": 43.05744,
+    "lng": 141.3378,
+    "sample": true
+  },
+  "jfdw2flcs0": {
+    "lat": 43.07677,
+    "lng": 141.34358,
+    "sample": true
+  },
+  "hbu0tlhj3d": {
+    "lat": 43.04927,
+    "lng": 141.39498,
+    "sample": true
+  },
+  "6dv0kcjtio": {
+    "lat": 43.04662,
+    "lng": 141.35215,
+    "sample": true
+  },
+  "mv7ynv20md": {
+    "lat": 43.05634,
+    "lng": 141.33478,
+    "sample": true
+  },
+  "gjrpeyh2eg": {
+    "lat": 44.35095,
+    "lng": 143.33199,
+    "sample": true
+  },
+  "e8fuyrtio0": {
+    "lat": 44.07538,
+    "lng": 143.50508,
+    "sample": true
+  },
+  "8wn6aev31v": {
+    "lat": 44.06683,
+    "lng": 143.50803,
+    "sample": true
+  },
+  "mahper721d": {
+    "lat": 43.31865,
+    "lng": 142.37886,
+    "sample": true
+  },
+  "mb927256d7": {
+    "lat": 43.31566,
+    "lng": 142.38868,
+    "sample": true
+  },
+  "4l8cbqoy7a": {
+    "lat": 41.77047,
+    "lng": 140.71765,
+    "sample": true
+  },
+  "yp8m253iha": {
+    "lat": 43.3438,
+    "lng": 145.62038,
+    "sample": true
+  },
+  "m1ht4gyk9v": {
+    "lat": 43.05204,
+    "lng": 141.32374,
+    "sample": true
+  },
+  "blgo8ufl62": {
+    "lat": 43.39748,
+    "lng": 145.08232,
+    "sample": true
+  },
+  "7qy030bbt2": {
+    "lat": 43.06631,
+    "lng": 141.33929,
+    "sample": true
+  },
+  "xajnko7a9r": {
+    "lat": 43.16809,
+    "lng": 140.95406,
+    "sample": true
+  },
+  "fe8p1dmq8e": {
+    "lat": 42.99728,
+    "lng": 144.41346,
+    "sample": true
+  },
+  "hjc06a791u": {
+    "lat": 42.97868,
+    "lng": 144.42342,
+    "sample": true
+  },
+  "qota4av3gs": {
+    "lat": 42.99618,
+    "lng": 144.36706,
+    "sample": true
+  },
+  "4wfcuckz3e": {
+    "lat": 43.00496,
+    "lng": 144.35991,
+    "sample": true
+  },
+  "ilw117gigd": {
+    "lat": 43.81534,
+    "lng": 144.63739,
+    "sample": true
+  },
+  "j6wy4olkpc": {
+    "lat": 42.77503,
+    "lng": 141.69174,
+    "sample": true
+  },
+  "7edhfksezh": {
+    "lat": 41.75553,
+    "lng": 140.76252,
+    "sample": true
+  },
+  "tw0nv4tia6": {
+    "lat": 43.08465,
+    "lng": 141.39332,
+    "sample": true
+  },
+  "7ieckflr2b": {
+    "lat": 43.04304,
+    "lng": 141.36004,
+    "sample": true
+  },
+  "zbjgkxl1n3": {
+    "lat": 44.00212,
+    "lng": 144.28547,
+    "sample": true
+  },
+  "lm79i27b5e": {
+    "lat": 44.0461,
+    "lng": 144.24614,
+    "sample": true
+  },
+  "8exnbcb0zq": {
+    "lat": 44.04551,
+    "lng": 144.28236,
+    "sample": true
+  },
+  "mjik84ccur": {
+    "lat": 43.77795,
+    "lng": 142.40309,
+    "sample": true
+  },
+  "wg73hejw4n": {
+    "lat": 43.80785,
+    "lng": 143.8658,
+    "sample": true
+  },
+  "v1v1e61e9z": {
+    "lat": 43.82707,
+    "lng": 143.90972,
+    "sample": true
+  },
+  "cgucfimmlb": {
+    "lat": 43.88032,
+    "lng": 144.16435,
+    "sample": true
+  },
+  "73own2y1fe": {
+    "lat": 42.54584,
+    "lng": 141.37299,
+    "sample": true
+  },
+  "53puplqcet": {
+    "lat": 44.01547,
+    "lng": 145.19258,
+    "sample": true
+  },
+  "9plhj1i836": {
+    "lat": 43.49918,
+    "lng": 144.45455,
+    "sample": true
+  },
+  "db40uxo7n0": {
+    "lat": 44.74057,
+    "lng": 142.27905,
+    "sample": true
+  },
+  "n5ohv0azjh": {
+    "lat": 44.73468,
+    "lng": 142.27978,
+    "sample": true
+  },
+  "drssxkceko": {
+    "lat": 43.23024,
+    "lng": 143.30861,
+    "sample": true
+  },
+  "df6z21z4r5": {
+    "lat": 43.03262,
+    "lng": 141.33882,
+    "sample": true
+  },
+  "1segli8lpr": {
+    "lat": 43.3786,
+    "lng": 145.11129,
+    "sample": true
+  },
+  "fwbi7sad1n": {
+    "lat": 42.95998,
+    "lng": 144.41745,
+    "sample": true
+  },
+  "zias9i89cq": {
+    "lat": 42.32283,
+    "lng": 140.9474,
+    "sample": true
+  },
+  "caeqxx19fo": {
+    "lat": 42.31727,
+    "lng": 140.97779,
+    "sample": true
+  },
+  "1ezdowkijo": {
+    "lat": 42.33947,
+    "lng": 140.95499,
+    "sample": true
+  },
+  "tiw5pt3iqx": {
+    "lat": 42.32031,
+    "lng": 140.94162,
+    "sample": true
+  },
+  "r8d0s2fp75": {
+    "lat": 42.32824,
+    "lng": 141.00425,
+    "sample": true
+  },
+  "bl7xharuv9": {
+    "lat": 42.30742,
+    "lng": 140.987,
+    "sample": true
+  },
+  "t6asaf2b2z": {
+    "lat": 42.3173,
+    "lng": 141.00978,
+    "sample": true
+  },
+  "10xppgk7g0": {
+    "lat": 42.30602,
+    "lng": 140.94938,
+    "sample": true
+  }
+}
