@@ -1,9 +1,9 @@
 ---
 import App from '../components/App';
 import Base from '../layouts/Base.astro';
-import { SITE_NOTICE } from '../config';
+import { PODCAST_NAME, SITE_NOTICE } from '../config';
 ---
 
-<Base description={`ポッドキャスト「ON-AIRDO 声で旅する北海道」で紹介された場所を地図で探せます。${SITE_NOTICE}`}>
+<Base description={`ポッドキャスト「${PODCAST_NAME}」で紹介された場所を地図で探せます。${SITE_NOTICE}`}>
   <App client:load />
 </Base>

@@ -1,5 +1,5 @@
 import { useRef } from 'preact/hooks';
-import { PODCAST_URL, SITE_NAME, SITE_NOTICE } from '../config';
+import { PODCAST_NAME, PODCAST_URL, SITE_NAME, SITE_NOTICE } from '../config';
 
 // 「このサイトについて」。ネイティブの <dialog> をモーダルで開く
 export default function About() {
@@ -16,7 +16,7 @@ export default function About() {
       <dialog ref={dialog} class="about" aria-labelledby="about-title" {...{ closedby: 'any' }}>
         <h2 id="about-title">{SITE_NAME}について</h2>
         <p>
-          ポッドキャスト「ON-AIRDO 声で旅する北海道」で紹介された場所を、地図で探せるサイトです。
+          ポッドキャスト「{PODCAST_NAME}」で紹介された場所を、地図で探せるサイトです。
           各エピソードの概要欄に掲載されている情報をもとにしています。
         </p>
         <p>

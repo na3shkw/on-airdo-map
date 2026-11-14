@@ -1,0 +1,21 @@
+---
+import App from '../../components/App';
+import Base from '../../layouts/Base.astro';
+import { PODCAST_NAME, SITE_NOTICE } from '../../config';
+import { siteData, spotPageData, type Spot } from '../../lib/data';
+import { pageTitle } from '../../lib/route';
+
+export const getStaticPaths = () => siteData.spots.map((spot) => ({ params: { id: spot.id }, props: { spot } }));
+
+interface Props {
+  spot: Spot;
+}
+
+const { spot } = Astro.props;
+const episodes = spot.episodes.map((number) => `#${number}`).join('、');
+const description = `${spot.name}${spot.region ? `（${spot.region}）` : ''}は、ポッドキャスト「${PODCAST_NAME}」の ${episodes} で紹介されました。${SITE_NOTICE}`;
+---
+
+<Base title={pageTitle({ spot })} description={description}>
+  <App client:load initial={{ panel: { type: 'spot', id: spot.id }, data: spotPageData(spot) }} />
+</Base>

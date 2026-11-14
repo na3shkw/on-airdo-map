@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { SITE_NAME, WIDE } from '../config';
 import type { Episode, SiteData, Spot } from '../lib/data';
+import { pageTitle, panelPath, parsePath, type PanelState } from '../lib/route';
 import { buildIndex } from '../lib/search';
 import About from './About';
 import MapView, { type Camera } from './MapView';
@@ -8,23 +9,37 @@ import Panel from './Panel';
 import { EpisodePanel, type Lookup, SpotPanel } from './PanelContent';
 import SearchBox from './SearchBox';
 
-type PanelState = { type: 'spot'; id: string } | { type: 'episode'; number: number };
+interface Props {
+  /** 個別ページで最初に開くパネルと、その表示に必要な分のデータ */
+  initial?: { panel: PanelState; data: SiteData };
+}
 
 const NO_IDS: string[] = [];
 const NO_SPOTS: Spot[] = [];
 const MARGIN = 48; // 地図を動かすとき、ピンとラベルが端で切れないための余白
 
-export default function App() {
-  const [data, setData] = useState<SiteData>();
-  const [panel, setPanel] = useState<PanelState | null>(null);
-  const [camera, setCamera] = useState<Camera | null>(null);
+const cameraFor = (panel: PanelState | null, data: SiteData | undefined): Camera | null =>
+  !panel
+    ? null
+    : panel.type === 'spot'
+      ? { ids: [panel.id] }
+      : { ids: data?.episodes.find((episode) => episode.number === panel.number)?.spotIds ?? NO_IDS };
+
+export default function App({ initial }: Props) {
+  // 全データ。届くまでは個別ページに埋め込まれた分だけで表示する
+  const [fullData, setFullData] = useState<SiteData>();
+  const data = fullData ?? initial?.data;
+  const [panel, setPanel] = useState<PanelState | null>(initial?.panel ?? null);
+  const [camera, setCamera] = useState<Camera | null>(() => cameraFor(initial?.panel ?? null, initial?.data));
   const lastPanel = useRef<PanelState | null>(null);
   const topbar = useRef<HTMLElement>(null);
+  const dataRef = useRef(data);
+  dataRef.current = data;
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data.json`)
       .then((res) => res.json())
-      .then(setData);
+      .then(setFullData);
   }, []);
 
   // 検索バーの高さを CSS に伝える（パネルとボトムシートがその下から始まるようにする）
@@ -37,7 +52,18 @@ export default function App() {
     return () => observer.disconnect();
   }, []);
 
-  const index = useMemo(() => data && buildIndex(data), [data]);
+  // ブラウザの「戻る」「進む」に合わせてパネルを切り替える
+  useEffect(() => {
+    const onPopState = () => {
+      const next = parsePath(location.pathname);
+      setPanel(next);
+      setCamera(cameraFor(next, dataRef.current));
+    };
+    addEventListener('popstate', onPopState);
+    return () => removeEventListener('popstate', onPopState);
+  }, []);
+
+  const index = useMemo(() => fullData && buildIndex(fullData), [fullData]);
   const lookup = useMemo<Lookup>(() => {
     const spots = new Map(data?.spots.map((spot) => [spot.id, spot]));
     const others = new Map(data?.others.map((other) => [other.id, other]));
@@ -50,23 +76,26 @@ export default function App() {
     };
   }, [data]);
 
-  const openSpot = (spot: Spot, keepZoom = false) => {
-    setPanel({ type: 'spot', id: spot.id });
-    setCamera({ ids: [spot.id], keepZoom });
+  // パネルを切り替え、URL を個別ページのものにする
+  const show = (next: PanelState | null, nextCamera: Camera | null = null) => {
+    setPanel(next);
+    if (nextCamera) setCamera(nextCamera);
+    const path = panelPath(next);
+    if (path !== location.pathname) history.pushState(null, '', path);
   };
-  const openEpisode = (episode: Episode) => {
-    setPanel({ type: 'episode', number: episode.number });
-    setCamera({ ids: episode.spotIds });
-  };
+  const openSpot = (spot: Spot, keepZoom = false) =>
+    show({ type: 'spot', id: spot.id }, { ids: [spot.id], keepZoom });
+  const openEpisode = (episode: Episode) =>
+    show({ type: 'episode', number: episode.number }, { ids: episode.spotIds });
   const closePanel = () => {
-    setPanel(null);
+    show(null);
     // 閉じたあとは地図にフォーカスを戻す（検索欄に戻すとスマホでキーボードが出てしまう）
     document.querySelector<HTMLElement>('.maplibregl-canvas')?.focus({ preventScroll: true });
   };
   const onMapSelect = (id: string | null) => {
     const spot = id ? lookup.spot(id) : undefined;
     if (spot) openSpot(spot, true);
-    else if (panel?.type === 'spot') setPanel(null);
+    else if (panel?.type === 'spot') show(null);
   };
 
   const getPadding = () => {
@@ -80,6 +109,15 @@ export default function App() {
     () => (panel?.type === 'episode' ? (lookup.episode(panel.number)?.spotIds ?? NO_IDS) : NO_IDS),
     [panel, lookup],
   );
+
+  const current = {
+    spot: panel?.type === 'spot' ? lookup.spot(panel.id) : undefined,
+    episode: panel?.type === 'episode' ? lookup.episode(panel.number) : undefined,
+  };
+  const title = pageTitle(current);
+  useEffect(() => {
+    document.title = title;
+  }, [title]);
 
   // 閉じるアニメーションのあいだも、直前の内容を出したままにする
   if (panel) lastPanel.current = panel;
@@ -108,7 +146,7 @@ export default function App() {
         />
       </main>
       <Panel
-        open={panel !== null && (spot ?? episode) !== undefined}
+        open={(current.spot ?? current.episode) !== undefined}
         contentKey={panel ? `${panel.type}:${panel.type === 'spot' ? panel.id : panel.number}` : ''}
         onClose={closePanel}
       >

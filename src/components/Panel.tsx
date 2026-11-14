@@ -17,6 +17,7 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
   const scroller = useRef<HTMLElement>(null);
   const half = useRef<HTMLDivElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
+  const mounted = useRef(false);
 
   const isSheet = () => !matchMedia(WIDE).matches;
   const stops = () => ({ half: half.current!.offsetTop, full: sheet.current!.offsetTop });
@@ -34,8 +35,13 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
     } else {
       el.scrollTo({ top: 0, behavior: 'instant' });
     }
-    el.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
+    // ページを開いた直後（個別ページ）はフォーカスを動かさない
+    if (mounted.current) el.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
   }, [open, contentKey]);
+
+  useEffect(() => {
+    mounted.current = true;
+  }, []);
 
   // シートが見えている高さを CSS に伝え、地図のコントロールをシートの上に逃がす
   useEffect(() => {

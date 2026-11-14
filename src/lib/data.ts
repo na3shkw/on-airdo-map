@@ -66,3 +66,23 @@ const others = othersJson.map(
 );
 
 export const siteData: SiteData = { spots, others, episodes };
+
+// 個別ページのHTMLに埋め込む、そのページの表示に必要な分だけのデータ。
+// 全データ（/data.json）は表示後に読み込まれる。
+export function spotPageData(spot: Spot): SiteData {
+  return {
+    spots: [spot],
+    others: others.filter((other) => other.spotId === spot.id),
+    episodes: episodes.filter((ep) => spot.episodes.includes(ep.number)),
+  };
+}
+
+export function episodePageData(episode: Episode): SiteData {
+  const pageOthers = others.filter((other) => episode.otherIds.includes(other.id));
+  const spotIds = [...episode.spotIds, ...pageOthers.map((other) => other.spotId)];
+  return {
+    spots: spots.filter((spot) => spotIds.includes(spot.id)),
+    others: pageOthers,
+    episodes: [episode],
+  };
+}

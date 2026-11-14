@@ -32,6 +32,21 @@ interface Props {
 
 const SPOT_ZOOM = 14; // スポットへ移動するときの縮尺
 
+// ids のスポットがすべて収まる範囲。座標のあるスポットがなければ null
+function boundsOf(ids: string[], spots: Spot[]): { bounds: [[number, number], [number, number]]; count: number } | null {
+  const points = ids.flatMap((id) => spots.find((spot) => spot.id === id)?.coords ?? []);
+  if (!points.length) return null;
+  const lngs = points.map((p) => p.lng);
+  const lats = points.map((p) => p.lat);
+  return {
+    bounds: [
+      [Math.min(...lngs), Math.min(...lats)],
+      [Math.max(...lngs), Math.max(...lats)],
+    ],
+    count: points.length,
+  };
+}
+
 const COLOR = { pin: '#1971c2', highlight: '#e8590c', selected: '#e03131', label: '#1c3d5a' };
 // 上にあるレイヤーほど先に配置され、クリック判定でも優先される
 const LAYERS = ['spot-selected', 'spot-highlights', 'spot-pins', 'spot-dots'];
@@ -162,6 +177,7 @@ function addSpotLayers(map: MapLibreMap) {
 export default function MapView({ spots, selectedId, highlightIds, camera, getPadding, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
+  const appliedCamera = useRef<Camera | null>(null);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const [ready, setReady] = useState(false);
@@ -172,11 +188,14 @@ export default function MapView({ spots, selectedId, highlightIds, camera, getPa
     import('maplibre-gl').then(({ Map, NavigationControl, setWorkerUrl }) => {
       if (disposed) return;
       setWorkerUrl(workerUrl);
+      // 個別ページでは、最初からそのスポット（エピソード）の範囲を表示する
+      const initial = camera && boundsOf(camera.ids, spots);
+      if (initial) appliedCamera.current = camera;
       const map = new Map({
         container: container.current!,
         style: MAP_STYLE_URL,
-        bounds: INITIAL_BOUNDS,
-        fitBoundsOptions: { padding: 24 },
+        bounds: initial ? initial.bounds : INITIAL_BOUNDS,
+        fitBoundsOptions: initial ? { padding: getPadding(), maxZoom: SPOT_ZOOM } : { padding: 24 },
         // 北を上に固定する
         dragRotate: false,
         pitchWithRotate: false,
@@ -253,24 +272,18 @@ export default function MapView({ spots, selectedId, highlightIds, camera, getPa
   }, [ready, selectedId, highlightIds]);
 
   useEffect(() => {
-    if (!ready || !camera) return;
+    // 同じ指示では一度だけ動かす（あとから全データが届いても動かし直さない）
+    if (!ready || !camera || appliedCamera.current === camera) return;
     const map = mapRef.current!;
-    const points = camera.ids.flatMap((id) => spots.find((spot) => spot.id === id)?.coords ?? []);
-    if (!points.length) return;
-    const lngs = points.map((p) => p.lng);
-    const lats = points.map((p) => p.lat);
+    const target = boundsOf(camera.ids, spots);
+    if (!target) return;
+    appliedCamera.current = camera;
     const zoom = map.getZoom();
-    map.fitBounds(
-      [
-        [Math.min(...lngs), Math.min(...lats)],
-        [Math.max(...lngs), Math.max(...lats)],
-      ],
-      {
-        padding: getPadding(),
-        maxZoom: points.length > 1 ? SPOT_ZOOM : camera.keepZoom ? zoom : Math.max(zoom, SPOT_ZOOM),
-        linear: camera.keepZoom,
-      },
-    );
+    map.fitBounds(target.bounds, {
+      padding: getPadding(),
+      maxZoom: target.count > 1 ? SPOT_ZOOM : camera.keepZoom ? zoom : Math.max(zoom, SPOT_ZOOM),
+      linear: camera.keepZoom,
+    });
   }, [ready, camera, spots]);
 
   return <div ref={container} class="map" />;

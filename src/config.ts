@@ -1,5 +1,6 @@
 export const SITE_NAME = 'ON-AIRDO マップ';
 export const SITE_NOTICE = 'AIRDO公式とは無関係の、非公式ファンサイトです。';
+export const PODCAST_NAME = 'ON-AIRDO 声で旅する北海道';
 
 // 地図のスタイル。環境変数 PUBLIC_MAP_STYLE_URL で差し替えられる。
 // ピンのラベルに使うフォントは、スタイルの glyphs が提供しているものに合わせる。

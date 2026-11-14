@@ -1,0 +1,27 @@
+---
+import App from '../../components/App';
+import Base from '../../layouts/Base.astro';
+import { PODCAST_NAME, SITE_NOTICE } from '../../config';
+import { episodePageData, siteData, type Episode } from '../../lib/data';
+import { formatDate } from '../../lib/format';
+import { pageTitle } from '../../lib/route';
+
+export const getStaticPaths = () =>
+  siteData.episodes.map((episode) => ({ params: { number: String(episode.number) }, props: { episode } }));
+
+interface Props {
+  episode: Episode;
+}
+
+const { episode } = Astro.props;
+const data = episodePageData(episode);
+const names = [...data.spots.filter((spot) => episode.spotIds.includes(spot.id)), ...data.others].map((item) => item.name);
+const intro = `ポッドキャスト「${PODCAST_NAME}」の第${episode.number}回（${formatDate(episode.date)}配信）`;
+const description = names.length
+  ? `${intro}で紹介された場所：${names.join('、')}。${SITE_NOTICE}`
+  : `${intro}のページです。${SITE_NOTICE}`;
+---
+
+<Base title={pageTitle({ episode })} description={description}>
+  <App client:load initial={{ panel: { type: 'episode', number: episode.number }, data }} />
+</Base>
