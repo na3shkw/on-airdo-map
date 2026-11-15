@@ -68,7 +68,7 @@ npm run fetch
 
 | 場所 | 内容 |
 |---|---|
-| `data/` | エピソードとスポットのデータ（JSON） |
+| `data/` | エピソード、スポット、空港のデータ（JSON） |
 | `scripts/fetch-episodes.mjs` | RSSを読んで `data/` を更新するスクリプト |
 | `src/pages/` | トップ、`/spot/<id>/`、`/episode/<番号>/`、サイトマップなど |
 | `src/components/` | 地図・検索・詳細パネル（Preact のアイランド） |

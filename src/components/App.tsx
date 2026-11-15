@@ -104,7 +104,8 @@ export default function App({ initial }: Props) {
     const bar = topbar.current!.getBoundingClientRect();
     return matchMedia(WIDE).matches
       ? { top: MARGIN, right: MARGIN, bottom: MARGIN, left: bar.right + MARGIN }
-      : { top: bar.bottom + MARGIN, right: MARGIN, bottom: (innerHeight - bar.bottom) / 2 + MARGIN, left: MARGIN };
+      : // 狭い画面：下半分はボトムシート、右端はズームボタンの分を空ける
+        { top: bar.bottom + MARGIN, right: MARGIN * 2, bottom: (innerHeight - bar.bottom) / 2 + MARGIN, left: MARGIN };
   };
 
   const highlightIds = useMemo(

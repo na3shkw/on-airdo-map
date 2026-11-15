@@ -165,7 +165,27 @@ function addSpotLayers(map: MapLibreMap) {
     'icon-allow-overlap': true,
   };
 
-  // 空港。ピンより下に置き、常に表示する
+  // 間引かれたピンの位置に残す小さな点
+  map.addLayer({
+    id: 'spot-dots',
+    type: 'circle',
+    source: 'spots',
+    paint: {
+      'circle-radius': 3.5,
+      'circle-color': COLOR.pin,
+      'circle-stroke-color': '#fff',
+      'circle-stroke-width': 1.5,
+    },
+  });
+  // 通常のピン。重なると rank の小さいものが残り、ズームインで現れる
+  map.addLayer({
+    id: 'spot-pins',
+    type: 'symbol',
+    source: 'spots',
+    layout: { ...label, 'icon-image': 'app-pin', 'symbol-sort-key': ['get', 'rank'] },
+    paint: labelPaint(COLOR.label),
+  });
+  // 空港。常に表示する。通常のピンより先に配置されるので、重なるピンのほうが間引かれて点になる
   map.addLayer({
     id: 'airports',
     type: 'symbol',
@@ -187,26 +207,6 @@ function addSpotLayers(map: MapLibreMap) {
     },
   });
 
-  // 間引かれたピンの位置に残す小さな点
-  map.addLayer({
-    id: 'spot-dots',
-    type: 'circle',
-    source: 'spots',
-    paint: {
-      'circle-radius': 3.5,
-      'circle-color': COLOR.pin,
-      'circle-stroke-color': '#fff',
-      'circle-stroke-width': 1.5,
-    },
-  });
-  // 通常のピン。重なると rank の小さいものが残り、ズームインで現れる
-  map.addLayer({
-    id: 'spot-pins',
-    type: 'symbol',
-    source: 'spots',
-    layout: { ...label, 'icon-image': 'app-pin', 'symbol-sort-key': ['get', 'rank'] },
-    paint: labelPaint(COLOR.label),
-  });
   // マウスを乗せたピン。大きくして、間引かれていた場合も名前を出す
   map.addLayer({
     id: 'spot-hover',

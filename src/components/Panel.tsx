@@ -23,7 +23,7 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
   const isSheet = () => !matchMedia(WIDE).matches;
   const stops = () => ({ half: half.current!.offsetTop, full: sheet.current!.offsetTop });
 
-  // 開いたとき・内容が変わったとき：シートは半分以上の高さにし、見出しへフォーカスを移す
+  // 開いたとき・内容が変わったとき：シートは半分の高さにし（地図の移動が見えるように）、見出しへフォーカスを移す
   useEffect(() => {
     const el = scroller.current!;
     if (!open) {
@@ -31,8 +31,7 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
       return;
     }
     if (isSheet()) {
-      const { half, full } = stops();
-      el.scrollTo({ top: Math.min(Math.max(el.scrollTop, half), full) });
+      el.scrollTo({ top: stops().half });
     } else {
       el.scrollTo({ top: 0, behavior: 'instant' });
     }

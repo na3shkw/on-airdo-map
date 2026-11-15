@@ -336,6 +336,8 @@ a.link-row .icon:last-child {
   inline-size: 1px;
   block-size: 1px;
   scroll-snap-align: start;
+  /* 勢いよく払っても「半分」を飛び越えず、必ず一度止まる */
+  scroll-snap-stop: always;
 }
 
 .panel-sheet {
