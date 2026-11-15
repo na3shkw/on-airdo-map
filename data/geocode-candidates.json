@@ -833,23 +833,23 @@
     }
   },
   "qgf0rg5akt": {
-    "name": "霧多布湿原センター",
+    "name": "霧多布湿原",
     "region": "浜中町",
-    "fetchedAt": "2026-11-15T08:50:26.038Z",
+    "fetchedAt": "2026-11-15T15:43:08.086Z",
     "candidates": [
       {
-        "source": "osm",
-        "ref": "way/582939322",
-        "label": "霧多布湿原センター",
-        "lat": 43.08627,
-        "lng": 145.05996
+        "source": "wikidata",
+        "ref": "Q6415346",
+        "label": "霧多布湿原",
+        "lat": 43.08361,
+        "lng": 145.08056
       }
     ],
     "accept": 0,
     "applied": {
-      "source": "osm",
-      "ref": "way/582939322",
-      "appliedAt": "2026-11-15T10:41:30.757Z"
+      "source": "wikidata",
+      "ref": "Q6415346",
+      "appliedAt": "2026-11-15T15:46:15.430Z"
     }
   },
   "lh2v73c7n7": {
@@ -990,26 +990,6 @@
     "applied": {
       "source": "wikidata",
       "ref": "Q623490",
-      "appliedAt": "2026-11-15T10:41:30.758Z"
-    }
-  },
-  "obs1xolzb9": {
-    "name": "天売島",
-    "region": "羽幌町",
-    "fetchedAt": "2026-11-15T08:50:44.794Z",
-    "candidates": [
-      {
-        "source": "wikidata",
-        "ref": "Q490610",
-        "label": "天売島",
-        "lat": 44.41667,
-        "lng": 141.3
-      }
-    ],
-    "accept": 0,
-    "applied": {
-      "source": "wikidata",
-      "ref": "Q490610",
       "appliedAt": "2026-11-15T10:41:30.758Z"
     }
   },

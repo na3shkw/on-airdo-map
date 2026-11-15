@@ -557,12 +557,12 @@
   },
   {
     "id": "qgf0rg5akt",
-    "name": "霧多布湿原センター",
+    "name": "霧多布湿原",
     "region": "浜中町",
     "url": "https://www.kiritappu.or.jp/center/",
     "coords": {
-      "lat": 43.08627,
-      "lng": 145.05996
+      "lat": 43.08361,
+      "lng": 145.08056
     },
     "categories": [],
     "rss": [
@@ -667,20 +667,6 @@
     "rss": [
       "礼文(れぶん)島（礼文町）",
       "礼文島"
-    ]
-  },
-  {
-    "id": "obs1xolzb9",
-    "name": "天売島",
-    "region": "羽幌町",
-    "url": "https://www.teuri.jp/",
-    "coords": {
-      "lat": 44.41667,
-      "lng": 141.3
-    },
-    "categories": [],
-    "rss": [
-      "天売(てうり)島（羽幌町）"
     ]
   },
   {
@@ -1453,7 +1439,7 @@
   },
   {
     "id": "eoioicmy66",
-    "name": "BURGER INDUSTRY",
+    "name": "BURGER INDUSTRY 円山店",
     "region": "札幌市",
     "url": "https://www.instagram.com/burgerindustrymaruyama/",
     "coords": {
