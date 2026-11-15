@@ -64,6 +64,55 @@
 - すでにある紹介物と同じなら、まとめる。
 - イベントや商品などは `others.json` に移す。紹介物でなければ `ignored.json` に入れる。
 
+## 座標を探す（`npm run geocode`）
+
+`coords` が `null` か `"sample": true` のスポットについて、Wikidata（CC0）と OpenStreetMap の Nominatim（ODbL）から座標の候補を探します。新しい回を `npm run fetch` で取り込んだあとも同じ手順です。
+
+1. 対象を確認する（通信しない）
+   - `npm run geocode`
+2. 候補を探す
+   - `GEOCODE_USER_AGENT='on-airdo-map-geocoder/1.0 (+https://github.com/na3shkw/on-airdo-map)' npm run geocode -- --run --limit 10`
+   - 結果は `geocode-candidates.json` に書かれる。`spots.json` は変わらない。
+3. 各スポットの `accept` を決める
+   - 画面で決める（おすすめ）:
+     - `npm run dev` で開き、`/geocode/` にアクセスする。
+     - 地図に候補が番号付きのピンで出る。ピンか「採用」ボタンを押すと、その番号が `accept` に入る。
+     - 合う候補がないときは、手入力の座標にする。
+       - 「緯度, 経度」を入力欄に貼る（地理院地図などで調べた値）か、地図のほかの場所を押す。
+       - 「手」のピンはドラッグで微調整できる。
+     - 選ぶたびに `geocode-candidates.json` に保存される。このページは `npm run dev` のときだけあり、ビルドには含まれない。
+   - JSON を直接書く場合の `accept`:
+     - 合う候補がある: その番号（0始まり）
+     - 合う候補がない: 地理院地図などで調べた座標を `{ "lat": 緯度, "lng": 経度 }` で書く
+     - 採用しない: `false`
+4. 反映する（通信しない）
+   - `npm run geocode -- --apply`
+   - `accept` を `spots.json` の `coords` に反映し、`"sample": true` を外す。
+
+オプション:
+
+- `<ID> <ID>`: 指定したスポットだけを調べる（例: `npm run geocode -- --run <ID> <ID>`）。
+  - 座標の有無や調査済みかに関係なく調べ直す。
+- `--overwrite`: `--apply` で、すでにある正式な座標も置き換える。
+
+通信について:
+
+- 通信するのは `--run` のときだけ。
+  - Wikidata と Nominatim への GET のみ。
+  - 1.2秒間隔の直列実行。エラーの応答があれば、再試行せずに中止する。
+  - Nominatim は1秒に1回まで（[利用規約](https://operations.osmfoundation.org/policies/nominatim/)）。
+- 候補は Wikidata から探し、見つからなかったときだけ Nominatim を使う。
+- 送るのはスポット名と地域だけ。
+- `GEOCODE_USER_AGENT` は必須。
+  - Nominatim の規約で、アプリを識別するために必要。連絡先は必須ではない。
+  - 例のようにリポジトリの URL を入れておくと、運営側が Issues から連絡できる。
+  - メールアドレスなどの個人情報は入れなくてよい。
+
+記録と出典:
+
+- `geocode-candidates.json` は、どの座標をどこから採ったかの記録なので残す。
+- OSM 由来の座標を使うときは、出典（© OpenStreetMap contributors）を表示する。
+
 ## 空港
 
 `airports.json` は地図に飛行機のアイコンで表示する空港の一覧です。

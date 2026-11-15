@@ -1,0 +1,215 @@
+---
+// geocode-candidates.json の accept を地図で決める開発用ページ（geocode-review.mjs から dev のときだけ登録）
+import 'maplibre-gl/dist/maplibre-gl.css';
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>座標の確認</title>
+  </head>
+  <body>
+    <aside>
+      <label><input type="checkbox" id="pending-only" checked /> 未決定のみ</label>
+      <ul id="list"></ul>
+    </aside>
+    <main>
+      <section id="detail"><p>左からスポットを選んでください。</p></section>
+      <div id="map"></div>
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  body {
+    margin: 0;
+    height: 100dvh;
+    display: grid;
+    grid-template-columns: 18rem 1fr;
+    font: 14px/1.5 system-ui, sans-serif;
+  }
+  aside {
+    overflow: auto;
+    border-right: 1px solid #ccc;
+    padding: 0.5rem;
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  #list button {
+    width: 100%;
+    text-align: left;
+    padding: 0.25rem 0.5rem;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+  #list button[aria-current='true'] {
+    background: #dbeafe;
+  }
+  main {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-height: 0;
+  }
+  #detail {
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid #ccc;
+  }
+  #detail h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+  }
+  #detail li button[aria-pressed='true'] {
+    font-weight: bold;
+    background: #fde68a;
+  }
+  .pin {
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #2563eb;
+    color: #fff;
+    font-weight: bold;
+    border: 2px solid #fff;
+    cursor: pointer;
+  }
+  .pin.chosen {
+    background: #dc2626;
+  }
+</style>
+
+<script>
+  import { Map, Marker, NavigationControl, setWorkerUrl } from 'maplibre-gl';
+  import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+  import { INITIAL_BOUNDS, MAP_STYLE_URL } from '../config';
+
+  type Coords = { lat: number; lng: number };
+  type Candidate = Coords & { source: string; ref: string; label: string };
+  type Accept = number | Coords | false | null;
+  type Entry = { name: string; region?: string; candidates: Candidate[]; accept: Accept };
+
+  const API = '/__geocode';
+  const $ = (id: string) => document.getElementById(id)!;
+  const round5 = (n: number) => Math.round(n * 1e5) / 1e5;
+  const refUrl = (c: Candidate) =>
+    c.source === 'wikidata' ? `https://www.wikidata.org/wiki/${c.ref}` : `https://www.openstreetmap.org/${c.ref}`;
+
+  let store: Record<string, Entry> = {};
+  let current: string | null = null;
+  let markers: Marker[] = [];
+
+  setWorkerUrl(workerUrl);
+  const map = new Map({ container: 'map', style: MAP_STYLE_URL, bounds: INITIAL_BOUNDS, dragRotate: false });
+  map.addControl(new NavigationControl({ showCompass: false }));
+
+  async function load(init?: RequestInit) {
+    store = await (await fetch(API, init)).json();
+    renderList();
+    if (current) renderDetail();
+  }
+
+  const save = (accept: Accept) =>
+    load({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: current, accept }) });
+
+  const status = (e: Entry) =>
+    e.accept === null ? '未' : e.accept === false ? '×' : typeof e.accept === 'number' ? `#${e.accept}` : '手';
+
+  function renderList() {
+    const pendingOnly = ($('pending-only') as HTMLInputElement).checked;
+    $('list').replaceChildren(
+      ...Object.entries(store)
+        .filter(([id, e]) => !pendingOnly || e.accept === null || id === current)
+        .map(([id, e]) => {
+          const li = document.createElement('li');
+          const b = document.createElement('button');
+          b.textContent = `[${status(e)}] ${e.name}（${e.region ?? '-'}）`;
+          b.setAttribute('aria-current', String(id === current));
+          b.onclick = () => {
+            current = id;
+            renderList();
+            renderDetail(true);
+          };
+          li.append(b);
+          return li;
+        }),
+    );
+  }
+
+  function pin(coords: Coords, text: string, className: string, onClick?: () => void) {
+    const el = document.createElement('div');
+    el.className = `pin ${className}`;
+    el.textContent = text;
+    if (onClick) el.onclick = onClick;
+    return new Marker({ element: el }).setLngLat(coords).addTo(map);
+  }
+
+  const saveCoords = ({ lat, lng }: Coords) => save({ lat: round5(lat), lng: round5(lng) });
+
+  function renderDetail(fit = false) {
+    const entry = store[current!];
+    const { accept } = entry;
+
+    const items = entry.candidates.map((c, i) => {
+      const li = document.createElement('li');
+      li.innerHTML = `<button aria-pressed="${accept === i}">#${i} 採用</button> ${c.label}（${c.source}） <a href="${refUrl(c)}" target="_blank" rel="noopener">${c.ref}</a>`;
+      li.querySelector('button')!.onclick = () => save(i);
+      return li;
+    });
+    const manual = accept && typeof accept === 'object' ? accept : null;
+    $('detail').innerHTML = `<h2>${entry.name}（${entry.region ?? '-'}）</h2>
+      <ol start="0"></ol>
+      <form id="manual">
+        <label>手入力の座標（緯度, 経度） <input name="coords" size="24" placeholder="43.12345, 141.12345"
+          value="${manual ? `${manual.lat}, ${manual.lng}` : ''}" /></label>
+        <button>この座標にする</button>
+        <a href="https://maps.gsi.go.jp/#15/${entry.candidates[0]?.lat ?? 43.06}/${entry.candidates[0]?.lng ?? 141.35}/" target="_blank" rel="noopener">地理院地図</a>
+      </form>
+      <p>地図のクリックでも手入力の座標にできます。「手」のピンはドラッグで動かせます。
+        <button id="reject" aria-pressed="${accept === false}">採用しない</button>
+        <button id="reset">未決定に戻す</button></p>`;
+    $('detail').querySelector('ol')!.replaceChildren(...items);
+    $('reject').onclick = () => save(false);
+    $('reset').onclick = () => save(null);
+    ($('manual') as HTMLFormElement).onsubmit = (e) => {
+      e.preventDefault();
+      const [lat, lng] = String(new FormData(e.target as HTMLFormElement).get('coords')).split(/[,\s]+/).filter(Boolean).map(Number);
+      if (Number.isFinite(lat) && Number.isFinite(lng)) saveCoords({ lat, lng }).then(() => map.jumpTo({ center: [lng, lat], zoom: 15 }));
+      else alert('「緯度, 経度」の形で入力してください');
+    };
+
+    for (const m of markers) m.remove();
+    markers = entry.candidates.map((c, i) => pin(c, String(i), accept === i ? 'chosen' : '', () => save(i)));
+    if (manual) {
+      const m = pin(manual, '手', 'chosen').setDraggable(true);
+      m.on('dragend', () => saveCoords(m.getLngLat()));
+      markers.push(m);
+    }
+
+    const points = markers.map((m) => m.getLngLat());
+    if (fit && points.length) {
+      const lngs = points.map((p) => p.lng);
+      const lats = points.map((p) => p.lat);
+      map.fitBounds(
+        [
+          [Math.min(...lngs), Math.min(...lats)],
+          [Math.max(...lngs), Math.max(...lats)],
+        ],
+        { padding: 80, maxZoom: 15, animate: false },
+      );
+    }
+  }
+
+  map.on('click', (e) => {
+    if (!current || (e.originalEvent.target as Element).closest('.maplibregl-marker')) return;
+    saveCoords(e.lngLat);
+  });
+  $('pending-only').onchange = renderList;
+  load();
+</script>

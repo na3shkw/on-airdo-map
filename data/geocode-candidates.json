@@ -1,0 +1,4454 @@
+{
+  "dfwouszc8e": {
+    "name": "道の駅はなやか小清水",
+    "region": "小清水町",
+    "fetchedAt": "2026-11-15T03:48:35.371Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/561671731",
+        "label": "道の駅はなやか小清水",
+        "lat": 43.93352,
+        "lng": 144.45376
+      },
+      {
+        "source": "osm",
+        "ref": "way/561671730",
+        "label": "道の駅はなやか小清水",
+        "lat": 43.93356,
+        "lng": 144.45303
+      },
+      {
+        "source": "osm",
+        "ref": "way/422624685",
+        "label": "道の駅はなやか小清水",
+        "lat": 43.93373,
+        "lng": 144.45345
+      },
+      {
+        "source": "osm",
+        "ref": "node/5603043121",
+        "label": "道の駅はなやか小清水",
+        "lat": 43.93372,
+        "lng": 144.45325
+      }
+    ],
+    "accept": 3,
+    "applied": {
+      "source": "osm",
+      "ref": "node/5603043121",
+      "appliedAt": "2026-11-15T04:21:19.552Z"
+    }
+  },
+  "ll1k7kg6ad": {
+    "name": "小清水町ビジターセンター",
+    "region": "小清水町",
+    "fetchedAt": "2026-11-15T03:48:38.332Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.9335,
+      "lng": 144.45431
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "wm58j9uzmx": {
+    "name": "濤沸湖",
+    "region": "小清水町",
+    "fetchedAt": "2026-11-15T03:48:40.167Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q6478187",
+        "label": "濤沸湖",
+        "lat": 43.93333,
+        "lng": 144.4
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q132160326",
+        "label": "濤沸湖水鳥・湿地センター",
+        "lat": 43.95247,
+        "lng": 144.35862
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q6478187",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "4yf00vgv3w": {
+    "name": "足寄動物化石博物館",
+    "region": "足寄町",
+    "fetchedAt": "2026-11-15T03:48:42.777Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11636869",
+        "label": "足寄動物化石博物館",
+        "lat": 43.23112,
+        "lng": 143.54337
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11636869",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "0nsia8n2fq": {
+    "name": "あしょろ銀河ホール21",
+    "region": "足寄町",
+    "fetchedAt": "2026-11-15T03:48:44.972Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11640618",
+        "label": "道の駅あしょろ銀河ホール21",
+        "lat": 43.24433,
+        "lng": 143.54644
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11640618",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "ungt4io3b6": {
+    "name": "野中温泉",
+    "region": "足寄町",
+    "fetchedAt": "2026-11-15T03:48:47.346Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11659371",
+        "label": "雌阿寒温泉",
+        "lat": 43.39534,
+        "lng": 143.9836
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11645020",
+        "label": "野中温泉ユースホステル",
+        "lat": 43.395,
+        "lng": 143.98361
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11659371",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "834m3ich8s": {
+    "name": "とかち帯広空港",
+    "region": "帯広市",
+    "fetchedAt": "2026-11-15T03:48:50.185Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q1332254",
+        "label": "帯広空港",
+        "lat": 42.73333,
+        "lng": 143.21722
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q1332254",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "jwevryorln": {
+    "name": "支笏湖",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T03:48:52.587Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11403217",
+        "label": "北海道道16号",
+        "lat": 42.82264,
+        "lng": 141.64344
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11498826",
+        "label": "支笏湖温泉",
+        "lat": 42.77389,
+        "lng": 141.40333
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q1196295",
+        "label": "支笏湖",
+        "lat": 42.75,
+        "lng": 141.33333
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11403582",
+        "label": "北海道道78号",
+        "lat": 42.72056,
+        "lng": 141.26083
+      }
+    ],
+    "accept": 2,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q1196295",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "p41v1jxtzd": {
+    "name": "支笏湖温泉",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T03:48:54.557Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11498826",
+        "label": "支笏湖温泉",
+        "lat": 42.77389,
+        "lng": 141.40333
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11498826",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "nqj8u5uzrj": {
+    "name": "登別温泉",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T03:48:57.159Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11275229",
+        "label": "のぼりべつクマ牧場",
+        "lat": 42.49017,
+        "lng": 141.15925
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q3888689",
+        "label": "登別温泉",
+        "lat": 42.49506,
+        "lng": 141.14406
+      }
+    ],
+    "accept": 1,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q3888689",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "cjnu37vmk2": {
+    "name": "登別温泉の天然足湯",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T04:11:34.272Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.50206,
+      "lng": 141.1434
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "jo24nxck2x": {
+    "name": "登別クマ牧場",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T04:11:36.669Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11275229",
+        "label": "のぼりべつクマ牧場",
+        "lat": 42.49017,
+        "lng": 141.15925
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11275229",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "truxjradqr": {
+    "name": "第一滝本館",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T04:11:39.089Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q22806784",
+        "label": "第一滝本館",
+        "lat": 42.49475,
+        "lng": 141.1444
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q22806784",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "1mdj48cv8d": {
+    "name": "登別地獄谷",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T04:11:41.888Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/391848101",
+        "label": "登別地獄谷",
+        "lat": 42.49757,
+        "lng": 141.14533
+      },
+      {
+        "source": "osm",
+        "ref": "node/3115960330",
+        "label": "登別地獄谷",
+        "lat": 42.49746,
+        "lng": 141.14693
+      },
+      {
+        "source": "osm",
+        "ref": "node/6448831976",
+        "label": "登別地獄谷",
+        "lat": 42.4975,
+        "lng": 141.14645
+      }
+    ],
+    "accept": 1,
+    "applied": {
+      "source": "osm",
+      "ref": "node/3115960330",
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "1z69ixhybl": {
+    "name": "登別ゲートウェイセンター",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T04:11:43.747Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.49126,
+      "lng": 141.1432
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T04:21:19.554Z"
+    }
+  },
+  "5ybznrp8yp": {
+    "name": "ウポポイ（民族共生象徴空間）",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T04:11:46.256Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q76283211",
+        "label": "ウポポイ",
+        "lat": 42.56028,
+        "lng": 141.36553
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q3701542",
+        "label": "白老駅",
+        "lat": 42.55471,
+        "lng": 141.36013
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q76283211",
+      "appliedAt": "2026-11-15T04:21:19.555Z"
+    }
+  },
+  "2jfj82u7rn": {
+    "name": "育成牧場展望台",
+    "region": "八雲町",
+    "fetchedAt": "2026-11-15T04:11:49.049Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.20722,
+      "lng": 140.26804
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T04:21:19.555Z"
+    }
+  },
+  "h2o7jo1ot6": {
+    "name": "国稀酒造",
+    "region": "増毛町",
+    "fetchedAt": "2026-11-15T04:11:52.630Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/543122511",
+        "label": "國稀酒造",
+        "lat": 43.85838,
+        "lng": 141.52279
+      },
+      {
+        "source": "osm",
+        "ref": "node/4607776589",
+        "label": "国稀酒造(株)",
+        "lat": 43.8579,
+        "lng": 141.52314
+      }
+    ],
+    "accept": 1,
+    "applied": {
+      "source": "osm",
+      "ref": "node/4607776589",
+      "appliedAt": "2026-11-15T04:21:19.555Z"
+    }
+  },
+  "62czyouvmt": {
+    "name": "小林酒造",
+    "region": "栗山町",
+    "fetchedAt": "2026-11-15T04:11:56.212Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/1101897074",
+        "label": "小林酒造",
+        "lat": 43.06025,
+        "lng": 141.76983
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/1101897074",
+      "appliedAt": "2026-11-15T04:21:19.555Z"
+    }
+  },
+  "xycdlm7juq": {
+    "name": "道の駅おとふけ なつぞらのふる里",
+    "region": "音更町",
+    "fetchedAt": "2026-11-15T04:11:58.165Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.97528,
+      "lng": 143.18152
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T04:21:19.555Z"
+    }
+  },
+  "ss43x5tt4q": {
+    "name": "豚丼のぶたはげ",
+    "region": "帯広市",
+    "fetchedAt": "2026-11-15T08:49:32.234Z",
+    "candidates": [],
+    "accept": null
+  },
+  "mkxkhczl19": {
+    "name": "秦食堂のカレーそば",
+    "region": "陸別町",
+    "fetchedAt": "2026-11-15T08:49:34.580Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.46868,
+      "lng": 143.74313
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.755Z"
+    }
+  },
+  "ex11wamrju": {
+    "name": "ワールドブックカフェ",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:49:36.892Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/4849391221",
+        "label": "ワールドブックカフェ",
+        "lat": 43.05994,
+        "lng": 141.35656
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/4849391221",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "6nsim5tj2z": {
+    "name": "FAbULOUS",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:49:40.558Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.06045,
+      "lng": 141.35883
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "aijqkqyybt": {
+    "name": "カフェ倫敦館",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:49:43.151Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.06423,
+      "lng": 141.33952
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "oownz6badf": {
+    "name": "パーラートモミ",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:49:45.958Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.04935,
+      "lng": 141.32464
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "7lkf68t07y": {
+    "name": "カシオペアの丘（嶺泊駐車場公園）",
+    "region": null,
+    "fetchedAt": "2026-11-15T08:49:47.783Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/972711086",
+        "label": "カシオペアの丘",
+        "lat": 43.33233,
+        "lng": 141.42621
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/972711086",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "pxcgkcebhg": {
+    "name": "知床峠",
+    "region": null,
+    "fetchedAt": "2026-11-15T08:49:50.098Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11584577",
+        "label": "知床峠",
+        "lat": 44.05472,
+        "lng": 145.105
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11584577",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "4ew8axxrzu": {
+    "name": "丘のまち郷土学館 美宙",
+    "region": "美瑛町",
+    "fetchedAt": "2026-11-15T08:49:52.636Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.58806,
+      "lng": 142.46549
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "8jnkrjhfhh": {
+    "name": "メロディロード",
+    "region": "標津町",
+    "fetchedAt": "2026-11-15T08:49:56.103Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/216679448",
+        "label": "メロディロード（町道川北北7線）",
+        "lat": 43.68746,
+        "lng": 145.05163
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/216679448",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "1wgqeciqqa": {
+    "name": "野付半島",
+    "region": "別海町",
+    "fetchedAt": "2026-11-15T08:49:58.524Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11645050",
+        "label": "野付半島",
+        "lat": 43.60028,
+        "lng": 145.29761
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11645050",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "prn47vttlq": {
+    "name": "新千歳空港",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:50:01.565Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q908296",
+        "label": "新千歳空港",
+        "lat": 42.7752,
+        "lng": 141.69228
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q872759",
+        "label": "新千歳空港駅",
+        "lat": 42.78756,
+        "lng": 141.68081
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11403192",
+        "label": "北海道道130号",
+        "lat": 42.79028,
+        "lng": 141.67644
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11081548",
+        "label": "新千歳空港インターチェンジ",
+        "lat": 42.77669,
+        "lng": 141.62817
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q908296",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "f4uubwimab": {
+    "name": "霧多布岬",
+    "region": "浜中町",
+    "fetchedAt": "2026-11-15T08:50:05.140Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/1445082979",
+        "label": "湯沸岬",
+        "lat": 43.07603,
+        "lng": 145.17265
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/1445082979",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "hdca7n59dk": {
+    "name": "女満別空港",
+    "region": "大空町",
+    "fetchedAt": "2026-11-15T08:50:07.377Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q651482",
+        "label": "女満別空港",
+        "lat": 43.88056,
+        "lng": 144.16417
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11403497",
+        "label": "北海道道64号",
+        "lat": 43.87789,
+        "lng": 144.15731
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11446512",
+        "label": "女満別空港インターチェンジ",
+        "lat": 43.88272,
+        "lng": 144.15428
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q651482",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "r7oodk8tr0": {
+    "name": "オホーツク流氷館",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T08:50:09.300Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11292382",
+        "label": "オホーツク流氷館",
+        "lat": 44.00106,
+        "lng": 144.23978
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11292382",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "hlesrbifzm": {
+    "name": "網走流氷観光砕氷船おーろら",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T08:50:12.247Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.02207,
+      "lng": 144.27417
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "n3y7ggd9vq": {
+    "name": "酒菜亭 喜八",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T08:50:14.195Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/4003716931",
+        "label": "喜八",
+        "lat": 44.02044,
+        "lng": 144.26462
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/4003716931",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "9gveroyohk": {
+    "name": "ジアス ルーク＆タリー",
+    "region": "新千歳空港",
+    "fetchedAt": "2026-11-15T08:50:17.033Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.78731,
+      "lng": 141.6807
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "ifms7g1nqr": {
+    "name": "北方民族博物館",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T08:50:23.851Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11402956",
+        "label": "北海道立北方民族博物館",
+        "lat": 43.99675,
+        "lng": 144.23967
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11402956",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "qgf0rg5akt": {
+    "name": "霧多布湿原センター",
+    "region": "浜中町",
+    "fetchedAt": "2026-11-15T08:50:26.038Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/582939322",
+        "label": "霧多布湿原センター",
+        "lat": 43.08627,
+        "lng": 145.05996
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/582939322",
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "lh2v73c7n7": {
+    "name": "パン屋「粉の実」",
+    "region": "浜中町",
+    "fetchedAt": "2026-11-15T08:50:28.340Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.14975,
+      "lng": 145.10185
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "t2s26zwjqn": {
+    "name": "パン屋「きみかげ」",
+    "region": "石狩市",
+    "fetchedAt": "2026-11-15T08:50:30.829Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.22698,
+      "lng": 141.54745
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "n2asr6ausx": {
+    "name": "パン屋「マルコーブ」",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:50:33.055Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.48858,
+      "lng": 141.24478
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.757Z"
+    }
+  },
+  "p8m8s2ovmx": {
+    "name": "道の駅 知床・らうす",
+    "region": "羅臼町",
+    "fetchedAt": "2026-11-15T08:50:35.690Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/561669229",
+        "label": "道の駅知床らうす",
+        "lat": 44.01715,
+        "lng": 145.19201
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/561669229",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "fpktyfy050": {
+    "name": "セセキの滝",
+    "region": "羅臼町",
+    "fetchedAt": "2026-11-15T08:50:37.342Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.17217,
+      "lng": 145.30676
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "10vptmw1ny": {
+    "name": "利尻島",
+    "region": "利尻町・利尻富士町",
+    "fetchedAt": "2026-11-15T08:50:39.991Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q495476",
+        "label": "利尻島",
+        "lat": 45.19194,
+        "lng": 141.2225
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q80858036",
+        "label": "利尻島国保中央病院",
+        "lat": 45.18658,
+        "lng": 141.13869
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q495476",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "iwyqd1oxrv": {
+    "name": "礼文島",
+    "region": "礼文町",
+    "fetchedAt": "2026-11-15T08:50:42.439Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q623490",
+        "label": "礼文島",
+        "lat": 45.36861,
+        "lng": 141.01528
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11403331",
+        "label": "北海道道40号",
+        "lat": 45.43908,
+        "lng": 141.03622
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11588158",
+        "label": "礼文島温泉",
+        "lat": 45.30014,
+        "lng": 141.04753
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q623490",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "obs1xolzb9": {
+    "name": "天売島",
+    "region": "羽幌町",
+    "fetchedAt": "2026-11-15T08:50:44.794Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q490610",
+        "label": "天売島",
+        "lat": 44.41667,
+        "lng": 141.3
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q490610",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "2ot1ctrgcv": {
+    "name": "焼尻島",
+    "region": "羽幌町",
+    "fetchedAt": "2026-11-15T08:50:47.155Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q3108859",
+        "label": "焼尻島",
+        "lat": 44.43333,
+        "lng": 141.4
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q3108859",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "33k5fhe7wv": {
+    "name": "ラッキーピエロ",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T08:50:51.207Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/2700711413",
+        "label": "ラッキーピエロ",
+        "lat": 41.79119,
+        "lng": 140.76209
+      },
+      {
+        "source": "osm",
+        "ref": "node/2514003473",
+        "label": "ラッキーピエロ",
+        "lat": 41.79434,
+        "lng": 140.75318
+      },
+      {
+        "source": "osm",
+        "ref": "node/3104849930",
+        "label": "ラッキーピエロ 昭和店",
+        "lat": 41.81012,
+        "lng": 140.73598
+      }
+    ],
+    "accept": null
+  },
+  "lmpfw4q6gj": {
+    "name": "洞爺湖",
+    "region": "洞爺湖町",
+    "fetchedAt": "2026-11-15T08:50:53.387Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q1323974",
+        "label": "洞爺湖",
+        "lat": 42.58333,
+        "lng": 140.85
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q1022930",
+        "label": "洞爺湖町",
+        "lat": 42.55117,
+        "lng": 140.76411
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11403277",
+        "label": "北海道道2号",
+        "lat": 42.57067,
+        "lng": 140.79978
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q1323974",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "2tdu7cyas5": {
+    "name": "昭和新山",
+    "region": "壮瞥町",
+    "fetchedAt": "2026-11-15T08:50:58.744Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q1138090",
+        "label": "昭和新山",
+        "lat": 42.5425,
+        "lng": 140.86444
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11514078",
+        "label": "昭和新山ユースホステル",
+        "lat": 42.55661,
+        "lng": 140.86264
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q1138090",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "tg9ezkawfr": {
+    "name": "昭和新山クマ牧場",
+    "region": "壮瞥町",
+    "fetchedAt": "2026-11-15T08:51:00.395Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.53853,
+      "lng": 140.86173
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "7ehgqy2mx3": {
+    "name": "ラムヤート",
+    "region": "洞爺湖町",
+    "fetchedAt": "2026-11-15T08:51:02.724Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/4952733721",
+        "label": "ラムヤート",
+        "lat": 42.64732,
+        "lng": 140.83254
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/4952733721",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "e58ory906g": {
+    "name": "洞爺水の駅",
+    "region": "洞爺湖町",
+    "fetchedAt": "2026-11-15T08:51:05.075Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11272925",
+        "label": "とうや水の駅",
+        "lat": 42.64675,
+        "lng": 140.83278
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11272925",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "1hieseq0p3": {
+    "name": "洞爺湖温泉",
+    "region": "洞爺湖町",
+    "fetchedAt": "2026-11-15T08:51:07.666Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11555858",
+        "label": "洞爺湖温泉",
+        "lat": 42.56417,
+        "lng": 140.81778
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11555858",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "u5udkxeti4": {
+    "name": "Route148-西の町いこいの駅-",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:51:10.379Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.08854,
+      "lng": 141.27328
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "4hggarilft": {
+    "name": "白い恋人パーク",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:51:12.281Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q56963453",
+        "label": "白い恋人パーク",
+        "lat": 43.08861,
+        "lng": 141.27167
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q56963453",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "dqxdc4f3ws": {
+    "name": "Sanzenri",
+    "region": "上士幌町",
+    "fetchedAt": "2026-11-15T08:51:15.200Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.23009,
+      "lng": 143.29039
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "yy2cyj4btf": {
+    "name": "三国峠",
+    "region": "上士幌町・士幌町",
+    "fetchedAt": "2026-11-15T08:51:17.310Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11354739",
+        "label": "三国峠",
+        "lat": 43.58694,
+        "lng": 143.12917
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11354739",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "v2q0vfoe3k": {
+    "name": "三国峠Cafe",
+    "region": "上士幌町",
+    "fetchedAt": "2026-11-15T08:51:19.986Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/992336769",
+        "label": "三国峠カフェ",
+        "lat": 43.5791,
+        "lng": 143.12946
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/992336769",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "r3d5nj05dt": {
+    "name": "函館空港",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T08:51:22.448Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q1155685",
+        "label": "函館空港",
+        "lat": 41.77,
+        "lng": 140.82194
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11403490",
+        "label": "北海道道63号",
+        "lat": 41.77633,
+        "lng": 140.81467
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q1155685",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "b2uqt8s3wv": {
+    "name": "アンジェリックヴォヤージュ",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T08:51:24.975Z",
+    "candidates": [],
+    "accept": {
+      "lat": 41.76795,
+      "lng": 140.70916
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "fjbi0qdvto": {
+    "name": "五稜郭公園",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T08:51:26.857Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q1196357",
+        "label": "五稜郭",
+        "lat": 41.79694,
+        "lng": 140.75694
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q10882050",
+        "label": "五稜郭公園前停留場",
+        "lat": 41.7892,
+        "lng": 140.752
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q1196357",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "xxhiogftua": {
+    "name": "函館公園こどものくに",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T08:51:29.619Z",
+    "candidates": [],
+    "accept": {
+      "lat": 41.75688,
+      "lng": 140.71654
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "kh2l97y4rs": {
+    "name": "倶多楽湖",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:51:34.620Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q3214990",
+        "label": "倶多楽湖",
+        "lat": 42.5,
+        "lng": 141.18333
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q3214990",
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "fqu1jdfiyj": {
+    "name": "親水公園",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:51:39.025Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.46323,
+      "lng": 141.20778
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "1t0u8z2umy": {
+    "name": "ナチュの森",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:51:40.618Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.46424,
+      "lng": 141.1986
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "vivrbp4cno": {
+    "name": "マザーズプラス",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:51:43.595Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.56444,
+      "lng": 141.38119
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.758Z"
+    }
+  },
+  "p66hct71mc": {
+    "name": "ピリカレラホテル",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:51:45.326Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/907618031",
+        "label": "ピリカレラホテル",
+        "lat": 42.55943,
+        "lng": 141.36895
+      },
+      {
+        "source": "osm",
+        "ref": "way/907618029",
+        "label": "ピリカレラホテル",
+        "lat": 42.55945,
+        "lng": 141.36886
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/907618031",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "zqvh1b4bov": {
+    "name": "星野リゾート 界 ポロト",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:51:47.742Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q141191394",
+        "label": "星野リゾート 界 ポロト",
+        "lat": 42.56017,
+        "lng": 141.36186
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q141191394",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "45pban3dtr": {
+    "name": "ポロト湖",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:51:50.157Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q141213234",
+        "label": "ポロト湖",
+        "lat": 42.56456,
+        "lng": 141.36286
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q141213234",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "bjpcsr7pnl": {
+    "name": "北海道ホテル",
+    "region": "帯広市",
+    "fetchedAt": "2026-11-15T08:51:54.371Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.91018,
+      "lng": 143.19705
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "0ob0733jy3": {
+    "name": "カレーショップインデアン",
+    "region": "帯広市",
+    "fetchedAt": "2026-11-15T08:51:56.603Z",
+    "candidates": [],
+    "accept": null
+  },
+  "ke4q81z05j": {
+    "name": "クランベリーのスイートポテト",
+    "region": "帯広市",
+    "fetchedAt": "2026-11-15T08:51:58.998Z",
+    "candidates": [],
+    "accept": null
+  },
+  "b1z9cm5jva": {
+    "name": "柳月スイートピア・ガーデン",
+    "region": "音更町",
+    "fetchedAt": "2026-11-15T08:52:01.476Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/524345133",
+        "label": "柳月スイートピア・ガーデン",
+        "lat": 42.97466,
+        "lng": 143.17887
+      },
+      {
+        "source": "osm",
+        "ref": "way/947046335",
+        "label": "柳月スイートピア・ガーデン",
+        "lat": 42.97472,
+        "lng": 143.17904
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/524345133",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "dlb21e4foa": {
+    "name": "ナイタイテラス",
+    "region": "帯広市",
+    "fetchedAt": "2026-11-15T08:52:03.379Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.28652,
+      "lng": 143.1855
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "9e4d2acygm": {
+    "name": "多和平展望台",
+    "region": "標茶町",
+    "fetchedAt": "2026-11-15T08:52:09.302Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/5603039928",
+        "label": "多和平展望台",
+        "lat": 43.43691,
+        "lng": 144.58835
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/5603039928",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "5sfdn0m64y": {
+    "name": "マリーさんの木",
+    "region": "紋別市",
+    "fetchedAt": "2026-11-15T08:52:11.422Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.35991,
+      "lng": 143.33484
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "usxtf2n63h": {
+    "name": "カニの爪オブジェ",
+    "region": "紋別市",
+    "fetchedAt": "2026-11-15T08:52:13.731Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/7185356140",
+        "label": "カニの爪オブジェ",
+        "lat": 44.32769,
+        "lng": 143.37734
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/7185356140",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "kmhw4eadfk": {
+    "name": "オホーツクとっかりセンター",
+    "region": "紋別市",
+    "fetchedAt": "2026-11-15T08:52:15.625Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11292366",
+        "label": "オホーツクとっかりセンター",
+        "lat": 44.33358,
+        "lng": 143.37353
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11292366",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "xai9inu3wp": {
+    "name": "北海道大学植物園",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:52:18.224Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q2842754",
+        "label": "北海道大学植物園",
+        "lat": 43.06389,
+        "lng": 141.34265
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q2842754",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "k1vp53diu2": {
+    "name": "AOAO SAPPORO",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:52:22.196Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/11422689477",
+        "label": "AOAO Sapporo",
+        "lat": 43.05776,
+        "lng": 141.35358
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/11422689477",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "y0wkzryfm7": {
+    "name": "遠藤水産",
+    "region": "増毛町",
+    "fetchedAt": "2026-11-15T08:52:24.719Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.85588,
+      "lng": 141.52832
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "s9rtaicuz5": {
+    "name": "甘エビファクトリー",
+    "region": "羽幌町",
+    "fetchedAt": "2026-11-15T08:52:26.963Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/7748170583",
+        "label": "甘えびファクトリー 蝦名漁業部",
+        "lat": 44.35873,
+        "lng": 141.69331
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/7748170583",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "wla32ccfsi": {
+    "name": "渋谷水産直売所・北のにしん屋さん",
+    "region": "羽幌町",
+    "fetchedAt": "2026-11-15T08:52:28.891Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.35826,
+      "lng": 141.69292
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "o0dxhrr4dl": {
+    "name": "長田鮮魚店",
+    "region": "留萌市",
+    "fetchedAt": "2026-11-15T08:52:33.508Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.94177,
+      "lng": 141.65197
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "4y2b12i4vy": {
+    "name": "さくらの滝",
+    "region": "清里町",
+    "fetchedAt": "2026-11-15T08:52:35.042Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q22661164",
+        "label": "さくらの滝",
+        "lat": 43.73189,
+        "lng": 144.52308
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q22661164",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "jpphn0zmmm": {
+    "name": "道の駅パパスランド",
+    "region": "清里町",
+    "fetchedAt": "2026-11-15T08:52:37.436Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11641052",
+        "label": "道の駅パパスランドさっつる",
+        "lat": 43.79064,
+        "lng": 144.53453
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11641052",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "if91hvhkev": {
+    "name": "硫黄山",
+    "region": "弟子屈町",
+    "fetchedAt": "2026-11-15T08:52:40.023Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q6921465",
+        "label": "アトサヌプリ",
+        "lat": 43.61028,
+        "lng": 144.43861
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q4202646",
+        "label": "硫黄山",
+        "lat": 44.13333,
+        "lng": 145.16111
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q6921465",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "g6g6qf3gxw": {
+    "name": "川湯温泉",
+    "region": "弟子屈町",
+    "fetchedAt": "2026-11-15T08:52:45.379Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q6379906",
+        "label": "川湯温泉駅",
+        "lat": 43.6165,
+        "lng": 144.4578
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11478935",
+        "label": "川湯温泉 (北海道)",
+        "lat": 43.63778,
+        "lng": 144.43722
+      }
+    ],
+    "accept": 1,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11478935",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "jante5ko1b": {
+    "name": "ジョブキタ北八劇場",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:52:47.688Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/13524193422",
+        "label": "ジョブキタ北八劇場",
+        "lat": 43.0711,
+        "lng": 141.35358
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/13524193422",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "ib2hj2qe6r": {
+    "name": "函館朝市のかにまん",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T08:52:50.593Z",
+    "candidates": [],
+    "accept": null
+  },
+  "jc22pdi81q": {
+    "name": "ファミリー居酒屋河庄",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:52:52.277Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.55207,
+      "lng": 141.3584
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "3inazkn7qt": {
+    "name": "おたる水族館",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T08:52:54.948Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11261729",
+        "label": "おたる水族館",
+        "lat": 43.23681,
+        "lng": 141.01125
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11261729",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "ay7brc1erh": {
+    "name": "おたる水族館 ペン太のおみやげや",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T08:52:57.210Z",
+    "candidates": [],
+    "accept": null
+  },
+  "2k830922kf": {
+    "name": "かま栄",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T08:53:00.938Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/9963279214",
+        "label": "かま栄",
+        "lat": 43.19571,
+        "lng": 141.00507
+      },
+      {
+        "source": "osm",
+        "ref": "node/6017090186",
+        "label": "かま栄",
+        "lat": 43.19285,
+        "lng": 140.99985
+      },
+      {
+        "source": "osm",
+        "ref": "way/1155743650",
+        "label": "かま栄本社工場",
+        "lat": 43.1958,
+        "lng": 141.00486
+      },
+      {
+        "source": "osm",
+        "ref": "node/10748031136",
+        "label": "かま栄カフェ",
+        "lat": 43.19582,
+        "lng": 141.00513
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/9963279214",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "uui1xp60fy": {
+    "name": "小樽運河",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T08:53:03.366Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q10959355",
+        "label": "小樽運河",
+        "lat": 43.19972,
+        "lng": 141.00167
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11462174",
+        "label": "小樽運河ターミナル",
+        "lat": 43.197,
+        "lng": 141.00222
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q28683467",
+        "label": "小樽運河工芸館",
+        "lat": 43.20094,
+        "lng": 141.00036
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q10959355",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "32ltat6n9x": {
+    "name": "羊ヶ丘展望台",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:53:05.586Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q3348373",
+        "label": "さっぽろ羊ヶ丘展望台",
+        "lat": 42.99917,
+        "lng": 141.39472
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q3348373",
+      "appliedAt": "2026-11-15T10:41:30.759Z"
+    }
+  },
+  "m715hv9wbg": {
+    "name": "日晴堂",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:53:09.026Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.05665,
+      "lng": 141.3574
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "dtnn4h7czo": {
+    "name": "パフェ佐藤",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:53:10.533Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/12135446421",
+        "label": "パフェ、珈琲、酒、佐藤",
+        "lat": 43.05921,
+        "lng": 141.35536
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/12135446421",
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "mxth9rf90z": {
+    "name": "札幌もいわ山ロープウェイ",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:53:12.940Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q6922232",
+        "label": "札幌もいわ山ロープウェイ",
+        "lat": 43.0269,
+        "lng": 141.3293
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q6922232",
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "eoioicmy66": {
+    "name": "BURGER INDUSTRY",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T08:53:16.008Z",
+    "candidates": [],
+    "accept": null
+  },
+  "riunz8hg2m": {
+    "name": "梅屋菓子店のみそまんじゅう",
+    "region": "留寿都村",
+    "fetchedAt": "2026-11-15T08:53:19.790Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.73506,
+      "lng": 140.87438
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "r2p1yfguj8": {
+    "name": "菓子工房モンパリのげんこつパイ",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T08:53:22.202Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.3228,
+      "lng": 140.99706
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "dcrwh4c9fw": {
+    "name": "グランマの、ノンシュガーチョコレート",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T08:53:25.103Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.55231,
+      "lng": 141.35757
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "065t3rif4m": {
+    "name": "のぼりべつ酪農館の、のぼりべつ牛乳プリン",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T08:53:27.101Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.45904,
+      "lng": 141.11795
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "76y6suvhud": {
+    "name": "ほがじゃの、ほがじゃ",
+    "region": "小清水町",
+    "fetchedAt": "2026-11-15T08:53:29.933Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.91234,
+      "lng": 144.45967
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "ar5oqjovy6": {
+    "name": "金作屋本店の「こぶし」",
+    "region": "岩見沢市",
+    "fetchedAt": "2026-11-15T08:53:33.355Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.2054,
+      "lng": 141.77222
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "a7amrvklzp": {
+    "name": "コープはまなかの「ヨンゼロソフト」",
+    "region": "浜中町",
+    "fetchedAt": "2026-11-15T08:53:35.361Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.13132,
+      "lng": 145.0282
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "s9i9or9iqx": {
+    "name": "ベジポタラーメンJill",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:37.350Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.83065,
+      "lng": 141.67364
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "4nj6jdh4xy": {
+    "name": "らーめん泰我",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:39.868Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.8192,
+      "lng": 141.6533
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "23ur29c9lg": {
+    "name": "IORI",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:43.932Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.83583,
+      "lng": 141.66008
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "4y6lmqmk16": {
+    "name": "柳ばし",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:47.506Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.82442,
+      "lng": 141.65453
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "4mhrlppugu": {
+    "name": "ドレモルタオ",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:49.367Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.82085,
+      "lng": 141.65566
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "gin6zseeia": {
+    "name": "クレープ＆カフェ ヴァーチュ",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:51.513Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.82462,
+      "lng": 141.64789
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "ix8trqq66i": {
+    "name": "道の駅「サーモンパーク千歳」",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:57.023Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11641034",
+        "label": "道の駅サーモンパーク千歳",
+        "lat": 42.83389,
+        "lng": 141.65944
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11641034",
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "fn7ybuhbvn": {
+    "name": "サケのふるさと 千歳水族館",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:53:59.446Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11405627",
+        "label": "サケのふるさと 千歳水族館",
+        "lat": 42.83272,
+        "lng": 141.65917
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11405627",
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "ce248pgahq": {
+    "name": "佐藤水産 新千歳空港店",
+    "region": "千歳市",
+    "fetchedAt": "2026-11-15T08:54:02.476Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.78801,
+      "lng": 141.68032
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "wq0scvwm7z": {
+    "name": "白樺山荘 新千歳空港店",
+    "region": "新千歳空港",
+    "fetchedAt": "2026-11-15T08:54:04.450Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.78795,
+      "lng": 141.68025
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "hrkiqy2ctc": {
+    "name": "雪印パーラー 新千歳空港店",
+    "region": "新千歳空港",
+    "fetchedAt": "2026-11-15T09:44:16.623Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.78738,
+      "lng": 141.68072
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "5cd3p0hr2a": {
+    "name": "フェルム ラ・テール美瑛",
+    "region": "美瑛町",
+    "fetchedAt": "2026-11-15T09:44:19.600Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.60125,
+      "lng": 142.44452
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "fgjitngqot": {
+    "name": "北海道本舗 総合土産店",
+    "region": "新千歳空港",
+    "fetchedAt": "2026-11-15T09:44:22.382Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.78824,
+      "lng": 141.68057
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "4ers9cjave": {
+    "name": "中川森林公園",
+    "region": "中川町",
+    "fetchedAt": "2026-11-15T09:44:24.420Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.80664,
+      "lng": 142.07407
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "ej2zt4k9x8": {
+    "name": "白い道",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-15T09:44:27.602Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/129393203",
+        "label": "白い道（白い貝殻の道）",
+        "lat": 45.49092,
+        "lng": 141.89674
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/129393203",
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "uumakfrh7h": {
+    "name": "宗谷岬",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-15T09:44:30.129Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q389239",
+        "label": "宗谷岬",
+        "lat": 45.52277,
+        "lng": 141.93665
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q10948251",
+        "label": "宗谷岬灯台",
+        "lat": 45.52139,
+        "lng": 141.93639
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11452052",
+        "label": "宗谷岬ウインドファーム",
+        "lat": 45.47028,
+        "lng": 141.91528
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q63147919",
+        "label": "宗谷岬神社",
+        "lat": 45.52183,
+        "lng": 141.93478
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q17223154",
+        "label": "宗谷岬郵便局",
+        "lat": 45.51603,
+        "lng": 141.94494
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q389239",
+      "appliedAt": "2026-11-15T10:41:30.760Z"
+    }
+  },
+  "28jmxel7qd": {
+    "name": "食堂最北端",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-15T09:44:34.658Z",
+    "candidates": [],
+    "accept": {
+      "lat": 45.52201,
+      "lng": 141.93755
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "5xtngs64hu": {
+    "name": "稚内港北防波堤ドーム",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-15T09:44:36.775Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11404374",
+        "label": "北防波堤ドーム",
+        "lat": 45.42022,
+        "lng": 141.68044
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11404374",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "tojo581bum": {
+    "name": "利尻富士",
+    "region": "利尻富士町",
+    "fetchedAt": "2026-11-15T09:44:39.585Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q2154758",
+        "label": "利尻山",
+        "lat": 45.17865,
+        "lng": 141.24192
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q1355406",
+        "label": "利尻富士町",
+        "lat": 45.24756,
+        "lng": 141.21458
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11403109",
+        "label": "北海道道105号",
+        "lat": 45.24397,
+        "lng": 141.22569
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11396858",
+        "label": "利尻富士温泉",
+        "lat": 45.24003,
+        "lng": 141.21625
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q2154758",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "udt4ezcufk": {
+    "name": "ノシャップ岬",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-15T09:44:41.550Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11645315",
+        "label": "野寒布岬",
+        "lat": 45.44975,
+        "lng": 141.64528
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11645315",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "uz2nhckmu9": {
+    "name": "稚内市立ノシャップ寒流水族館",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-15T09:44:43.966Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11596319",
+        "label": "稚内市立ノシャップ寒流水族館",
+        "lat": 45.44933,
+        "lng": 141.64492
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11596319",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "b0krkcxtj6": {
+    "name": "サロベツ湿原センター",
+    "region": "豊富町",
+    "fetchedAt": "2026-11-15T09:44:46.749Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/263592532",
+        "label": "サロベツ湿原センター",
+        "lat": 45.11087,
+        "lng": 141.70392
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/263592532",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "fsxu30drs3": {
+    "name": "豊富温泉",
+    "region": "豊富町",
+    "fetchedAt": "2026-11-15T09:44:48.781Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11633402",
+        "label": "豊富温泉",
+        "lat": 45.07361,
+        "lng": 141.83972
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11633402",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "0mtnivb7oz": {
+    "name": "川島旅館",
+    "region": "豊富町",
+    "fetchedAt": "2026-11-15T09:44:51.865Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/577709929",
+        "label": "川島旅館",
+        "lat": 45.07403,
+        "lng": 141.83945
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/577709929",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "b6x17m9602": {
+    "name": "いわないオートキャンプ場マリンビュー",
+    "region": "岩内町",
+    "fetchedAt": "2026-11-15T09:44:53.655Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.94755,
+      "lng": 140.50835
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "5fpffoninj": {
+    "name": "トムラウシ温泉 東大雪荘",
+    "region": "新得町",
+    "fetchedAt": "2026-11-15T09:44:56.652Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.46007,
+      "lng": 142.87536
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "gllewdynvx": {
+    "name": "スープカレー奥芝商店 おくしばぁちゃん",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:44:59.044Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.05745,
+      "lng": 141.30527
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "spuxyejebf": {
+    "name": "Rimo HOKKAIDO",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T09:45:01.381Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/488301578",
+        "label": "Rimo",
+        "lat": 43.95617,
+        "lng": 144.21811
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/488301578",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "cb4scjuxcx": {
+    "name": "月見湯",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:45:04.420Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.02664,
+      "lng": 141.40415
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "pebprbb0mm": {
+    "name": "道の駅 北前船松前",
+    "region": "松前町",
+    "fetchedAt": "2026-11-15T09:45:05.827Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/493277762",
+        "label": "道の駅北前船松前",
+        "lat": 41.42631,
+        "lng": 140.10648
+      },
+      {
+        "source": "osm",
+        "ref": "way/493277764",
+        "label": "道の駅北前船松前",
+        "lat": 41.42623,
+        "lng": 140.10615
+      },
+      {
+        "source": "osm",
+        "ref": "way/493277763",
+        "label": "道の駅北前船松前",
+        "lat": 41.42655,
+        "lng": 140.10718
+      }
+    ],
+    "accept": 2,
+    "applied": {
+      "source": "osm",
+      "ref": "way/493277763",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "i7eu4cym5k": {
+    "name": "釧路市丹頂鶴自然公園",
+    "region": "釧路市",
+    "fetchedAt": "2026-11-15T09:45:11.311Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q22677838",
+        "label": "釧路市丹頂鶴自然公園",
+        "lat": 43.05792,
+        "lng": 144.19661
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q22677838",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "40m6cy59xo": {
+    "name": "利尻の見える小さなお宿ばっかす",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-15T09:45:13.791Z",
+    "candidates": [],
+    "accept": {
+      "lat": 45.31032,
+      "lng": 141.62089
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "k4r96iuk55": {
+    "name": "寿司のまつくら",
+    "region": "増毛町",
+    "fetchedAt": "2026-11-15T09:45:16.722Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.85741,
+      "lng": 141.52574
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "26qkw6cj52": {
+    "name": "登別マリンパークニクス",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T09:45:18.692Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11579106",
+        "label": "登別マリンパークニクス",
+        "lat": 42.45497,
+        "lng": 141.18219
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11579106",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "sj30t76731": {
+    "name": "登別伊達時代村",
+    "region": "登別市",
+    "fetchedAt": "2026-11-15T09:45:21.047Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11579107",
+        "label": "登別伊達時代村",
+        "lat": 42.46389,
+        "lng": 141.16067
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11579107",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "f6c7of221m": {
+    "name": "万里長城・桜ヶ丘公園",
+    "region": "下川町",
+    "fetchedAt": "2026-11-15T09:45:23.858Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.29432,
+      "lng": 142.62762
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "edgv0i05ea": {
+    "name": "矢内菓子舗",
+    "region": "下川町",
+    "fetchedAt": "2026-11-15T09:45:25.880Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.30317,
+      "lng": 142.63937
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "gleiquotma": {
+    "name": "食パンがおいしいベーカリー風花風花",
+    "region": "岩見沢市",
+    "fetchedAt": "2026-11-15T09:45:28.638Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.20101,
+      "lng": 141.76248
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "b9qw44x60g": {
+    "name": "落石岬",
+    "region": "根室市",
+    "fetchedAt": "2026-11-15T09:45:30.481Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11620656",
+        "label": "落石岬灯台",
+        "lat": 43.16444,
+        "lng": 145.51528
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11620656",
+      "appliedAt": "2026-11-15T10:41:30.761Z"
+    }
+  },
+  "ea76u7a61z": {
+    "name": "エサヌカ線",
+    "region": "猿払村",
+    "fetchedAt": "2026-11-15T09:45:32.966Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/151807942",
+        "label": "村道 エサヌカ線",
+        "lat": 45.19212,
+        "lng": 142.30993
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/151807942",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "6perg8adta": {
+    "name": "津村製麺所",
+    "region": "北見市",
+    "fetchedAt": "2026-11-15T09:45:36.506Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.78771,
+      "lng": 143.85169
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "w8nge6w9y0": {
+    "name": "TumuLab（ツムラボ）",
+    "region": "北見市",
+    "fetchedAt": "2026-11-15T09:45:38.013Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.7877,
+      "lng": 143.85169
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "rc1ywrdfp9": {
+    "name": "フゴッペ洞窟",
+    "region": "余市町",
+    "fetchedAt": "2026-11-15T09:45:40.439Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11333073",
+        "label": "フゴッペ洞窟",
+        "lat": 43.19508,
+        "lng": 140.83833
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11333073",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "4xr19g0xtj": {
+    "name": "旭山動物園",
+    "region": "旭川市",
+    "fetchedAt": "2026-11-15T09:45:46.140Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q993926",
+        "label": "旭川市旭山動物園",
+        "lat": 43.76805,
+        "lng": 142.47978
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q993926",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "15x70vyy1l": {
+    "name": "旭川市科学館サイパル",
+    "region": "旭川市",
+    "fetchedAt": "2026-11-15T09:45:48.355Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11511737",
+        "label": "旭川市科学館サイパル",
+        "lat": 43.75631,
+        "lng": 142.3705
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11511737",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "83ehonlown": {
+    "name": "Pudding-TaBa",
+    "region": "旭川市",
+    "fetchedAt": "2026-11-15T09:45:50.460Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.78501,
+      "lng": 142.34228
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "aq9ogjceip": {
+    "name": "焼鳥専門 ぎんねこ",
+    "region": "旭川市",
+    "fetchedAt": "2026-11-15T09:45:53.070Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.77007,
+      "lng": 142.36085
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "vhbr1moma1": {
+    "name": "道の駅びえい「丘のくら」",
+    "region": "美瑛町",
+    "fetchedAt": "2026-11-15T09:45:55.448Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.59216,
+      "lng": 142.46384
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "s4a8p8jjtv": {
+    "name": "旭川 大黒屋ジンギスカン本店",
+    "region": "旭川市",
+    "fetchedAt": "2026-11-15T09:45:57.859Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.76943,
+      "lng": 142.35728
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "oqmu53dhz6": {
+    "name": "道の駅ライスランドふかがわ",
+    "region": "深川市",
+    "fetchedAt": "2026-11-15T09:46:00.153Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11641071",
+        "label": "道の駅ライスランドふかがわ",
+        "lat": 43.6995,
+        "lng": 142.07067
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11641071",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "asyyhkr1a7": {
+    "name": "味しるべ駅逓",
+    "region": "深川市",
+    "fetchedAt": "2026-11-15T09:46:03.227Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.69951,
+      "lng": 142.07073
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "j1w322a797": {
+    "name": "GOSHー自家焙煎珈琲店",
+    "region": "東川町",
+    "fetchedAt": "2026-11-15T09:46:05.058Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.53895,
+      "lng": 142.44319
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "zh2s3dilrm": {
+    "name": "中国茶とおかゆと点心 奥泉",
+    "region": "東川町",
+    "fetchedAt": "2026-11-15T09:46:07.463Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.67908,
+      "lng": 142.54185
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "cmmwzhazxv": {
+    "name": "玄米おむすび ちゃみせ",
+    "region": "東川町",
+    "fetchedAt": "2026-11-15T09:46:10.483Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.69025,
+      "lng": 142.52126
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "adfoylsyh9": {
+    "name": "せんとぴゅあ",
+    "region": "東川町",
+    "fetchedAt": "2026-11-15T09:46:12.703Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/471184731",
+        "label": "せんとぴゅあ",
+        "lat": 43.69874,
+        "lng": 142.50745
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/471184731",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "09qegbddl5": {
+    "name": "幌延町トナカイ観光牧場",
+    "region": "幌延町",
+    "fetchedAt": "2026-11-15T09:46:14.703Z",
+    "candidates": [],
+    "accept": {
+      "lat": 45.04087,
+      "lng": 141.86108
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "ioddz158bt": {
+    "name": "室蘭民報みんなの水族館",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T09:46:19.908Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11480658",
+        "label": "市立室蘭水族館",
+        "lat": 42.33975,
+        "lng": 140.94375
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11480658",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "x0iv2w219a": {
+    "name": "小樽洋菓子舗ルタオ本店",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T09:46:22.879Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/525978314",
+        "label": "小樽洋菓子舗ルタオ本店",
+        "lat": 43.19131,
+        "lng": 141.00744
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/525978314",
+      "appliedAt": "2026-11-15T10:41:30.762Z"
+    }
+  },
+  "8cifstegoe": {
+    "name": "小樽三角市場",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T09:46:24.711Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q108764479",
+        "label": "小樽三角市場",
+        "lat": 43.19906,
+        "lng": 140.99392
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q108764479",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "245rh8gx68": {
+    "name": "北一硝子",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T09:46:28.915Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/1256671118",
+        "label": "北一硝子 アウトレット",
+        "lat": 43.19154,
+        "lng": 141.0073
+      },
+      {
+        "source": "osm",
+        "ref": "way/439828860",
+        "label": "北一硝子特約駐車場",
+        "lat": 43.19345,
+        "lng": 141.00794
+      },
+      {
+        "source": "osm",
+        "ref": "way/438955625",
+        "label": "北一硝子商品センター",
+        "lat": 43.20808,
+        "lng": 140.99967
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/1256671118",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "pbgntz0iii": {
+    "name": "北一ホール",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T09:46:31.406Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.19222,
+      "lng": 141.00732
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "kfso4vbcm8": {
+    "name": "ルスツリゾート",
+    "region": "留寿都村",
+    "fetchedAt": "2026-11-15T09:46:33.129Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q7382688",
+        "label": "ルスツリゾート",
+        "lat": 42.74968,
+        "lng": 140.90329
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q7382688",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "8nnsgdl9g0": {
+    "name": "緑の風リゾートきたゆざわ",
+    "region": "伊達市",
+    "fetchedAt": "2026-11-15T09:46:35.600Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.62415,
+      "lng": 141.02567
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "0kfxc2dvi1": {
+    "name": "カレーの子くろしお",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:46:38.021Z",
+    "candidates": [],
+    "accept": null
+  },
+  "118qezmy7x": {
+    "name": "カレー屋KEN",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:46:40.843Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.07926,
+      "lng": 141.35415
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "jfdw2flcs0": {
+    "name": "カリーハウスコロンボ",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:46:43.417Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.06603,
+      "lng": 141.35025
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "hbu0tlhj3d": {
+    "name": "マカリ亭",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:46:45.064Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.05819,
+      "lng": 141.35149
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "6dv0kcjtio": {
+    "name": "円山教授",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:46:48.207Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/9837656741",
+        "label": "円山教授。",
+        "lat": 43.05352,
+        "lng": 141.3261
+      }
+    ],
+    "accept": null
+  },
+  "mv7ynv20md": {
+    "name": "フーズバラエティすぎはら",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:46:50.041Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/6535980554",
+        "label": "フーズバラエティすぎはら",
+        "lat": 43.05782,
+        "lng": 141.30745
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/6535980554",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "ux2ftlvzrp": {
+    "name": "ノースプレインファーム",
+    "region": "興部町",
+    "fetchedAt": "2026-11-15T09:46:53.624Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.45791,
+      "lng": 143.09792
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.993Z"
+    }
+  },
+  "gjrpeyh2eg": {
+    "name": "オホーツクタワー",
+    "region": "紋別市",
+    "fetchedAt": "2026-11-15T09:46:56.589Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/1062351201",
+        "label": "オホーツクタワー",
+        "lat": 44.33685,
+        "lng": 143.38077
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/1062351201",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "0yqc8rzxjr": {
+    "name": "芝ざくら滝上公園",
+    "region": "滝上町",
+    "fetchedAt": "2026-11-15T09:46:58.186Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/426337396",
+        "label": "芝ざくら滝上公園",
+        "lat": 44.19716,
+        "lng": 143.07673
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/426337396",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "e8fuyrtio0": {
+    "name": "道の駅遠軽 森のオホーツク",
+    "region": "遠軽町",
+    "fetchedAt": "2026-11-15T09:47:00.752Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q78620619",
+        "label": "道の駅遠軽 森のオホーツク",
+        "lat": 44.02214,
+        "lng": 143.49656
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q78620619",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "8wn6aev31v": {
+    "name": "丸瀬布森林公園いこいの森",
+    "region": "遠軽町",
+    "fetchedAt": "2026-11-15T09:47:03.136Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11368387",
+        "label": "丸瀬布森林公園いこいの森",
+        "lat": 43.93142,
+        "lng": 143.33614
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11368387",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "hw5z63zjwe": {
+    "name": "ファーム富田",
+    "region": "中富良野町",
+    "fetchedAt": "2026-11-15T09:47:05.724Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q10954584",
+        "label": "ファーム富田",
+        "lat": 43.41889,
+        "lng": 142.42658
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q10954584",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "x513fqn25h": {
+    "name": "トリックアート美術館",
+    "region": "上富良野町",
+    "fetchedAt": "2026-11-15T09:47:12.890Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/4712633328",
+        "label": "トリックアート美術館",
+        "lat": 43.51713,
+        "lng": 142.44925
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/4712633328",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "mahper721d": {
+    "name": "富良野チーズ工房",
+    "region": "富良野市",
+    "fetchedAt": "2026-11-15T09:47:15.286Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/507463545",
+        "label": "富良野チーズ工房",
+        "lat": 43.32067,
+        "lng": 142.37719
+      },
+      {
+        "source": "osm",
+        "ref": "node/3080114647",
+        "label": "富良野チーズ工房",
+        "lat": 43.32068,
+        "lng": 142.37721
+      }
+    ],
+    "accept": 1,
+    "applied": {
+      "source": "osm",
+      "ref": "node/3080114647",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "mb927256d7": {
+    "name": "フラノマルシェ",
+    "region": "富良野市",
+    "fetchedAt": "2026-11-15T09:47:17.076Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q23954838",
+        "label": "フラノマルシェ",
+        "lat": 43.34222,
+        "lng": 142.38694
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q23954838",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "4l8cbqoy7a": {
+    "name": "五稜郭タワー",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T09:47:19.647Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q17222936",
+        "label": "五稜郭タワー",
+        "lat": 41.79469,
+        "lng": 140.754
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q17222936",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "yp8m253iha": {
+    "name": "タイエー",
+    "region": "根室市",
+    "fetchedAt": "2026-11-15T09:47:23.280Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/5676981612",
+        "label": "タイエー",
+        "lat": 43.32006,
+        "lng": 145.56213
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/5676981612",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "jjfcec6jmx": {
+    "name": "道の駅 上ノ国もんじゅ",
+    "region": "上ノ国町",
+    "fetchedAt": "2026-11-15T09:47:25.580Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/561540110",
+        "label": "道の駅 上ノ国もんじゅ",
+        "lat": 41.8084,
+        "lng": 140.0953
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/561540110",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "m1ht4gyk9v": {
+    "name": "焼立てノースマン",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:47:27.951Z",
+    "candidates": [],
+    "accept": null
+  },
+  "blgo8ufl62": {
+    "name": "トドワラ",
+    "region": "別海町",
+    "fetchedAt": "2026-11-15T09:47:30.277Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11321308",
+        "label": "トドワラ",
+        "lat": 43.58101,
+        "lng": 145.32852
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11321308",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "7qy030bbt2": {
+    "name": "はねもん屋",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:47:32.783Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.06284,
+      "lng": 141.35185
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "xajnko7a9r": {
+    "name": "若鳥時代なると本店",
+    "region": "小樽市",
+    "fetchedAt": "2026-11-15T09:47:36.129Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.20028,
+      "lng": 140.99511
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "fe8p1dmq8e": {
+    "name": "釧路市博物館",
+    "region": "釧路市",
+    "fetchedAt": "2026-11-15T09:47:38.563Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/629127344",
+        "label": "釧路市立美術館",
+        "lat": 42.97817,
+        "lng": 144.38586
+      },
+      {
+        "source": "osm",
+        "ref": "way/462339640",
+        "label": "釧路市こども遊学館",
+        "lat": 42.98675,
+        "lng": 144.37901
+      },
+      {
+        "source": "osm",
+        "ref": "way/104783369",
+        "label": "釧路市立博物館",
+        "lat": 42.97444,
+        "lng": 144.40343
+      },
+      {
+        "source": "osm",
+        "ref": "way/434694967",
+        "label": "釧路市湿原展望台",
+        "lat": 43.0739,
+        "lng": 144.32061
+      },
+      {
+        "source": "osm",
+        "ref": "node/13185935943",
+        "label": "音別町郷土資料展示室",
+        "lat": 42.89252,
+        "lng": 143.93486
+      }
+    ],
+    "accept": 2,
+    "applied": {
+      "source": "osm",
+      "ref": "way/104783369",
+      "appliedAt": "2026-11-15T10:41:30.763Z"
+    }
+  },
+  "hjc06a791u": {
+    "name": "釧路湿原",
+    "region": "釧路市",
+    "fetchedAt": "2026-11-15T09:47:40.485Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11648300",
+        "label": "釧路湿原",
+        "lat": 43.07175,
+        "lng": 144.38856
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q1156690",
+        "label": "釧路湿原国立公園",
+        "lat": 43.108,
+        "lng": 144.401
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q848124",
+        "label": "釧路湿原駅",
+        "lat": 43.1009,
+        "lng": 144.4477
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11648300",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "qota4av3gs": {
+    "name": "くしろ水族館 ぷくぷく",
+    "region": "釧路市",
+    "fetchedAt": "2026-11-15T09:47:43.067Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.00677,
+      "lng": 144.40431
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "4wfcuckz3e": {
+    "name": "炉ばた煉瓦",
+    "region": "釧路市",
+    "fetchedAt": "2026-11-15T09:47:47.673Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/531720975",
+        "label": "炉ばた煉瓦",
+        "lat": 42.98246,
+        "lng": 144.38269
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/531720975",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "ilw117gigd": {
+    "name": "神の子池",
+    "region": "清里町",
+    "fetchedAt": "2026-11-15T09:47:49.381Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11588633",
+        "label": "神の子池",
+        "lat": 43.64528,
+        "lng": 144.55028
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11588633",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "j6wy4olkpc": {
+    "name": "新千歳空港ANA FESTA７番ゲート店",
+    "region": "新千歳空港",
+    "fetchedAt": "2026-11-15T09:47:52.319Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.78878,
+      "lng": 141.68111
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "7edhfksezh": {
+    "name": "函館洋菓子スナッフルス",
+    "region": "函館市",
+    "fetchedAt": "2026-11-15T09:47:54.772Z",
+    "candidates": [],
+    "accept": null
+  },
+  "tw0nv4tia6": {
+    "name": "中島公園",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:47:56.971Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q5371866",
+        "label": "中島公園",
+        "lat": 43.04735,
+        "lng": 141.35438
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q4793313",
+        "label": "中島公園駅",
+        "lat": 43.04888,
+        "lng": 141.35499
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q10875433",
+        "label": "中島公園通停留場",
+        "lat": 43.04575,
+        "lng": 141.35019
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q11453081",
+        "label": "中島公園野球場",
+        "lat": 42.35361,
+        "lng": 141.02472
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q5371866",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "7ieckflr2b": {
+    "name": "サンドイッチ工房 サンドリア",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T09:47:59.675Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.04944,
+      "lng": 141.34583
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "xet51fhui1": {
+    "name": "橘コーヒー店",
+    "region": "伊達市",
+    "fetchedAt": "2026-11-15T09:48:01.925Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.67388,
+      "lng": 141.10708
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "zbjgkxl1n3": {
+    "name": "能取湖",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T09:48:03.804Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q5371411",
+        "label": "能取湖",
+        "lat": 44.06667,
+        "lng": 144.15
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q5371411",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "lm79i27b5e": {
+    "name": "UDON NEXT",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T09:48:06.842Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.0031,
+      "lng": 144.23087
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "8exnbcb0zq": {
+    "name": "そば切り 温",
+    "region": "網走市",
+    "fetchedAt": "2026-11-15T09:48:09.196Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.96656,
+      "lng": 144.2284
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "mjik84ccur": {
+    "name": "就実の丘",
+    "region": "旭川市",
+    "fetchedAt": "2026-11-15T09:48:10.982Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11464828",
+        "label": "就実の丘",
+        "lat": 43.63056,
+        "lng": 142.49667
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11464828",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "wg73hejw4n": {
+    "name": "菓子工房shiga",
+    "region": "北見市",
+    "fetchedAt": "2026-11-15T09:48:14.094Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/478661257",
+        "label": "菓子工房Shiga",
+        "lat": 43.84787,
+        "lng": 143.93726
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/478661257",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "v1v1e61e9z": {
+    "name": "北見ハッカ記念館",
+    "region": "北見市",
+    "fetchedAt": "2026-11-15T09:48:15.811Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q22118516",
+        "label": "北見ハッカ記念館",
+        "lat": 43.79972,
+        "lng": 143.89389
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q22118516",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "cgucfimmlb": {
+    "name": "そらのわ",
+    "region": "女満別空港",
+    "fetchedAt": "2026-11-15T09:48:18.215Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.88196,
+      "lng": 144.15891
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "73own2y1fe": {
+    "name": "ポロトミンタㇻのソフトクリーム",
+    "region": "白老町",
+    "fetchedAt": "2026-11-15T09:48:23.513Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.55657,
+      "lng": 141.36197
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "53puplqcet": {
+    "name": "熊の湯",
+    "region": "羅臼町",
+    "fetchedAt": "2026-11-15T09:48:26.135Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11567808",
+        "label": "熊の湯信号場",
+        "lat": 41.94142,
+        "lng": 140.64044
+      }
+    ],
+    "accept": {
+      "lat": 44.03189,
+      "lng": 145.15557
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "9plhj1i836": {
+    "name": "コタンの湯",
+    "region": "弟子屈町",
+    "fetchedAt": "2026-11-15T09:48:28.832Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.56476,
+      "lng": 144.34135
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "p3axq069sk": {
+    "name": "ユンニの湯",
+    "region": "由仁町",
+    "fetchedAt": "2026-11-15T09:48:30.743Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11577541",
+        "label": "由仁温泉",
+        "lat": 42.99769,
+        "lng": 141.77664
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11577541",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "h1s0cpzw4v": {
+    "name": "ハイジ牧場",
+    "region": "長沼町",
+    "fetchedAt": "2026-11-15T09:48:33.236Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/4776284126",
+        "label": "ハイジ牧場",
+        "lat": 42.97106,
+        "lng": 141.73247
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/4776284126",
+      "appliedAt": "2026-11-15T10:41:30.764Z"
+    }
+  },
+  "db40uxo7n0": {
+    "name": "エコミュージアムおさしまセンター",
+    "region": "音威子府村",
+    "fetchedAt": "2026-11-15T09:48:35.605Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/965858038",
+        "label": "エコミュージアムおさしまセンター",
+        "lat": 44.73765,
+        "lng": 142.19605
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/965858038",
+      "appliedAt": "2026-11-15T10:41:30.765Z"
+    }
+  },
+  "n5ohv0azjh": {
+    "name": "音威子府そば",
+    "region": "音威子府村",
+    "fetchedAt": "2026-11-15T09:48:38.097Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.72904,
+      "lng": 142.25992
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.765Z"
+    }
+  },
+  "qkgrp2wwgv": {
+    "name": "ビバアルパカ牧場",
+    "region": "剣淵町",
+    "fetchedAt": "2026-11-15T09:48:42.167Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.10374,
+      "lng": 142.39668
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:41:30.765Z"
+    }
+  },
+  "kzc9mv3lg1": {
+    "name": "道の駅 もち米の里なよろ",
+    "region": "名寄市",
+    "fetchedAt": "2026-11-15T10:44:02.654Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.28738,
+      "lng": 142.41386
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.994Z"
+    }
+  },
+  "3tdvfz65jp": {
+    "name": "レストラン羊飼いの家",
+    "region": "士別市",
+    "fetchedAt": "2026-11-15T10:44:05.650Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.17508,
+      "lng": 142.36078
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.994Z"
+    }
+  },
+  "drssxkceko": {
+    "name": "タウシュベツ川橋梁",
+    "region": "上士幌町",
+    "fetchedAt": "2026-11-15T10:44:07.556Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11315863",
+        "label": "タウシュベツ橋梁",
+        "lat": 43.41556,
+        "lng": 143.18917
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11315863",
+      "appliedAt": "2026-11-15T10:55:43.994Z"
+    }
+  },
+  "df6z21z4r5": {
+    "name": "もち 一力",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-15T10:44:10.526Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.09088,
+      "lng": 141.34256
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.994Z"
+    }
+  },
+  "1segli8lpr": {
+    "name": "ミルクハウス",
+    "region": "別海町",
+    "fetchedAt": "2026-11-15T10:44:12.900Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.38519,
+      "lng": 145.13042
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.994Z"
+    }
+  },
+  "fwbi7sad1n": {
+    "name": "温根内ビジターセンター",
+    "region": "釧路市",
+    "fetchedAt": "2026-11-15T10:44:17.867Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.11025,
+      "lng": 144.32731
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "zias9i89cq": {
+    "name": "やきとりの一平 本店",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:20.202Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.35294,
+      "lng": 141.01604
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "caeqxx19fo": {
+    "name": "つるつる屋",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:22.593Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.37161,
+      "lng": 141.05835
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "1ezdowkijo": {
+    "name": "宮越屋珈琲 MUTEKIROU",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:25.609Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/360098202",
+        "label": "宮越屋珈琲 MUTEKIROU",
+        "lat": 42.33811,
+        "lng": 140.93233
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/360098202",
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "tiw5pt3iqx": {
+    "name": "回転寿司割烹 伊達和さび 室蘭店",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:27.464Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.34932,
+      "lng": 141.02058
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "r8d0s2fp75": {
+    "name": "ノンシャラン",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:30.205Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "way/360100927",
+        "label": "ノンシャラン",
+        "lat": 42.33091,
+        "lng": 140.96589
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "way/360100927",
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "bl7xharuv9": {
+    "name": "1598食堂",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:32.181Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.35554,
+      "lng": 141.04207
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "t6asaf2b2z": {
+    "name": "肉鍋 乃ざ喜",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:35.074Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.31769,
+      "lng": 140.97204
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "10xppgk7g0": {
+    "name": "焼鳥 のかおい",
+    "region": "室蘭市",
+    "fetchedAt": "2026-11-15T10:44:37.443Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.35151,
+      "lng": 141.0218
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  }
+}
