@@ -9,7 +9,8 @@
     "fetch": "node scripts/fetch-episodes.mjs",
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check": "astro check"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.6",
@@ -18,5 +19,9 @@
     "maplibre-gl": "^6.18.0",
     "nanoid": "^6.0.2",
     "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
   }
 }
