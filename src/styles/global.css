@@ -424,7 +424,7 @@ a.link-row .icon:last-child {
 
 .panel h2 {
   margin: 0;
-  margin-inline-end: 2.5rem;
+  word-break: normal;
   font-size: 1.25rem;
   line-height: 1.4;
 }
