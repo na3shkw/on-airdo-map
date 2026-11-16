@@ -869,7 +869,7 @@
   },
   "t2s26zwjqn": {
     "name": "パン屋「きみかげ」",
-    "region": "石狩市",
+    "region": "当別町",
     "fetchedAt": "2026-11-15T08:50:30.829Z",
     "candidates": [],
     "accept": {
@@ -2047,13 +2047,6 @@
       "ref": "Q6922232",
       "appliedAt": "2026-11-15T10:41:30.760Z"
     }
-  },
-  "eoioicmy66": {
-    "name": "BURGER INDUSTRY",
-    "region": "札幌市",
-    "fetchedAt": "2026-11-15T08:53:16.008Z",
-    "candidates": [],
-    "accept": null
   },
   "riunz8hg2m": {
     "name": "梅屋菓子店のみそまんじゅう",
@@ -3374,21 +3367,6 @@
       "appliedAt": "2026-11-15T10:41:30.763Z"
     }
   },
-  "6dv0kcjtio": {
-    "name": "円山教授",
-    "region": "札幌市",
-    "fetchedAt": "2026-11-15T09:46:48.207Z",
-    "candidates": [
-      {
-        "source": "osm",
-        "ref": "node/9837656741",
-        "label": "円山教授。",
-        "lat": 43.05352,
-        "lng": 141.3261
-      }
-    ],
-    "accept": null
-  },
   "mv7ynv20md": {
     "name": "フーズバラエティすぎはら",
     "region": "札幌市",
@@ -3651,13 +3629,6 @@
       "appliedAt": "2026-11-15T10:41:30.763Z"
     }
   },
-  "m1ht4gyk9v": {
-    "name": "焼立てノースマン",
-    "region": "札幌市",
-    "fetchedAt": "2026-11-15T09:47:27.951Z",
-    "candidates": [],
-    "accept": null
-  },
   "blgo8ufl62": {
     "name": "トドワラ",
     "region": "別海町",
@@ -3859,13 +3830,6 @@
       "ref": null,
       "appliedAt": "2026-11-15T10:41:30.764Z"
     }
-  },
-  "7edhfksezh": {
-    "name": "函館洋菓子スナッフルス",
-    "region": "函館市",
-    "fetchedAt": "2026-11-15T09:47:54.772Z",
-    "candidates": [],
-    "accept": null
   },
   "tw0nv4tia6": {
     "name": "中島公園",
@@ -4429,6 +4393,56 @@
       "source": "manual",
       "ref": null,
       "appliedAt": "2026-11-15T10:55:43.995Z"
+    }
+  },
+  "eoioicmy66": {
+    "name": "BURGER INDUSTRY 円山店",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-16T13:38:43.384Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.05457,
+      "lng": 141.32645
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-16T13:44:10.786Z"
+    }
+  },
+  "m1ht4gyk9v": {
+    "name": "札幌千秋庵本店（焼立てノースマン）",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-16T13:40:59.626Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.05756,
+      "lng": 141.35839
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-16T13:44:10.787Z"
+    }
+  },
+  "6dv0kcjtio": {
+    "name": "円山教授",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-16T13:43:14.595Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/9837656741",
+        "label": "円山教授。",
+        "lat": 43.05352,
+        "lng": 141.3261
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/9837656741",
+      "appliedAt": "2026-11-16T13:44:10.787Z"
     }
   }
 }

@@ -545,7 +545,7 @@
     "id": "ifms7g1nqr",
     "name": "北方民族博物館",
     "region": "網走市",
-    "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/132/",
+    "url": "https://hoppohm.org/",
     "coords": {
       "lat": 43.99675,
       "lng": 144.23967
@@ -586,7 +586,7 @@
   {
     "id": "t2s26zwjqn",
     "name": "パン屋「きみかげ」",
-    "region": "石狩市",
+    "region": "当別町",
     "url": "https://g.co/kgs/UX431xX",
     "coords": {
       "lat": 43.22698,
@@ -1443,9 +1443,8 @@
     "region": "札幌市",
     "url": "https://www.instagram.com/burgerindustrymaruyama/",
     "coords": {
-      "lat": 43.0885,
-      "lng": 141.31415,
-      "sample": true
+      "lat": 43.05457,
+      "lng": 141.32645
     },
     "categories": [],
     "rss": [
@@ -2500,9 +2499,8 @@
     "region": "札幌市",
     "url": "http://www.syakotan.net/maruyamakyoujyu/",
     "coords": {
-      "lat": 43.04662,
-      "lng": 141.35215,
-      "sample": true
+      "lat": 43.05352,
+      "lng": 141.3261
     },
     "categories": [],
     "rss": [
@@ -2693,13 +2691,12 @@
   },
   {
     "id": "m1ht4gyk9v",
-    "name": "焼立てノースマン",
+    "name": "札幌千秋庵本店（焼立てノースマン）",
     "region": "札幌市",
     "url": "https://senshuan.co.jp/northman/",
     "coords": {
-      "lat": 43.05204,
-      "lng": 141.32374,
-      "sample": true
+      "lat": 43.05756,
+      "lng": 141.35839
     },
     "categories": [],
     "rss": [
@@ -2830,21 +2827,6 @@
     "categories": [],
     "rss": [
       "新千歳空港ANA FESTA７番ゲート店（新千歳空港）"
-    ]
-  },
-  {
-    "id": "7edhfksezh",
-    "name": "函館洋菓子スナッフルス",
-    "region": "函館市",
-    "url": "https://www.snaffles.jp/",
-    "coords": {
-      "lat": 41.75553,
-      "lng": 140.76252,
-      "sample": true
-    },
-    "categories": [],
-    "rss": [
-      "函館洋菓子スナッフルス（函館市）"
     ]
   },
   {
