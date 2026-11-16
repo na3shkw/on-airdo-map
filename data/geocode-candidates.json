@@ -2836,21 +2836,6 @@
       "appliedAt": "2026-11-15T10:41:30.761Z"
     }
   },
-  "edgv0i05ea": {
-    "name": "矢内菓子舗",
-    "region": "下川町",
-    "fetchedAt": "2026-11-15T09:45:25.880Z",
-    "candidates": [],
-    "accept": {
-      "lat": 44.30317,
-      "lng": 142.63937
-    },
-    "applied": {
-      "source": "manual",
-      "ref": null,
-      "appliedAt": "2026-11-15T10:41:30.761Z"
-    }
-  },
   "gleiquotma": {
     "name": "食パンがおいしいベーカリー風花風花",
     "region": "岩見沢市",
