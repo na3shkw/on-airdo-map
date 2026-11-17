@@ -7,8 +7,6 @@ import airportsJson from '../../data/airports.json';
 export interface Coords {
   lat: number;
   lng: number;
-  /** 動作確認用の仮の座標 */
-  sample?: boolean;
 }
 
 export interface Item {

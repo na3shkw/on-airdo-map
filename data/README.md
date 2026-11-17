@@ -24,7 +24,7 @@
 
 `name`・`region`・`url` はサイトに表示する内容で、自由に直せます。
 
-`coords` は地図にピンを置く位置で、`{ "lat": 緯度, "lng": 経度 }` の形で書きます。`null` のあいだは地図に出ません。`"sample": true` が付いているものは動作確認用の仮の座標（市町村の中心付近に機械的に散らしたもの）で、正しい位置ではありません。正しい座標を入れたら `"sample": true` を消します。
+`coords` は地図にピンを置く位置で、`{ "lat": 緯度, "lng": 経度 }` の形で書きます。`null` は座標が未確定の印で、そのあいだは地図に出ません（スポットのページには「位置が未登録」と表示されます）。
 
 `others.json` の1件には、関連する地点を `"spotId": "<spots.json のID>"` で書けます（任意）。その場所で開かれるイベントや、その店の商品に使います。例：「中島公園紅葉ライトアップ」→「中島公園」。
 
@@ -66,7 +66,7 @@
 
 ## 座標を探す（`npm run geocode`）
 
-`coords` が `null` か `"sample": true` のスポットについて、Wikidata（CC0）と OpenStreetMap の Nominatim（ODbL）から座標の候補を探します。新しい回を `npm run fetch` で取り込んだあとも同じ手順です。
+`coords` が `null` のスポットについて、Wikidata（CC0）と OpenStreetMap の Nominatim（ODbL）から座標の候補を探します。新しい回を `npm run fetch` で取り込んだあとも同じ手順です。
 
 1. 対象を確認する（通信しない）
    - `npm run geocode`
@@ -87,7 +87,7 @@
      - 採用しない: `false`
 4. 反映する（通信しない）
    - `npm run geocode -- --apply`
-   - `accept` を `spots.json` の `coords` に反映し、`"sample": true` を外す。
+   - `accept` を `spots.json` の `coords` に反映する。
 
 オプション:
 

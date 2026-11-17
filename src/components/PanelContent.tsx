@@ -65,7 +65,6 @@ export function SpotPanel({ spot, lookup, onSpot, onEpisode }: { spot: Spot; loo
         {spot.name}
       </h2>
       {spot.region && <p class="panel-sub">{spot.region}</p>}
-      {spot.coords?.sample && <p class="note">地図上の位置は仮のものです。</p>}
       {!spot.coords && <p class="note">位置が未登録のため、地図には表示されていません。</p>}
       <ul class="links" role="list">
         {spot.url && (

@@ -47,7 +47,7 @@ if (opt.help) {
 const spots = readJson('spots.json');
 const store = readJson(CANDIDATES, {});
 
-const needsCoords = (s) => !s.coords || s.coords.sample;
+const needsCoords = (s) => !s.coords;
 const inBounds = ({ lat, lng }) =>
   lat >= BOUNDS.latMin && lat <= BOUNDS.latMax && lng >= BOUNDS.lngMin && lng <= BOUNDS.lngMax;
 const round5 = (n) => Math.round(n * 1e5) / 1e5;
