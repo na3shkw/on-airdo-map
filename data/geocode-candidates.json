@@ -465,13 +465,6 @@
       "appliedAt": "2026-11-15T04:21:19.555Z"
     }
   },
-  "ss43x5tt4q": {
-    "name": "豚丼のぶたはげ",
-    "region": "帯広市",
-    "fetchedAt": "2026-11-15T08:49:32.234Z",
-    "candidates": [],
-    "accept": null
-  },
   "mkxkhczl19": {
     "name": "秦食堂のカレーそば",
     "region": "陸別町",
@@ -1013,35 +1006,6 @@
       "appliedAt": "2026-11-15T10:41:30.758Z"
     }
   },
-  "33k5fhe7wv": {
-    "name": "ラッキーピエロ",
-    "region": "函館市",
-    "fetchedAt": "2026-11-15T08:50:51.207Z",
-    "candidates": [
-      {
-        "source": "osm",
-        "ref": "node/2700711413",
-        "label": "ラッキーピエロ",
-        "lat": 41.79119,
-        "lng": 140.76209
-      },
-      {
-        "source": "osm",
-        "ref": "node/2514003473",
-        "label": "ラッキーピエロ",
-        "lat": 41.79434,
-        "lng": 140.75318
-      },
-      {
-        "source": "osm",
-        "ref": "node/3104849930",
-        "label": "ラッキーピエロ 昭和店",
-        "lat": 41.81012,
-        "lng": 140.73598
-      }
-    ],
-    "accept": null
-  },
   "lmpfw4q6gj": {
     "name": "洞爺湖",
     "region": "洞爺湖町",
@@ -1499,20 +1463,6 @@
       "appliedAt": "2026-11-15T10:41:30.759Z"
     }
   },
-  "0ob0733jy3": {
-    "name": "カレーショップインデアン",
-    "region": "帯広市",
-    "fetchedAt": "2026-11-15T08:51:56.603Z",
-    "candidates": [],
-    "accept": null
-  },
-  "ke4q81z05j": {
-    "name": "クランベリーのスイートポテト",
-    "region": "帯広市",
-    "fetchedAt": "2026-11-15T08:51:58.998Z",
-    "candidates": [],
-    "accept": null
-  },
   "b1z9cm5jva": {
     "name": "柳月スイートピア・ガーデン",
     "region": "音更町",
@@ -1849,13 +1799,6 @@
       "appliedAt": "2026-11-15T10:41:30.759Z"
     }
   },
-  "ib2hj2qe6r": {
-    "name": "函館朝市のかにまん",
-    "region": "函館市",
-    "fetchedAt": "2026-11-15T08:52:50.593Z",
-    "candidates": [],
-    "accept": null
-  },
   "jc22pdi81q": {
     "name": "ファミリー居酒屋河庄",
     "region": "白老町",
@@ -1890,13 +1833,6 @@
       "ref": "Q11261729",
       "appliedAt": "2026-11-15T10:41:30.759Z"
     }
-  },
-  "ay7brc1erh": {
-    "name": "おたる水族館 ペン太のおみやげや",
-    "region": "小樽市",
-    "fetchedAt": "2026-11-15T08:52:57.210Z",
-    "candidates": [],
-    "accept": null
   },
   "2k830922kf": {
     "name": "かま栄",
@@ -3301,11 +3237,19 @@
     }
   },
   "0kfxc2dvi1": {
-    "name": "カレーの子くろしお",
+    "name": "カレーの子くろしお 大通り店",
     "region": "札幌市",
     "fetchedAt": "2026-11-15T09:46:38.021Z",
     "candidates": [],
-    "accept": null
+    "accept": {
+      "lat": 43.06057,
+      "lng": 141.3564
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-17T13:34:31.795Z"
+    }
   },
   "118qezmy7x": {
     "name": "カレー屋KEN",

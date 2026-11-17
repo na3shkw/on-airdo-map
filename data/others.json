@@ -865,5 +865,67 @@
     "url": "https://kotan.jp/",
     "categories": [],
     "rss": []
+  },
+  {
+    "id": "ss43x5tt4q",
+    "name": "豚丼のぶたはげ",
+    "region": "帯広市",
+    "url": "https://www.butahage.com/",
+    "categories": [],
+    "rss": [
+      "豚丼のぶたはげ（帯広市）"
+    ]
+  },
+  {
+    "id": "33k5fhe7wv",
+    "name": "ラッキーピエロ",
+    "region": "函館市",
+    "url": "https://luckypierrot.jp/",
+    "categories": [],
+    "rss": [
+      "函館ラッキーピエロ（函館市）",
+      "ラッキーピエロ（道南地域）"
+    ]
+  },
+  {
+    "id": "0ob0733jy3",
+    "name": "カレーショップインデアン",
+    "region": "帯広市",
+    "url": "http://www.fujimori-kk.co.jp/indian/",
+    "categories": [],
+    "rss": [
+      "カレーショップインデアン（帯広市）"
+    ]
+  },
+  {
+    "id": "ke4q81z05j",
+    "name": "クランベリーのスイートポテト",
+    "region": "帯広市",
+    "url": "https://www.cranberry.jp/about/",
+    "categories": [],
+    "rss": [
+      "クランベリーのスイートポテト（帯広市）"
+    ]
+  },
+  {
+    "id": "ib2hj2qe6r",
+    "name": "函館朝市のかにまん",
+    "region": "函館市",
+    "url": "http://www.asaichi.jp/shopping/kaniman.htm",
+    "categories": [],
+    "rss": [
+      "函館朝市のかにまん（函館市）"
+    ]
+  },
+  {
+    "id": "ay7brc1erh",
+    "name": "おたる水族館 ペン太のおみやげや",
+    "region": "小樽市",
+    "url": "https://otaruaq.stores.jp/",
+    "categories": [],
+    "rss": [
+      "おたる水族館 ペン太のおみやげや"
+    ],
+    "spotId": "3inazkn7qt"
   }
 ]

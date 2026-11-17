@@ -596,13 +596,13 @@
     "date": "2025-12-25T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/54ON-AIRDO-e3cc2qe",
     "spotIds": [
-      "3inazkn7qt",
-      "ay7brc1erh"
+      "3inazkn7qt"
     ],
     "otherIds": [
       "e9w333aqoh",
       "tha37knunc",
-      "xx6lsm2u8o"
+      "xx6lsm2u8o",
+      "ay7brc1erh"
     ]
   },
   {
@@ -610,12 +610,11 @@
     "title": "#53雑談回・１周年達成とラッキーピエロ後日談。AIRDO就航地の「あの銘菓」への愛を語る【おんえあどぅ】",
     "date": "2025-12-18T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/53AIRDO-e3bq3h5",
-    "spotIds": [
-      "33k5fhe7wv"
-    ],
+    "spotIds": [],
     "otherIds": [
       "2d4iroop28",
-      "6kbz46f1jp"
+      "6kbz46f1jp",
+      "33k5fhe7wv"
     ]
   },
   {
@@ -834,11 +833,12 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/35-AIRDO-e363rnt",
     "spotIds": [
       "3inazkn7qt",
-      "ay7brc1erh",
       "2k830922kf",
       "uui1xp60fy"
     ],
-    "otherIds": []
+    "otherIds": [
+      "ay7brc1erh"
+    ]
   },
   {
     "number": 34,
@@ -860,12 +860,12 @@
     "date": "2025-07-31T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/33-SNS-e35c3p7",
     "spotIds": [
-      "33k5fhe7wv",
       "4yf00vgv3w"
     ],
     "otherIds": [
       "7mpp7keoqi",
-      "i7a8h033xm"
+      "i7a8h033xm",
+      "33k5fhe7wv"
     ]
   },
   {
@@ -885,11 +885,11 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/31-8-e34hp39",
     "spotIds": [
       "jante5ko1b",
-      "ib2hj2qe6r",
       "jc22pdi81q"
     ],
     "otherIds": [
-      "npxxybfefq"
+      "npxxybfefq",
+      "ib2hj2qe6r"
     ]
   },
   {
@@ -970,11 +970,12 @@
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/25-e339skl",
     "spotIds": [
       "834m3ich8s",
-      "0ob0733jy3",
-      "ke4q81z05j",
       "b1z9cm5jva"
     ],
-    "otherIds": []
+    "otherIds": [
+      "0ob0733jy3",
+      "ke4q81z05j"
+    ]
   },
   {
     "number": 24,
@@ -1093,10 +1094,10 @@
     "title": "#16 美味しい＆楽しいハンバーガー！リピート必至の”ラッキーピエロ”を語り尽くす【おんえあどぅ】",
     "date": "2025-04-03T11:00:00.000Z",
     "url": "https://podcasters.spotify.com/pod/show/airdo/episodes/16-e30e48l",
-    "spotIds": [
+    "spotIds": [],
+    "otherIds": [
       "33k5fhe7wv"
-    ],
-    "otherIds": []
+    ]
   },
   {
     "number": 15,
@@ -1246,12 +1247,12 @@
       "2jfj82u7rn",
       "h2o7jo1ot6",
       "62czyouvmt",
-      "xycdlm7juq",
-      "ss43x5tt4q"
+      "xycdlm7juq"
     ],
     "otherIds": [
       "yzi3sz9q0z",
-      "ho6epgtady"
+      "ho6epgtady",
+      "ss43x5tt4q"
     ]
   },
   {
