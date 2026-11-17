@@ -3266,5 +3266,65 @@
     },
     "categories": [],
     "rss": []
+  },
+  {
+    "id": "rteoh2134g",
+    "name": "道の駅おびら鰊番屋",
+    "region": "小平町",
+    "url": null,
+    "coords": {
+      "lat": 44.13703,
+      "lng": 141.65497
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "au8pspgwdz",
+    "name": "wineshop&酒場 キヘン",
+    "region": "余市町",
+    "url": "https://www.instagram.com/kihen_wine",
+    "coords": {
+      "lat": 43.1863,
+      "lng": 140.79421
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "kuw2de7w2t",
+    "name": "北浜駅",
+    "region": "網走市",
+    "url": "https://www.jrhokkaido.co.jp/okhotsk/kitahama.html",
+    "coords": {
+      "lat": 43.9584,
+      "lng": 144.353
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "jyjn1gqsrt",
+    "name": "せいわ温泉ルオント（道の駅 森と湖の里ほろかない）",
+    "region": "幌加内町",
+    "url": null,
+    "coords": {
+      "lat": 44.11437,
+      "lng": 142.13859
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "bwme2wfmvn",
+    "name": "神居海岸パーク",
+    "region": "利尻町",
+    "url": null,
+    "coords": {
+      "lat": 45.16327,
+      "lng": 141.14237
+    },
+    "categories": [],
+    "rss": []
   }
 ]

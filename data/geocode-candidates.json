@@ -4525,5 +4525,95 @@
       "ref": null,
       "appliedAt": "2026-11-17T13:18:43.277Z"
     }
+  },
+  "rteoh2134g": {
+    "name": "道の駅おびら鰊番屋",
+    "region": "小平町",
+    "fetchedAt": "2026-11-17T13:53:19.864Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q11640693",
+        "label": "道の駅おびら鰊番屋",
+        "lat": 44.13703,
+        "lng": 141.65497
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q11640693",
+      "appliedAt": "2026-11-17T13:55:36.995Z"
+    }
+  },
+  "au8pspgwdz": {
+    "name": "wineshop&酒場 キヘン",
+    "region": "余市町",
+    "fetchedAt": "2026-11-17T13:53:22.406Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.1863,
+      "lng": 140.79421
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-17T13:55:36.997Z"
+    }
+  },
+  "kuw2de7w2t": {
+    "name": "北浜駅",
+    "region": "網走市",
+    "fetchedAt": "2026-11-17T13:53:24.996Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q6417718",
+        "label": "北浜駅",
+        "lat": 43.9584,
+        "lng": 144.353
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q6417718",
+      "appliedAt": "2026-11-17T13:55:36.997Z"
+    }
+  },
+  "jyjn1gqsrt": {
+    "name": "せいわ温泉ルオント（道の駅 森と湖の里ほろかない）",
+    "region": "幌加内町",
+    "fetchedAt": "2026-11-17T13:53:27.570Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/7409905212",
+        "label": "せいわ温泉ルオント",
+        "lat": 44.11437,
+        "lng": 142.13859
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/7409905212",
+      "appliedAt": "2026-11-17T13:55:36.997Z"
+    }
+  },
+  "bwme2wfmvn": {
+    "name": "神居海岸パーク",
+    "region": "利尻町",
+    "fetchedAt": "2026-11-17T13:53:29.993Z",
+    "candidates": [],
+    "accept": {
+      "lat": 45.16327,
+      "lng": 141.14237
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-17T13:55:36.997Z"
+    }
   }
 }
