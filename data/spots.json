@@ -3262,5 +3262,101 @@
     "rss": [
       "焼鳥 のかおい（室蘭市）"
     ]
+  },
+  {
+    "id": "ejpoq98xeb",
+    "name": "札幌駅前通地下歩行空間（チカホ）",
+    "region": "札幌市",
+    "url": null,
+    "coords": {
+      "lat": 43.06459,
+      "lng": 141.35089
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "p1sai1sub4",
+    "name": "西女満別駅",
+    "region": "大空町",
+    "url": null,
+    "coords": {
+      "lat": 43.88,
+      "lng": 144.14819
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "866fybv20x",
+    "name": "暑寒別岳",
+    "region": "増毛町",
+    "url": null,
+    "coords": {
+      "lat": 43.71583,
+      "lng": 141.52306
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "gn4fg2p0wg",
+    "name": "純の番屋",
+    "region": "羅臼町",
+    "url": null,
+    "coords": {
+      "lat": 44.01377,
+      "lng": 145.18952
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "ns6t0b419h",
+    "name": "抜海駅",
+    "region": "稚内市",
+    "url": null,
+    "coords": {
+      "lat": 45.31686,
+      "lng": 141.64456
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "f14x4vatmn",
+    "name": "ジェラテリア Rimo 札幌店",
+    "region": "札幌市",
+    "url": null,
+    "coords": {
+      "lat": 43.05608,
+      "lng": 141.35096
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "g6uhkljh54",
+    "name": "くまげら",
+    "region": "富良野市",
+    "url": null,
+    "coords": {
+      "lat": 43.34524,
+      "lng": 142.39121
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "ly6kj0kagb",
+    "name": "レークヒル・ファーム",
+    "region": "洞爺湖町",
+    "url": "https://www.lake-hill.com",
+    "coords": {
+      "lat": 42.61549,
+      "lng": 140.78639
+    },
+    "categories": [],
+    "rss": []
   }
 ]

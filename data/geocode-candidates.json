@@ -4429,5 +4429,157 @@
       "ref": "node/9837656741",
       "appliedAt": "2026-11-16T13:44:10.787Z"
     }
+  },
+  "ejpoq98xeb": {
+    "name": "札幌駅前通地下歩行空間（チカホ）",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-17T12:54:45.115Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/13005843034",
+        "label": "札幌駅前",
+        "lat": 43.06459,
+        "lng": 141.35089
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/13005843034",
+      "appliedAt": "2026-11-17T13:01:42.074Z"
+    }
+  },
+  "p1sai1sub4": {
+    "name": "西女満別駅",
+    "region": "大空町",
+    "fetchedAt": "2026-11-17T12:54:46.677Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q7040377",
+        "label": "西女満別駅",
+        "lat": 43.88,
+        "lng": 144.14819
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q7040377",
+      "appliedAt": "2026-11-17T13:01:42.075Z"
+    }
+  },
+  "866fybv20x": {
+    "name": "暑寒別岳",
+    "region": "増毛町",
+    "fetchedAt": "2026-11-17T12:54:49.284Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q6923625",
+        "label": "暑寒別岳",
+        "lat": 43.71583,
+        "lng": 141.52306
+      },
+      {
+        "source": "wikidata",
+        "ref": "Q7500172",
+        "label": "暑寒別岳連峰",
+        "lat": 43.71583,
+        "lng": 141.52306
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q6923625",
+      "appliedAt": "2026-11-17T13:01:42.075Z"
+    }
+  },
+  "gn4fg2p0wg": {
+    "name": "純の番屋",
+    "region": "羅臼町",
+    "fetchedAt": "2026-11-17T12:54:51.971Z",
+    "candidates": [],
+    "accept": {
+      "lat": 44.01377,
+      "lng": 145.18952
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-17T13:01:42.075Z"
+    }
+  },
+  "ns6t0b419h": {
+    "name": "抜海駅",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-17T12:54:53.896Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q4849467",
+        "label": "抜海駅",
+        "lat": 45.31686,
+        "lng": 141.64456
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q4849467",
+      "appliedAt": "2026-11-17T13:01:42.075Z"
+    }
+  },
+  "f14x4vatmn": {
+    "name": "ジェラテリア Rimo 札幌店",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-17T12:54:56.431Z",
+    "candidates": [],
+    "accept": {
+      "lat": 43.05608,
+      "lng": 141.35096
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-17T13:01:42.075Z"
+    }
+  },
+  "g6uhkljh54": {
+    "name": "くまげら",
+    "region": "富良野市",
+    "fetchedAt": "2026-11-17T12:54:59.191Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/4931127322",
+        "label": "くまげら",
+        "lat": 43.34524,
+        "lng": 142.39121
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/4931127322",
+      "appliedAt": "2026-11-17T13:01:42.075Z"
+    }
+  },
+  "ly6kj0kagb": {
+    "name": "レークヒル・ファーム",
+    "region": "洞爺湖町",
+    "fetchedAt": "2026-11-17T13:13:21.485Z",
+    "candidates": [],
+    "accept": {
+      "lat": 42.61549,
+      "lng": 140.78639
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-17T13:18:43.277Z"
+    }
   }
 }
