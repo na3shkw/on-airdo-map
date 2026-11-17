@@ -833,5 +833,37 @@
     "rss": [
       "函館洋菓子スナッフルス（函館市）"
     ]
+  },
+  {
+    "id": "smf93nl2j3",
+    "name": "白い恋人（石屋製菓）",
+    "region": null,
+    "url": "https://www.ishiya.co.jp/",
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "i7a8h033xm",
+    "name": "ラッキーピエロ チャイニーズチキン弁当",
+    "region": "函館市",
+    "url": "https://luckypierrot.jp/",
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "ehic9037bl",
+    "name": "流氷ノロッコ号（廃止済み）",
+    "region": "網走市",
+    "url": null,
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "shvgxqhj4g",
+    "name": "然別湖コタン",
+    "region": "鹿追町",
+    "url": "https://kotan.jp/",
+    "categories": [],
+    "rss": []
   }
 ]
