@@ -56,6 +56,9 @@ export default function About({ airports }: { airports: Airport[] }) {
         </ul>
 
         <p class="sub">掲載内容は収録時点のものです。お出かけの際は各施設の最新情報をご確認ください。</p>
+        <p class="sub">
+          一部の場所の座標は、© OpenStreetMap contributors（ODbL）および Wikidata（CC0）のデータによります。
+        </p>
         <form method="dialog">
           <button type="submit" class="button">
             閉じる
