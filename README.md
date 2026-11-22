@@ -51,19 +51,6 @@ npm run data:fetch
 
 地図のスタイルを差し替える場合は、ピンのラベルに使うフォント（[src/config.ts](src/config.ts) の `MAP_LABEL_FONT`）を、そのスタイルが提供しているものに合わせてください。
 
-## デプロイ
-
-プラットフォーム固有の機能は使っていません。どちらも同じ設定で公開できます。
-
-| | Cloudflare | Vercel |
-|---|---|---|
-| ビルドコマンド | `npm run build` | `npm run build` |
-| 出力ディレクトリ | `dist` | `dist` |
-| 環境変数 | `SITE_URL`、`NODE_VERSION`（24 以上） | `SITE_URL` |
-| Node.js のバージョン | 環境変数 `NODE_VERSION` で指定 | プロジェクト設定の Node.js Version で 24.x 以上を選ぶ |
-
-フレームワークのプリセットを選ぶ画面では「Astro」を選ぶと、上のビルドコマンドと出力ディレクトリが入ります。
-
 ## 構成
 
 | 場所 | 内容 |

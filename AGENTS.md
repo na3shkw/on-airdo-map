@@ -1,7 +1,7 @@
 # ON-AIRDO マップ
 
 ポッドキャスト「ON-AIRDO 声で旅する北海道」で紹介された場所を地図で探せる非公式ファンサイト。
-セットアップ・デプロイ・設定・構成は [README.md](README.md)、データの編集方法は [data/README.md](data/README.md) を参照。
+セットアップ・設定・構成は [README.md](README.md)、データの編集方法は [data/README.md](data/README.md) を参照。
 
 ## 確認コマンド
 
