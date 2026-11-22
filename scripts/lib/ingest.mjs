@@ -1,7 +1,7 @@
 // RSS から取り出した回を、既存のデータに取り込む。通信もファイルの読み書きもしない。
 //
 // 既存の回（episodes.json にすでに url がある回）には触れない。
-// 取り込むのは「まだ url がない回」と、--refresh で指定された回だけ。
+// 取り込むのは「まだ url がない回」だけ。取り込んだあとは episodes.json が正で、RSS から取り直さない。
 import { labelKey } from './items.mjs';
 
 export const episodeLabel = (ep) => (ep.number === null ? ep.title : `第${ep.number}回 ${ep.title}`);
@@ -59,73 +59,45 @@ function createLinker({ spots, others, ignored, newId }) {
   return { link, added, variants };
 }
 
-// --refresh の指定（回番号または url）を、episodes.json の回の url に直す。
-// 該当する回がないものは unknown に入れる。
-export function resolveRefresh(existing, refresh) {
-  const urls = new Set();
-  const unknown = [];
-  for (const want of refresh) {
-    const ep = existing.find((e) => e.url === want || (e.number !== null && String(e.number) === want));
-    if (ep) urls.add(ep.url);
-    else unknown.push(want);
-  }
-  return { urls, unknown };
-}
-
 /**
- * 新しい回（と、refreshUrls の回）を取り込んだ episodes.json の中身を返す。
+ * 新しい回を取り込んだ episodes.json の中身を返す。
  *
  * 引数の spots / others は書き換わる（新しい紹介物を末尾に足す、既存の紹介物の rss に表記違いを足す）。
  * 書き換わったかどうかは、戻り値の catalogChanged で分かる。existing の各行は書き換えない。
  *
  * @param existing    episodes.json の中身（新しい回が先頭）
  * @param feed        RSS の全件（toEpisode の結果。items つき）
- * @param refreshUrls 取り込み直す回の url（resolveRefresh の urls）
  */
-export function ingest({ existing, feed, spots, others, ignored, newId, refreshUrls = new Set() }) {
+export function ingest({ existing, feed, spots, others, ignored, newId }) {
   const known = new Set(existing.map((ep) => ep.url));
   const latest = existing.reduce((max, ep) => (ep.date > max ? ep.date : max), '');
   const linker = createLinker({ spots, others, ignored, newId });
 
   // 古い回から順に処理する（spots.json に足す順が回の古い順になる）
-  const targets = feed
-    .filter((ep) => !known.has(ep.url) || refreshUrls.has(ep.url))
-    .sort((a, b) => a.date.localeCompare(b.date));
-  const refreshMissing = [...refreshUrls].filter((url) => !feed.some((ep) => ep.url === url));
+  const targets = feed.filter((ep) => !known.has(ep.url)).sort((a, b) => a.date.localeCompare(b.date));
 
   const created = [];
-  const refreshed = new Map(); // url → 取り込み直した回の行（episodes.json の1要素）
   const warnings = [];
   for (const ep of targets) {
     const { items, ...rest } = ep;
-    const isNew = !known.has(ep.url);
     if (items === null) {
       warnings.push(
-        isNew
-          ? `紹介物の一覧が見つからない回を追加: ${episodeLabel(ep)}`
-          : `紹介物の一覧が見つからないため、取り込み直さず既存の行を残した: ${episodeLabel(ep)}`,
+        `紹介物の一覧（✦今回…魅力）が見つからない回を追加: ${episodeLabel(ep)}` +
+          '（告知回などでなければ、書式が変わった可能性がある。scripts/lib/items.mjs の parseItems を確認する）',
       );
-      if (!isNew) continue;
     }
-    const row = { ...rest, ...linker.link(items) };
-    if (!isNew) {
-      refreshed.set(ep.url, row);
-      continue;
-    }
-    created.push(row);
+    created.push({ ...rest, ...linker.link(items) });
     if (latest && ep.date < latest) {
       warnings.push(`公開日が既存の最新（${latest}）より古い回を追加: ${episodeLabel(ep)}`);
     }
   }
 
-  // 既存の行は、取り込み直した回以外は同じオブジェクトのまま。新しい回を日付の新しい順に差し込む
-  const episodes = [...created, ...existing.map((ep) => refreshed.get(ep.url) ?? ep)].sort(newestFirst);
+  // 既存の行は同じオブジェクトのまま。新しい回を日付の新しい順に差し込む
+  const episodes = [...created, ...existing].sort(newestFirst);
 
   return {
     episodes,
     created,
-    refreshed: [...refreshed.values()],
-    refreshMissing,
     added: linker.added,
     variants: linker.variants,
     catalogChanged: linker.added.length + linker.variants.length > 0,

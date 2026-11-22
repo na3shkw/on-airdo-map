@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { checkData, ingest, resolveRefresh } from './ingest.mjs';
+import { checkData, ingest } from './ingest.mjs';
 
 const ep = (number, date, labels, extra = {}) => ({
   number,
@@ -68,46 +68,6 @@ test('ingest: 公開日が既存の最新より古い回、一覧のない回は
   assert.equal(r.warnings.length, 2);
   // 日付の新しい順を保つ
   assert.deepEqual(r.episodes.map((x) => x.number), [1, 0]);
-});
-
-test('ingest: refreshUrls の回だけが作り直される（回番号でも url でも指定できる）', () => {
-  const { spots, others, e1, existing, ignored, newId } = setup();
-  const e2 = ep(2, '2026-02-01T00:00:00.000Z', ['A']);
-  const first = ingest({ existing, feed: [e2, e1], spots, others, ignored, newId });
-  const fixed = ep(2, '2026-02-01T00:00:00.000Z', ['A', 'B']);
-
-  for (const want of ['2', e2.url]) {
-    const { urls } = resolveRefresh(first.episodes, [want]);
-    const r = ingest({ existing: first.episodes, feed: [fixed, e1], spots, others, ignored, newId, refreshUrls: urls });
-    assert.equal(r.refreshed.length, 1);
-    assert.deepEqual(r.episodes.find((x) => x.number === 2).otherIds, ['bbbbbbbbbb']);
-    assert.equal(r.episodes.find((x) => x.number === 1), first.episodes.find((x) => x.number === 1));
-  }
-});
-
-test('ingest: --refresh の回の一覧が取れなければ、既存の行を残して警告する', () => {
-  const { spots, others, e1, existing, ignored, newId } = setup();
-  const broken = { ...e1, items: null };
-  const { urls } = resolveRefresh(existing, ['1']);
-  const r = ingest({ existing, feed: [broken], spots, others, ignored, newId, refreshUrls: urls });
-  assert.equal(r.refreshed.length, 0);
-  assert.equal(r.episodes[0], existing[0]);
-  assert.equal(r.warnings.length, 1);
-});
-
-test('ingest: --refresh の回が RSS になければ refreshMissing に入る', () => {
-  const { spots, others, e1, existing, ignored, newId } = setup();
-  const { urls } = resolveRefresh(existing, ['1']);
-  const r = ingest({ existing, feed: [], spots, others, ignored, newId, refreshUrls: urls });
-  assert.deepEqual(r.refreshMissing, [e1.url]);
-});
-
-test('resolveRefresh: 該当する回がない指定は unknown に入る（番号のない回に "null" は当たらない）', () => {
-  const { existing } = setup();
-  const noNumber = row(ep(null, '2026-03-01T00:00:00.000Z', null, { title: '告知', url: 'https://example.com/x' }));
-  const { urls, unknown } = resolveRefresh([...existing, noNumber], ['99', 'null', 'https://example.com/x']);
-  assert.deepEqual(unknown, ['99', 'null']);
-  assert.deepEqual([...urls], ['https://example.com/x']);
 });
 
 const check = (over = {}) => {

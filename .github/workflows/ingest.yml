@@ -1,0 +1,104 @@
+name: Ingest new episodes
+
+on:
+  schedule:
+    - cron: "17 21 * * 4" # 毎週木曜 21:17
+      timezone: Asia/Tokyo
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/create-github-app-token@v3.4.0
+        id: app
+        with:
+          client-id: ${{ vars.INGEST_APP_CLIENT_ID }}
+          private-key: ${{ secrets.INGEST_APP_PRIVATE_KEY }}
+
+      - uses: actions/checkout@v7.0.1
+        with:
+          token: ${{ steps.app.outputs.token }}
+
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version-file: mise.toml
+          cache: npm
+
+      - run: npm ci
+
+      - name: 新しい回を取り込む
+        id: ingest
+        run: |
+          npm run -s data:fetch | tee "$RUNNER_TEMP/fetch.json"
+          # 追加した回の回番号（番号のない回は公開日）を古い順に並べる。
+          # タイトル用は「, 」区切り（例: 99, 100）、ブランチ名用は「_」区切り（例: 99_100）
+          ids='.created | reverse | map(.number // .date[:10] | tostring)'
+          echo "episodes=$(jq -r "$ids | join(\", \")" "$RUNNER_TEMP/fetch.json")" >> "$GITHUB_OUTPUT"
+          echo "slug=$(jq -r "$ids | join(\"_\")" "$RUNNER_TEMP/fetch.json")" >> "$GITHUB_OUTPUT"
+
+      - name: ブランチに push する
+        id: push
+        if: steps.ingest.outputs.slug != ''
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP_SLUG: ${{ steps.app.outputs.app-slug }}
+          BRANCH: ingest/episode-${{ steps.ingest.outputs.slug }}
+          EPISODES: ${{ steps.ingest.outputs.episodes }}
+        run: |
+          # 既存の PR がある場合は追加で作らない
+          if git ls-remote --exit-code --heads origin "$BRANCH" > /dev/null; then
+            echo "$BRANCH はすでにあります"
+            exit 0
+          fi
+          # コミッターを App のボットにする
+          bot="${APP_SLUG}[bot]"
+          git config user.name "$bot"
+          git config user.email "$(gh api "/users/$bot" --jq .id)+$bot@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add data/
+          git commit -m "エピソードデータ追加（${EPISODES}）"
+          git push origin "$BRANCH"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+
+      - name: Draft PR を作成する
+        if: steps.push.outputs.branch
+        uses: actions/github-script@v9.0.0
+        env:
+          BRANCH: ${{ steps.push.outputs.branch }}
+          EPISODES: ${{ steps.ingest.outputs.episodes }}
+        with:
+          github-token: ${{ steps.app.outputs.token }}
+          script: |
+            const fs = require('node:fs');
+            const { BRANCH, EPISODES, RUNNER_TEMP } = process.env;
+            const result = JSON.parse(fs.readFileSync(`${RUNNER_TEMP}/fetch.json`, 'utf8'));
+
+            // data:fetch の結果を、見出しと箇条書きにして PR の本文にする（空の項目は省く）
+            const section = (title, lines) =>
+              lines.length ? `## ${title}\n\n${lines.map((line) => `- ${line}`).join('\n')}\n` : null;
+            const body = [
+              section('新しい回', result.created.map((e) => `[${e.title}](${e.url})`)),
+              section('新しく spots.json に追加', result.added),
+              section('既存の紹介物の表記違いとして追加', result.variants),
+              section('注意', result.warnings),
+            ].filter(Boolean).join('\n');
+
+            const { owner, repo } = context.repo;
+            const { data: pr } = await github.rest.pulls.create({
+              owner, repo, base: 'main', head: BRANCH, draft: true, body,
+              title: `エピソードデータ追加（${EPISODES}）`,
+            });
+            await github.rest.issues.addLabels({ owner, repo, issue_number: pr.number, labels: ['needs transcription'] });
+            core.notice(`PR を作成しました: ${pr.html_url}`);
