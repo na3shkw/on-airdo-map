@@ -1,0 +1,17 @@
+// data/ の episodes.json・spots.json・others.json・ignored.json の整合性を調べる（通信なし）。
+// 問題があれば一覧して終了コード1で終わる。手編集のあとに実行する（data/README.md 参照）。
+//
+//   npm run data:check
+import { readCatalog } from './lib/data.mjs';
+import { checkData } from './lib/ingest.mjs';
+
+const catalog = readCatalog();
+const errors = checkData(catalog);
+
+if (errors.length) {
+  console.error(`問題 ${errors.length} 件:\n  ${errors.join('\n  ')}`);
+  process.exit(1);
+}
+console.log(
+  `問題なし（エピソード ${catalog.episodes.length} 件、地点 ${catalog.spots.length} 件、地点以外 ${catalog.others.length} 件）`,
+);

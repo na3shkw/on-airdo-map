@@ -2,24 +2,14 @@
 //   npm run geocode [-- ID...]           対象を表示（通信なし）
 //   npm run geocode -- --run [ID...]     候補を data/geocode-candidates.json に書く（GEOCODE_USER_AGENT 必須）
 //   npm run geocode -- --apply           accept を spots.json に反映
-import { readFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
+import { readData, writeData } from './lib/data.mjs';
 
 const INTERVAL_MS = 1200; // Nominatim は 1 req/s まで
 const MAX_CANDIDATES = 5;
 const BOUNDS = { latMin: 41.3, latMax: 45.6, lngMin: 139.3, lngMax: 148.9 }; // 北海道
 
-const dataDir = new URL('../data/', import.meta.url);
 const CANDIDATES = 'geocode-candidates.json';
-const readJson = (name, fallback) => {
-  try {
-    return JSON.parse(readFileSync(new URL(name, dataDir), 'utf8'));
-  } catch (e) {
-    if (e.code === 'ENOENT' && fallback) return fallback;
-    throw e;
-  }
-};
-const writeJson = (name, value) => writeFileSync(new URL(name, dataDir), JSON.stringify(value, null, 2) + '\n');
 
 const { values: opt, positionals: ids } = parseArgs({
   allowPositionals: true,
@@ -44,8 +34,8 @@ if (opt.help) {
   process.exit(0);
 }
 
-const spots = readJson('spots.json');
-const store = readJson(CANDIDATES, {});
+const spots = readData('spots.json');
+const store = readData(CANDIDATES, {});
 
 const needsCoords = (s) => !s.coords;
 const inBounds = ({ lat, lng }) =>
@@ -132,7 +122,7 @@ async function run() {
     try {
       const candidates = await findCandidates(spot);
       store[spot.id] = { ...store[spot.id], name: spot.name, region: spot.region, fetchedAt: new Date().toISOString(), candidates, accept: null };
-      writeJson(CANDIDATES, store);
+      writeData(CANDIDATES, store);
       console.log(`${spot.id} ${spot.name}: ${candidates.length} 件`);
     } catch (e) {
       fail(`中止: ${e.message}`); // 再試行しない
@@ -158,8 +148,8 @@ function apply() {
     usedOsm ||= chosen.source === 'osm';
     console.log(`${label} ← ${chosen.source} ${chosen.ref ?? ''}`);
   }
-  writeJson('spots.json', spots);
-  writeJson(CANDIDATES, store);
+  writeData('spots.json', spots);
+  writeData(CANDIDATES, store);
   if (usedOsm) console.log('OSM 由来の座標あり: 出典表示（© OpenStreetMap contributors）を確認');
 }
 

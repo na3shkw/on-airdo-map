@@ -6,8 +6,10 @@
     "node": ">=24"
   },
   "scripts": {
-    "fetch": "node scripts/fetch-episodes.mjs",
+    "data:fetch": "node scripts/fetch-episodes.mjs",
+    "data:check": "node scripts/check-data.mjs",
     "geocode": "node scripts/geocode.mjs",
+    "test": "node --test \"scripts/**/*.test.mjs\"",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",

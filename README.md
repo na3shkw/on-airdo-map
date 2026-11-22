@@ -35,10 +35,10 @@ npm run preview
 ## データの更新
 
 ```bash
-npm run fetch
+npm run data:fetch
 ```
 
-番組のRSSを読み、`data/` のJSONを更新します。更新後の手作業（名前の修正、座標の入力など）は [data/README.md](data/README.md) を参照してください。
+番組のRSSを読み、まだ `data/episodes.json` にない回だけを追記します（既存の回は書き換えません）。更新後の手作業（名前の修正、座標の入力など）は [data/README.md](data/README.md) を参照してください。
 
 ## 設定
 
@@ -69,7 +69,7 @@ npm run fetch
 | 場所 | 内容 |
 |---|---|
 | `data/` | エピソード、スポット、空港のデータ（JSON） |
-| `scripts/fetch-episodes.mjs` | RSSを読んで `data/` を更新するスクリプト |
+| `scripts/fetch-episodes.mjs` | RSSを読んで、新しい回を `data/` に追記するスクリプト（解析・照合は `scripts/lib/`、テストは `npm test`） |
 | `src/pages/` | トップ、`/spot/<id>/`、`/episode/<番号>/`、サイトマップなど |
 | `src/components/` | 地図・検索・詳細パネル（Preact のアイランド） |
 | `src/lib/` | データの読み込み、検索、URLとの対応 |

@@ -5,7 +5,7 @@
 
 ## 確認コマンド
 
-変更後は `npm run check`（型チェック）と `npm run build` が通ることを確認する。
+変更後は `npm run check`（型チェック）と `npm run build` が通ることを確認する。`scripts/` を触ったときは `npm test`、`data/` を手で直したときは `npm run data:check` も実行する。
 
 ## 方針（決定事項。勝手に変えない）
 
