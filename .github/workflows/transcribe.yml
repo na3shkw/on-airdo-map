@@ -81,8 +81,22 @@ jobs:
           client-id: ${{ vars.INGEST_APP_CLIENT_ID }}
           private-key: ${{ secrets.INGEST_APP_PRIVATE_KEY }}
 
-      - name: ラベルを transcribed に付け替える
+      - name: 校正のタスクを起動する
+        env:
+          ROUTINE_URL: ${{ vars.INGEST_ROUTINE_URL }}
+          ROUTINE_TOKEN: ${{ secrets.INGEST_ROUTINE_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          curl -sS --fail-with-body -X POST "$ROUTINE_URL" \
+            -H "Authorization: Bearer $ROUTINE_TOKEN" \
+            -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
+            -H "anthropic-version: 2023-06-01" \
+            -H "Content-Type: application/json" \
+            -d "$(jq -n --arg text "PR #$PR" '{text: $text}')" \
+            | jq -r '"セッション: \(.claude_code_session_url)"' | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: needs transcription ラベルを外す
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
           PR: ${{ github.event.pull_request.number }}
-        run: gh pr edit "$PR" --remove-label "needs transcription" --add-label transcribed
+        run: gh pr edit "$PR" --remove-label "needs transcription"
