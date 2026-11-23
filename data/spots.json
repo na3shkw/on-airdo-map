@@ -3328,69 +3328,24 @@
     "rss": []
   },
   {
-    "id": "44vw9cr6uv",
-    "name": "小田島水産「木樽仕込み 山うに入りイカ塩辛」",
+    "id": "wf10brhzu1",
+    "name": "小田島水産",
     "region": "函館市",
-    "url": "https://odajimasuisan-hakodate.com/shop/products/233",
+    "url": "https://odajimasuisan-hakodate.com/",
     "coords": null,
     "categories": [],
-    "rss": [
-      "小田島水産「木樽仕込み 山うに入りイカ塩辛」 （函館市）"
-    ]
+    "rss": []
   },
   {
-    "id": "e7mel1zywz",
-    "name": "Boulangerie coronの「koboreコーンパン」",
-    "region": "札幌市",
-    "url": "https://www.instagram.com/boulangerie_coron5566/?hl=ja",
-    "coords": null,
-    "categories": [],
-    "rss": [
-      "Boulangerie coronの「koboreコーンパン」（札幌市）"
-    ]
-  },
-  {
-    "id": "ebc667uhry",
-    "name": "どんぐりの「ちくわパン」",
-    "region": "札幌市・道内各地",
-    "url": "https://www.donguri-bake.co.jp/",
-    "coords": null,
-    "categories": [],
-    "rss": [
-      "どんぐりの「ちくわパン」（札幌市・道内各地）"
-    ]
-  },
-  {
-    "id": "zi4erlaa8a",
-    "name": "布目の「塩辛とチーズ干しちゃった」",
-    "region": "函館市",
-    "url": "https://www.hakobura.jp/souvenirs/75",
-    "coords": null,
-    "categories": [],
-    "rss": [
-      "布目の「塩辛とチーズ干しちゃった」（函館市）"
-    ]
-  },
-  {
-    "id": "16fljumm8u",
-    "name": "ミートパビリオンYOSHIKAWAの「和牛ビーフジャーキー」",
+    "id": "ji8bo0jm3s",
+    "name": "ミートパビリオンYOSHIKAWA",
     "region": "遠軽町",
     "url": "https://engaru-cci.jp/products-yoshikawa/",
-    "coords": null,
+    "coords": {
+      "lat": 44.0612,
+      "lng": 143.5245
+    },
     "categories": [],
-    "rss": [
-      "ミートパビリオンYOSHIKAWAの「和牛ビーフジャーキー」（遠軽町）"
-    ]
-  },
-  {
-    "id": "x8uz4l76zw",
-    "name": "北海道海産の「えんがわ明太」",
-    "region": "新千歳空港",
-    "url": "https://hokkaidokaisan.com/items/687f9b1b07e3675a50b39259",
-    "coords": null,
-    "categories": [],
-    "rss": [
-      "北海道海産の「えんがわ明太」（新千歳空港）"
-    ]
+    "rss": []
   }
 ]

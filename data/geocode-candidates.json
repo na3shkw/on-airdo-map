@@ -4615,5 +4615,32 @@
       "ref": null,
       "appliedAt": "2026-11-17T13:55:36.997Z"
     }
+  },
+  "wf10brhzu1": {
+    "name": "小田島水産",
+    "region": "函館市",
+    "fetchedAt": "2026-11-23T13:52:08.387Z",
+    "candidates": [],
+    "accept": null
+  },
+  "ji8bo0jm3s": {
+    "name": "ミートパビリオンYOSHIKAWA",
+    "region": "遠軽町",
+    "fetchedAt": "2026-11-23T13:52:09.758Z",
+    "candidates": [
+      {
+        "source": "osm",
+        "ref": "node/12770295862",
+        "label": "ミートパビリオンヨシカワ",
+        "lat": 44.0612,
+        "lng": 143.5245
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "osm",
+      "ref": "node/12770295862",
+      "appliedAt": "2026-11-23T13:52:18.170Z"
+    }
   }
 }
