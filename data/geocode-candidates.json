@@ -4621,7 +4621,15 @@
     "region": "函館市",
     "fetchedAt": "2026-11-23T13:52:08.387Z",
     "candidates": [],
-    "accept": null
+    "accept": {
+      "lat": 41.77422,
+      "lng": 140.70137
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-23T14:35:35.607Z"
+    }
   },
   "ji8bo0jm3s": {
     "name": "ミートパビリオンYOSHIKAWA",

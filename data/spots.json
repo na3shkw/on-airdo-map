@@ -3332,7 +3332,10 @@
     "name": "小田島水産",
     "region": "函館市",
     "url": "https://odajimasuisan-hakodate.com/",
-    "coords": null,
+    "coords": {
+      "lat": 41.77422,
+      "lng": 140.70137
+    },
     "categories": [],
     "rss": []
   },
