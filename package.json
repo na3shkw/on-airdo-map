@@ -8,6 +8,7 @@
   "scripts": {
     "data:fetch": "node scripts/fetch-episodes.mjs",
     "data:check": "node scripts/check-data.mjs",
+    "data:generate-id": "node scripts/generate-id.mjs",
     "geocode": "node scripts/geocode.mjs",
     "test": "node --test \"scripts/**/*.test.mjs\"",
     "dev": "astro dev",

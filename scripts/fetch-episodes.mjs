@@ -8,8 +8,8 @@
 //   npm run -s data:fetch -- --dry-run       書き込まずに、取り込む内容だけ出力する
 import { parseArgs } from 'node:util';
 import { XMLParser } from 'fast-xml-parser';
-import { customAlphabet } from 'nanoid';
 import { readCatalog, writeData } from './lib/data.mjs';
+import { newId } from './lib/id.mjs';
 import { checkData, episodeLabel, ingest } from './lib/ingest.mjs';
 import { toEpisode } from './lib/items.mjs';
 
@@ -45,7 +45,7 @@ const result = ingest({
   spots,
   others,
   ignored,
-  newId: customAlphabet('0123456789abcdefghijklmnopqrstuvwxyz', 10),
+  newId,
 });
 const { created, added, variants, warnings } = result;
 

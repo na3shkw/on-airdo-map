@@ -61,6 +61,10 @@
 - `rss` の行: 複数の紹介物にある、`ignored.json` にもある
 - どの回にも登場しない紹介物
 
+## 新しい ID を発行する（`npm run data:generate-id`）
+
+紹介物を手で足すときの ID を、既存のどの ID とも重ならないように発行します。`npm run -s data:generate-id -- 3` のように数を指定できます。
+
 ## 直し方
 
 `episodes.json` は作り直されないので、**紹介物のIDを変えたときは `episodes.json` の `spotIds`・`otherIds` も直します**。直したあとは `npm run data:check` で、問題がないことを確認します。
