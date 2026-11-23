@@ -61,6 +61,10 @@
 - `rss` の行: 複数の紹介物にある、`ignored.json` にもある
 - どの回にも登場しない紹介物
 
+オプション:
+
+- `--require-coords`: 座標が未確定（`coords` が `null`）のスポットも問題にする。CI はこれを付けて実行するので、未確定の座標が残っている PR は失敗する。
+
 ## 新しい ID を発行する（`npm run data:generate-id`）
 
 紹介物を手で足すときの ID を、既存のどの ID とも重ならないように発行します。`npm run -s data:generate-id -- 3` のように数を指定できます。

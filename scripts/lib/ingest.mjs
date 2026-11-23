@@ -165,3 +165,8 @@ export function checkData({ episodes, spots, others, ignored }) {
   }
   return errors;
 }
+
+// 座標が未確定（coords が null）のスポット。取り込み直後や校正の途中では許し、CI でだけ問題にする
+export function checkCoords({ spots }) {
+  return spots.filter((spot) => !spot.coords).map((spot) => `座標が未確定: ${spot.id} ${spot.name}`);
+}

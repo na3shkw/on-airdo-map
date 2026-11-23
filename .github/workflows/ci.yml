@@ -33,7 +33,7 @@ jobs:
         run: npm test
 
       - name: データ検証
-        run: npm run data:check
+        run: npm run data:check -- --require-coords
 
       - name: ビルド
         run: npm run build

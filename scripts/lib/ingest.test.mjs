@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { checkData, ingest } from './ingest.mjs';
+import { checkCoords, checkData, ingest } from './ingest.mjs';
 
 const ep = (number, date, labels, extra = {}) => ({
   number,
@@ -124,4 +124,12 @@ test('checkData: rss の行の重複と、ignored.json との重複を検出す�
   const errors = check({ spots: dupSpots, others, ignored: new Set(['A']) }).join('\n');
   assert.match(errors, /rss の行が複数の紹介物にある: B/);
   assert.match(errors, /rss の行が ignored\.json にもある: A/);
+});
+
+test('checkCoords: 座標が null のスポットだけを挙げる', () => {
+  const spots = [
+    { id: 'aaaaaaaaaa', name: 'A', coords: { lat: 43, lng: 141 } },
+    { id: 'cccccccccc', name: 'C', coords: null },
+  ];
+  assert.deepEqual(checkCoords({ spots }), ['座標が未確定: cccccccccc C']);
 });
