@@ -53,6 +53,12 @@ export default function About({ airports }: { airports: Airport[] }) {
             </span>
             そのほかの空港{airports.length > 0 && `（${names(false)}）`}
           </li>
+          <li>
+            <span class="legend-mark legend-airport-airdo legend-airport-spot">
+              <Icon name="plane" />
+            </span>
+            番組で紹介された空港。押すと紹介された回が表示されます
+          </li>
         </ul>
 
         <p class="sub">掲載内容は収録時点のものです。お出かけの際は各施設の最新情報をご確認ください。</p>

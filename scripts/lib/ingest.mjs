@@ -114,8 +114,14 @@ const duplicates = (values) => {
 };
 
 // データの整合性を調べる。ID の参照先がない、url や id が重複しているなど、直す必要のある問題を返す。
-export function checkData({ episodes, spots, others, ignored }) {
+export function checkData({ episodes, spots, others, ignored, airports = [] }) {
   const errors = [];
+
+  const iatas = new Set(airports.map((airport) => airport.iata));
+  for (const spot of spots) {
+    if (spot.airport && !iatas.has(spot.airport)) errors.push(`airports.json にない空港: ${spot.id} ${spot.airport}`);
+    if (spot.airport && spot.coords) errors.push(`空港の座標は airports.json のものを使う（coords は null にする）: ${spot.id}`);
+  }
 
   for (const url of duplicates(episodes.map((ep) => ep.url))) errors.push(`episodes.json で url が重複: ${url}`);
   for (const number of duplicates(episodes.map((ep) => ep.number).filter((n) => n !== null))) {
@@ -166,7 +172,8 @@ export function checkData({ episodes, spots, others, ignored }) {
   return errors;
 }
 
-// 座標が未確定（coords が null）のスポット。取り込み直後や校正の途中では許し、CI でだけ問題にする
+// 座標が未確定（coords が null）のスポット。取り込み直後や校正の途中では許し、CI でだけ問題にする。
+// 空港につながったスポットは airports.json の座標を使うので除く
 export function checkCoords({ spots }) {
-  return spots.filter((spot) => !spot.coords).map((spot) => `座標が未確定: ${spot.id} ${spot.name}`);
+  return spots.filter((spot) => !spot.coords && !spot.airport).map((spot) => `座標が未確定: ${spot.id} ${spot.name}`);
 }

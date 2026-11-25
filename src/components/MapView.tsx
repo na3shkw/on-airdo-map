@@ -59,7 +59,16 @@ const COLOR = {
   airportOff: '#6c757d',
 };
 // 上にあるレイヤーほど先に配置され、クリック判定でも優先される
-const LAYERS = ['spot-selected', 'spot-highlights', 'spot-hover', 'spot-hover-icon', 'spot-pins', 'spot-dots'];
+const LAYERS = [
+  'spot-selected',
+  'spot-highlights',
+  'spot-hover',
+  'spot-hover-icon',
+  'spot-pins',
+  'spot-dots',
+  'airport-hover-icon',
+  'airports',
+];
 const DIMMED = 0.35; // エピソードを開いているあいだの、その回以外のピンの濃さ
 const SCALE = 2; // ピン画像の解像度
 
@@ -104,18 +113,34 @@ const dropPin = (color: string, scale = 1) =>
     dot(ctx, 16, 16, 5, '#fff');
   });
 
-// 空港のアイコン。AIRDO が就航している空港は塗りつぶし、していない空港は白抜きにする
-const airportIcon = (served: boolean) =>
-  draw(26, 26, (ctx) => {
-    dot(ctx, 13, 13, 11, served ? COLOR.airport : '#fff');
+// 空港のアイコン。AIRDO が就航している空港は塗りつぶし、していない空港は白抜きにする。
+// スポットにつながった（押せる）空港は、外側にピンと同じ色の輪を付けて大きくする
+const airportIcon = (served: boolean, spot: boolean, scale = 1) => {
+  const size = (spot ? 32 : 26) * scale;
+  return draw(size, size, (ctx) => {
+    ctx.translate(size / 2, size / 2);
+    ctx.scale(scale, scale);
+    if (spot) {
+      dot(ctx, 0, 0, 15, COLOR.pin);
+      dot(ctx, 0, 0, 12.5, '#fff');
+    }
+    dot(ctx, 0, 0, 11, served ? COLOR.airport : '#fff');
     ctx.strokeStyle = served ? '#fff' : COLOR.airportOff;
     ctx.stroke();
-    ctx.translate(13, 13);
     ctx.scale(0.62, 0.62);
     ctx.translate(-12, -12);
     ctx.fillStyle = served ? '#fff' : COLOR.airportOff;
     ctx.fill(new Path2D(PLANE_PATH));
   });
+};
+// 空港のアイコンの画像名（app-airport[-airdo][-spot]）
+const airportImage = (suffix = ''): ExpressionSpecification => [
+  'concat',
+  'app-airport',
+  ['case', ['get', 'airdo'], '-airdo', ''],
+  ['case', ['!=', ['get', 'id'], ''], '-spot', ''],
+  suffix,
+];
 
 // 背景地図の地名を日本語にする（OpenMapTiles系のスタイルは「ローマ字＋現地語」の併記のため）
 function localizeLabels(map: MapLibreMap) {
@@ -133,11 +158,16 @@ function addSpotLayers(map: MapLibreMap) {
   map.addImage('app-pin-hover', roundPin(COLOR.hover, 11), { pixelRatio: SCALE });
   map.addImage('app-pin-highlight', dropPin(COLOR.highlight, 0.85), { pixelRatio: SCALE });
   map.addImage('app-pin-selected', dropPin(COLOR.selected), { pixelRatio: SCALE });
-  map.addImage('app-airport', airportIcon(false), { pixelRatio: SCALE });
-  map.addImage('app-airport-airdo', airportIcon(true), { pixelRatio: SCALE });
+  for (const served of [false, true]) {
+    for (const spot of [false, true]) {
+      const name = `app-airport${served ? '-airdo' : ''}${spot ? '-spot' : ''}`;
+      map.addImage(name, airportIcon(served, spot), { pixelRatio: SCALE });
+      map.addImage(`${name}-hover`, airportIcon(served, spot, 1.2), { pixelRatio: SCALE });
+    }
+  }
   // id を feature-state のキーにする（ホバー中のピンを再配置なしで隠すため）
   map.addSource('spots', { type: 'geojson', promoteId: 'id', data: { type: 'FeatureCollection', features: [] } });
-  map.addSource('airports', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+  map.addSource('airports', { type: 'geojson', promoteId: 'iata', data: { type: 'FeatureCollection', features: [] } });
 
   const label: SymbolLayerSpecification['layout'] = {
     'text-field': ['get', 'name'],
@@ -196,20 +226,36 @@ function addSpotLayers(map: MapLibreMap) {
     type: 'symbol',
     source: 'airports',
     layout: {
-      'icon-image': ['case', ['get', 'airdo'], 'app-airport-airdo', 'app-airport'],
+      'icon-image': airportImage(),
       'icon-allow-overlap': true,
       'text-field': ['case', ['get', 'airdo'], ['concat', ['get', 'name'], '\nAIRDO就航'], ['get', 'name']],
       'text-font': MAP_LABEL_FONT,
       'text-size': 11,
       'text-anchor': 'top',
-      'text-offset': [0, 1.1],
+      // スポットにつながった空港はアイコンが大きいので、文字を少し下げる
+      'text-offset': ['case', ['!=', ['get', 'id'], ''], ['literal', [0, 1.7]], ['literal', [0, 1.1]]],
       'text-optional': true,
     },
     paint: {
-      'text-color': ['case', ['get', 'airdo'], COLOR.airport, COLOR.airportOff],
+      'text-color': [
+        'case',
+        ['boolean', ['feature-state', 'hover'], false],
+        COLOR.hover,
+        ['get', 'airdo'],
+        COLOR.airport,
+        COLOR.airportOff,
+      ],
       'text-halo-color': '#fff',
-      'text-halo-width': 1.5,
+      'text-halo-width': ['case', ['boolean', ['feature-state', 'hover'], false], 2, 1.5],
     },
+  });
+  // マウスを乗せた押せる空港。アイコンだけ大きくする（文字は空港のレイヤーのものを使う）
+  map.addLayer({
+    id: 'airport-hover-icon',
+    type: 'symbol',
+    source: 'airports',
+    filter: false,
+    layout: { 'icon-image': airportImage('-hover'), 'icon-allow-overlap': true, 'icon-ignore-placement': true },
   });
 
   // マウスを乗せたピン（通常ピンとして表示されている場合）。アイコンだけ大きくする。
@@ -298,7 +344,7 @@ export default function MapView({ spots, airports, selectedId, highlightIds, cam
             [point.x + 6, point.y + 6],
           ],
           { layers: LAYERS },
-        )[0];
+        ).find((feature) => feature.properties.id); // スポットにつながっていない空港は押せない
 
       map.on('load', () => {
         localizeLabels(map);
@@ -313,13 +359,31 @@ export default function MapView({ spots, airports, selectedId, highlightIds, cam
           hovered = next;
           setHover(next);
         };
+        // マウスを乗せた押せる空港。スポットのピンと同じく、アイコンを大きくして文字の色を変える
+        let hoveredAirport = '';
+        const setHoveredAirport = (iata: string) => {
+          if (iata === hoveredAirport) return;
+          if (hoveredAirport) map.setFeatureState({ source: 'airports', id: hoveredAirport }, { hover: false });
+          if (iata) map.setFeatureState({ source: 'airports', id: iata }, { hover: true });
+          map.setFilter('airport-hover-icon', ['==', ['get', 'iata'], iata]);
+          hoveredAirport = iata;
+        };
         map.on('mousemove', (e) => {
           const feature = spotAt(e.point);
           map.getCanvas().style.cursor = feature ? 'pointer' : '';
           const layer = feature?.layer.id;
-          setHovered(feature ? { id: feature.properties.id, placed: layer !== 'spot-dots' && layer !== 'spot-hover' } : null);
+          const onAirport = layer === 'airports' || layer === 'airport-hover-icon';
+          setHoveredAirport(onAirport ? feature!.properties.iata : '');
+          setHovered(
+            feature && !onAirport
+              ? { id: feature.properties.id, placed: layer !== 'spot-dots' && layer !== 'spot-hover' }
+              : null,
+          );
         });
-        map.on('mouseout', () => setHovered(null));
+        map.on('mouseout', () => {
+          setHoveredAirport('');
+          setHovered(null);
+        });
         mapRef.current = map;
         setReady(true);
       });
@@ -340,7 +404,7 @@ export default function MapView({ spots, airports, selectedId, highlightIds, cam
               {
                 type: 'Feature' as const,
                 geometry: { type: 'Point' as const, coordinates: [spot.coords.lng, spot.coords.lat] },
-                properties: { id: spot.id, name: spot.name, rank: spot.rank },
+                properties: { id: spot.id, name: spot.name, rank: spot.rank, airport: Boolean(spot.airport) },
               },
             ]
           : [],
@@ -350,15 +414,17 @@ export default function MapView({ spots, airports, selectedId, highlightIds, cam
 
   useEffect(() => {
     if (!ready) return;
+    // 空港につながったスポットは、空港のアイコンを押すと開く
+    const spotOf = new Map(spots.flatMap((spot) => (spot.airport ? [[spot.airport, spot.id]] : [])));
     mapRef.current!.getSource<GeoJSONSource>('airports')!.setData({
       type: 'FeatureCollection',
       features: airports.map((airport) => ({
         type: 'Feature' as const,
         geometry: { type: 'Point' as const, coordinates: [airport.lng, airport.lat] },
-        properties: { name: airport.name, airdo: airport.airdo },
+        properties: { iata: airport.iata, name: airport.name, airdo: airport.airdo, id: spotOf.get(airport.iata) ?? '' },
       })),
     });
-  }, [ready, airports]);
+  }, [ready, airports, spots]);
 
   useEffect(() => {
     if (!ready) return;
@@ -370,9 +436,11 @@ export default function MapView({ spots, airports, selectedId, highlightIds, cam
     const hovered = hover && !drops.includes(hover.id) ? hover : null;
     const hoveredPin = hovered?.placed ? hovered.id : '';
     const hoveredDot = hovered && !hovered.placed ? hovered.id : '';
+    // 空港につながったスポットは、空港のアイコンがピンの代わりになる（選択中・強調中のしずく形だけ出す）
+    const plain: FilterSpecification = ['all', ['!', ['in', id, ['literal', drops]]], ['!', ['get', 'airport']]];
     const filters: Record<string, FilterSpecification> = {
-      'spot-dots': ['!', ['in', id, ['literal', drops]]],
-      'spot-pins': ['!', ['in', id, ['literal', drops]]],
+      'spot-dots': plain,
+      'spot-pins': plain,
       'spot-hover-icon': ['==', id, hoveredPin],
       'spot-hover': ['==', id, hoveredDot],
       'spot-highlights': ['all', ['in', id, ['literal', highlightIds]], ['!=', id, selected]],

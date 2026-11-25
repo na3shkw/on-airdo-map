@@ -13,12 +13,13 @@ export function readData(name, fallback) {
   }
 }
 
-// 紹介物まわりの4ファイルをまとめて読む（fetch-episodes.mjs と check-data.mjs が使う）。
+// 紹介物まわりのファイルをまとめて読む（fetch-episodes.mjs と check-data.mjs が使う）。
 export const readCatalog = () => ({
   episodes: readData('episodes.json'), // 新しい回が先頭
   spots: readData('spots.json'), // 地図にピンを置ける地点
   others: readData('others.json'), // 地点を1つに決められない紹介物
   ignored: new Set(readData('ignored.json')), // 取り込まないRSSの行
+  airports: readData('airports.json'), // 空港（spots.json の airport が指す）
 });
 
 export const writeData = (name, value) =>

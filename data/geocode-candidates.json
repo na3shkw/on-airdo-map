@@ -149,26 +149,6 @@
       "appliedAt": "2026-11-15T04:21:19.554Z"
     }
   },
-  "834m3ich8s": {
-    "name": "とかち帯広空港",
-    "region": "帯広市",
-    "fetchedAt": "2026-11-15T03:48:50.185Z",
-    "candidates": [
-      {
-        "source": "wikidata",
-        "ref": "Q1332254",
-        "label": "帯広空港",
-        "lat": 42.73333,
-        "lng": 143.21722
-      }
-    ],
-    "accept": 0,
-    "applied": {
-      "source": "wikidata",
-      "ref": "Q1332254",
-      "appliedAt": "2026-11-15T04:21:19.554Z"
-    }
-  },
   "jwevryorln": {
     "name": "支笏湖",
     "region": "千歳市",
@@ -640,47 +620,6 @@
       "appliedAt": "2026-11-15T10:41:30.757Z"
     }
   },
-  "prn47vttlq": {
-    "name": "新千歳空港",
-    "region": "千歳市",
-    "fetchedAt": "2026-11-15T08:50:01.565Z",
-    "candidates": [
-      {
-        "source": "wikidata",
-        "ref": "Q908296",
-        "label": "新千歳空港",
-        "lat": 42.7752,
-        "lng": 141.69228
-      },
-      {
-        "source": "wikidata",
-        "ref": "Q872759",
-        "label": "新千歳空港駅",
-        "lat": 42.78756,
-        "lng": 141.68081
-      },
-      {
-        "source": "wikidata",
-        "ref": "Q11403192",
-        "label": "北海道道130号",
-        "lat": 42.79028,
-        "lng": 141.67644
-      },
-      {
-        "source": "wikidata",
-        "ref": "Q11081548",
-        "label": "新千歳空港インターチェンジ",
-        "lat": 42.77669,
-        "lng": 141.62817
-      }
-    ],
-    "accept": 0,
-    "applied": {
-      "source": "wikidata",
-      "ref": "Q908296",
-      "appliedAt": "2026-11-15T10:41:30.757Z"
-    }
-  },
   "f4uubwimab": {
     "name": "霧多布岬",
     "region": "浜中町",
@@ -698,40 +637,6 @@
     "applied": {
       "source": "osm",
       "ref": "node/1445082979",
-      "appliedAt": "2026-11-15T10:41:30.757Z"
-    }
-  },
-  "hdca7n59dk": {
-    "name": "女満別空港",
-    "region": "大空町",
-    "fetchedAt": "2026-11-15T08:50:07.377Z",
-    "candidates": [
-      {
-        "source": "wikidata",
-        "ref": "Q651482",
-        "label": "女満別空港",
-        "lat": 43.88056,
-        "lng": 144.16417
-      },
-      {
-        "source": "wikidata",
-        "ref": "Q11403497",
-        "label": "北海道道64号",
-        "lat": 43.87789,
-        "lng": 144.15731
-      },
-      {
-        "source": "wikidata",
-        "ref": "Q11446512",
-        "label": "女満別空港インターチェンジ",
-        "lat": 43.88272,
-        "lng": 144.15428
-      }
-    ],
-    "accept": 0,
-    "applied": {
-      "source": "wikidata",
-      "ref": "Q651482",
       "appliedAt": "2026-11-15T10:41:30.757Z"
     }
   },
@@ -1229,33 +1134,6 @@
     "applied": {
       "source": "osm",
       "ref": "way/992336769",
-      "appliedAt": "2026-11-15T10:41:30.758Z"
-    }
-  },
-  "r3d5nj05dt": {
-    "name": "函館空港",
-    "region": "函館市",
-    "fetchedAt": "2026-11-15T08:51:22.448Z",
-    "candidates": [
-      {
-        "source": "wikidata",
-        "ref": "Q1155685",
-        "label": "函館空港",
-        "lat": 41.77,
-        "lng": 140.82194
-      },
-      {
-        "source": "wikidata",
-        "ref": "Q11403490",
-        "label": "北海道道63号",
-        "lat": 41.77633,
-        "lng": 140.81467
-      }
-    ],
-    "accept": 0,
-    "applied": {
-      "source": "wikidata",
-      "ref": "Q1155685",
       "appliedAt": "2026-11-15T10:41:30.758Z"
     }
   },

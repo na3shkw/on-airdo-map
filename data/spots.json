@@ -90,10 +90,8 @@
     "name": "とかち帯広空港",
     "region": "帯広市",
     "url": "https://obihiro-airport.com/",
-    "coords": {
-      "lat": 42.73333,
-      "lng": 143.21722
-    },
+    "coords": null,
+    "airport": "OBO",
     "categories": [],
     "rss": [
       "とかち帯広空港（帯広市）",
@@ -430,10 +428,8 @@
     "name": "新千歳空港",
     "region": "千歳市",
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/",
-    "coords": {
-      "lat": 42.7752,
-      "lng": 141.69228
-    },
+    "coords": null,
+    "airport": "CTS",
     "categories": [],
     "rss": [
       "新千歳空港（千歳市）"
@@ -459,10 +455,8 @@
     "name": "女満別空港",
     "region": "大空町",
     "url": "https://www.hokkaido-airports.com/ja/memanbetsu/",
-    "coords": {
-      "lat": 43.88056,
-      "lng": 144.16417
-    },
+    "coords": null,
+    "airport": "MMB",
     "categories": [],
     "rss": [
       "女満別空港（大空町）"
@@ -828,10 +822,8 @@
     "name": "函館空港",
     "region": "函館市",
     "url": "https://www.hokkaido-airports.com/ja/hakodate/",
-    "coords": {
-      "lat": 41.77,
-      "lng": 140.82194
-    },
+    "coords": null,
+    "airport": "HKD",
     "categories": [],
     "rss": [
       "函館空港（函館市）"

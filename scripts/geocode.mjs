@@ -37,7 +37,7 @@ if (opt.help) {
 const spots = readData('spots.json');
 const store = readData(CANDIDATES, {});
 
-const needsCoords = (s) => !s.coords;
+const needsCoords = (s) => !s.coords && !s.airport; // 空港は airports.json の座標を使う
 const inBounds = ({ lat, lng }) =>
   lat >= BOUNDS.latMin && lat <= BOUNDS.latMax && lng >= BOUNDS.lngMin && lng <= BOUNDS.lngMax;
 const round5 = (n) => Math.round(n * 1e5) / 1e5;
@@ -140,6 +140,7 @@ function apply() {
     const spot = spots.find((s) => s.id === id);
     const label = `${id} ${entry.name}`;
     if (!spot) { console.warn(`${label}: spots.json にない`); continue; }
+    if (spot.airport) { console.warn(`${label}: 空港は airports.json の座標を使う`); continue; }
     if (!needsCoords(spot) && !opt.overwrite) continue;
     const chosen = Number.isInteger(accept) ? entry.candidates[accept] : { source: 'manual', ref: null, ...accept };
     if (typeof chosen?.lat !== 'number' || !inBounds(chosen)) { console.warn(`${label}: accept が不正`); continue; }

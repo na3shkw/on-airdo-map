@@ -597,6 +597,13 @@ a.link-row .icon:last-child {
   color: #6c757d;
 }
 
+/* 地図と同じく、ピンの色の輪で囲む */
+.legend-airport-spot {
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 4px var(--accent);
+}
+
 /* ---- 404 ---- */
 
 .not-found {

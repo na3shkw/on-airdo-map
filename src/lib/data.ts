@@ -21,6 +21,8 @@ export interface Item {
 
 export interface Spot extends Item {
   coords: Coords | null;
+  /** 空港なら、airports.json の IATA コード。座標は空港のものを使い、地図では空港のアイコンだけを出す */
+  airport?: string;
   /** ピンの優先順位。0 が最優先（登場回数が多い順、次に新しい回の順） */
   rank: number;
 }
@@ -61,12 +63,18 @@ const episodes = episodesJson.filter((ep): ep is Episode => ep.number !== null);
 const episodesOf = (id: string, key: 'spotIds' | 'otherIds') =>
   episodes.filter((ep) => ep[key].includes(id)).map((ep) => ep.number);
 
+const airportCoords = new Map(airportsJson.map(({ iata, lat, lng }) => [iata, { lat, lng }]));
+
 const spots = spotsJson
-  .map(({ rss, ...spot }) => ({
-    ...spot,
-    coords: spot.coords as Coords | null,
-    episodes: episodesOf(spot.id, 'spotIds'),
-  }))
+  .map(({ rss, ...spot }) => {
+    const airport = 'airport' in spot ? (spot.airport as string) : undefined;
+    return {
+      ...spot,
+      airport,
+      coords: airport ? (airportCoords.get(airport) ?? null) : (spot.coords as Coords | null),
+      episodes: episodesOf(spot.id, 'spotIds'),
+    };
+  })
   .sort((a, b) => b.episodes.length - a.episodes.length || (b.episodes[0] ?? 0) - (a.episodes[0] ?? 0))
   .map((spot, rank): Spot => ({ ...spot, rank }));
 

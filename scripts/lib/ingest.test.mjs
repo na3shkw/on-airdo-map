@@ -130,6 +130,20 @@ test('checkCoords: 座標が null のスポットだけを挙げる', () => {
   const spots = [
     { id: 'aaaaaaaaaa', name: 'A', coords: { lat: 43, lng: 141 } },
     { id: 'cccccccccc', name: 'C', coords: null },
+    { id: 'dddddddddd', name: 'D空港', coords: null, airport: 'CTS' },
   ];
   assert.deepEqual(checkCoords({ spots }), ['座標が未確定: cccccccccc C']);
+});
+
+test('checkData: airports.json にない空港と、空港なのに座標を持つスポットを検出する', () => {
+  const { spots } = setup();
+  const airports = [{ iata: 'CTS' }];
+  const ok = check({ spots: [{ ...spots[0], coords: null, airport: 'CTS' }], airports });
+  assert.deepEqual(ok, []);
+  const errors = check({
+    spots: [{ ...spots[0], coords: { lat: 43, lng: 141 }, airport: 'XXX' }],
+    airports,
+  }).join('\n');
+  assert.match(errors, /airports\.json にない空港/);
+  assert.match(errors, /coords は null にする/);
 });

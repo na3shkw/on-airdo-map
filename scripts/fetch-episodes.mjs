@@ -29,8 +29,8 @@ const fail = (message) => {
   process.exit(1);
 };
 
-const { episodes: existing, spots, others, ignored } = readCatalog();
-const check = (episodes) => checkData({ episodes, spots, others, ignored });
+const { episodes: existing, spots, others, ignored, airports } = readCatalog();
+const check = (episodes) => checkData({ episodes, spots, others, ignored, airports });
 
 const res = await fetch(RSS_URL, { signal: AbortSignal.timeout(TIMEOUT_MS) });
 if (!res.ok) fail(`RSSを取得できませんでした: ${res.status} ${res.statusText}`);
