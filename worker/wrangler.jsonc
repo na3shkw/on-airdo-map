@@ -1,0 +1,8 @@
+{
+  "name": "on-airdo-map-ingest-cron",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "triggers": {
+    "crons": ["0 12 * * 4"]
+  }
+}
