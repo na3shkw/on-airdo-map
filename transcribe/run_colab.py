@@ -17,7 +17,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
-from typing import Annotated, Any
+from typing import Annotated
 
 import typer
 
@@ -36,9 +36,10 @@ def check_episode(value: str) -> str:
         raise typer.BadParameter(str(e)) from None
 
 
-def colab(*args: str, check: bool = True, **kwargs: Any) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(["colab", "--auth", "adc", *args], stdin=subprocess.DEVNULL, check=check, text=True,
-                          **kwargs)
+def colab(*args: str, timeout: float | None = None) -> None:
+    """colab を動かす。出力は取り込まず、そのままワークフローのログに流れる。"""
+    subprocess.run(["colab", "--auth", "adc", *args], stdin=subprocess.DEVNULL, check=True, text=True,
+                   timeout=timeout)
 
 
 def main(
@@ -61,9 +62,12 @@ def main(
     except subprocess.TimeoutExpired:
         sys.exit(f"{timeout_min} 分たっても終わりませんでした")
     except subprocess.CalledProcessError as e:
-        sys.exit(f"Colab での実行が失敗しました（{' '.join(e.cmd[3:5])}）")
+        sys.exit(f"colab {e.cmd[3]} が失敗しました（終了コード {e.returncode}）: {' '.join(e.cmd)}")
     finally:
-        colab("stop", "-s", session, check=False, capture_output=True)
+        try:
+            colab("stop", "-s", session)
+        except subprocess.CalledProcessError as e:
+            print(f"VM を返せませんでした（終了コード {e.returncode}）", file=sys.stderr)
     print(f"{out} に保存した: {', '.join(names)}")
 
 
