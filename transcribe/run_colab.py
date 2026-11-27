@@ -38,8 +38,11 @@ def check_episode(value: str) -> str:
 
 def colab(*args: str, timeout: float | None = None) -> None:
     """colab を動かす。出力は取り込まず、そのままワークフローのログに流れる。"""
+    # 新しい VM はカーネルの WebSocket が開くまで20〜40秒かかることがある
+    # 既定の10秒では「Connection was lost.」で失敗する（googlecolab/google-colab-cli#285）
+    env = {**os.environ, "REQUEST_TIMEOUT": "60"}
     subprocess.run(["colab", "--auth", "adc", *args], stdin=subprocess.DEVNULL, check=True, text=True,
-                   timeout=timeout)
+                   timeout=timeout, env=env)
 
 
 def main(
