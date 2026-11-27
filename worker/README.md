@@ -2,7 +2,7 @@
 
 GitHub Actions の `schedule` は数時間遅れたりキャンセルされたりするため、Cloudflare Workers の cron から GitHub API で `.github/workflows/ingest.yml` を `workflow_dispatch` 起動します。サイト本体は `worker/` に依存しません。
 
-- cron は [wrangler.jsonc](wrangler.jsonc) の `0 12 * * 4`（UTC）。毎週木曜 21:00（JST）に1回起動します。取り込みは新しい回だけを対象にし、同名のブランチがあれば何もしません。
+- cron は [wrangler.jsonc](wrangler.jsonc) の `0 12 * * THU`（UTC）。毎週木曜 21:00（JST）に1回起動します。取り込みは新しい回だけを対象にし、同名のブランチがあれば何もしません。
 - 起動に失敗したら最大4回（1・2・4秒待ち）試し、それでもだめなら例外にして Cloudflare のログに残します。認証・権限の誤り（4xx）はやり直さず、すぐ失敗にします。
 - PAT の残り日数が14日を切ると、ログに警告（`console.warn`）が出ます。外部通知はありません。
 
@@ -57,7 +57,7 @@ npm ci && npm run dev
 別のターミナルで cron を発火させます。
 
 ```bash
-curl "http://127.0.0.1:8787/__scheduled?cron=0+12+*+*+4"
+curl "http://127.0.0.1:8787/__scheduled?cron=0+12+*+*+THU"
 ```
 
 503 や 401 を返すサーバーにすると、リトライと失敗の経路も確かめられます。型チェックは `npm run check` です。ルートの `npm run check` は `worker/` を対象にしません。
