@@ -58,6 +58,7 @@ npm run data:fetch -- --text
 | `data/` | エピソード、スポット、空港のデータ（JSON） |
 | `scripts/fetch-episodes.mjs` | RSSを読んで、新しい回を `data/` に追記するスクリプト（解析・照合は `scripts/lib/`、テストは `npm test`） |
 | `transcribe/` | エピソードの音声を文字起こしするスクリプト |
+| `worker/` | 新しい回の取り込み（`ingest.yml`）を cron で起動する Cloudflare Worker（サイト本体とは別。[worker/README.md](worker/README.md)） |
 | `src/pages/` | トップ、`/spot/<id>/`、`/episode/<番号>/`、サイトマップなど |
 | `src/components/` | 地図・検索・詳細パネル（Preact のアイランド） |
 | `src/lib/` | データの読み込み、検索、URLとの対応 |

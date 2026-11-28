@@ -36,7 +36,7 @@ HERE = Path(__file__).resolve().parent
 SCRIPT = HERE / "transcribe.py"
 
 CERT = HERE / "recipient.pem"  # 暗号化に使う証明書の既定
-PLACEHOLDER = "PUSH_ARGS = []"
+PLACEHOLDER = "PUSH_ARGS: list[str] = []"  # transcribe.py の実際の行（型注釈も含めて一致させる）
 
 POLL_SEC = 30  # 実行状態を確かめる間隔（秒）
 STATUS_RETRIES = 5  # 状態の確認が続けて何回失敗したらあきらめるか
@@ -53,7 +53,8 @@ def build(workdir: Path, kernel: str, push_args: list[str]) -> None:
     source = SCRIPT.read_text(encoding="utf-8")
     if source.count(PLACEHOLDER) != 1:
         raise SystemExit(f"{SCRIPT.name} に「{PLACEHOLDER}」の行がちょうど1つありません")
-    (workdir / SCRIPT.name).write_text(source.replace(PLACEHOLDER, f"PUSH_ARGS = {push_args!r}"), encoding="utf-8")
+    replaced = source.replace(PLACEHOLDER, f"PUSH_ARGS: list[str] = {push_args!r}")
+    (workdir / SCRIPT.name).write_text(replaced, encoding="utf-8")
     slug = kernel.split("/", 1)[1]
     metadata = {
         "id": kernel,
