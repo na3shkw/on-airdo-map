@@ -1,0 +1,20 @@
+name: Node のセットアップと依存のインストール
+description: mise.toml の Node をインストールし npm ci を実行する
+
+inputs:
+  working-directory:
+    description: package.json と package-lock.json があるディレクトリ
+    default: .
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7.1.0
+      with:
+        node-version-file: mise.toml
+        cache: npm
+        cache-dependency-path: ${{ inputs.working-directory }}/package-lock.json
+
+    - run: npm ci
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}

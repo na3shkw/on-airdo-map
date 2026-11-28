@@ -27,13 +27,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: $/.github/actions/setup-node-deps
         with:
-          node-version-file: mise.toml
-          cache: npm
-          cache-dependency-path: worker/package-lock.json
-
-      - run: npm ci
+          working-directory: worker
 
       - name: 型チェック
         run: npm run check
