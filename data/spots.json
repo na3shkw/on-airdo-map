@@ -3342,5 +3342,29 @@
     },
     "categories": [],
     "rss": []
+  },
+  {
+    "id": "vahw3rtm5z",
+    "name": "ブルーポンド 大丸札幌店",
+    "region": "札幌市",
+    "url": "https://www.bluepond.jp/",
+    "coords": {
+      "lat": 43.06758,
+      "lng": 141.34931
+    },
+    "categories": [],
+    "rss": []
+  },
+  {
+    "id": "rv2d2nlbw8",
+    "name": "御菓子司 小鹿",
+    "region": "稚内市",
+    "url": "https://www.koshika.co.jp/",
+    "coords": {
+      "lat": 45.42035,
+      "lng": 141.67336
+    },
+    "categories": [],
+    "rss": []
   }
 ]
