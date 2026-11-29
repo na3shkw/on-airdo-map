@@ -6,6 +6,7 @@
 | `others.json` | 場所そのものではない紹介物（イベント、商品・お土産、料理、各地にあるチェーン店、AIRDOのサービスなど） | する |
 | `ignored.json` | RSSの一覧にあるが、紹介物として扱わない行 | する |
 | `airports.json` | 北海道内の空港の位置と、AIRDO が就航しているか | する |
+| `geocode-candidates.json` | 座標の候補の検索結果と、どの候補を採用したかの記録（`npm run geocode` が書く） | しない |
 | `episodes.json` | エピソードの一覧と、各回に登場する地点・地点以外のID | 基本はしない（新しい回が追記される。紹介物を直したときだけ ID を直す。下の「直し方」） |
 
 `spots.json` の1件はこの形です。`others.json` も、`coords` がないほかは同じです。
@@ -52,7 +53,7 @@
 
 ## データを検査する（`npm run data:check`）
 
-`episodes.json`・`spots.json`・`others.json`・`ignored.json` の整合性を調べる（通信しない）。問題があれば一覧して終了コード1で終わる。手で直したあとに実行する。
+`data/` の JSON の整合性を調べる（通信しない）。問題があれば一覧して終了コード1で終わる。手で直したあとに実行する。
 
 調べる内容:
 
@@ -60,6 +61,7 @@
 - 回: `url`・回番号の重複
 - `rss` の行: 複数の紹介物にある、`ignored.json` にもある
 - どの回にも登場しない紹介物
+- 座標: `geocode-candidates.json` の `applied` に記録された出典と、`spots.json` の座標が合っているか。合わないときは、`applied` を `spots.json` の座標に合わせて直す（手で決めた座標なら、`applied` を `{ "source": "manual", "ref": null }` に、`accept` を同じ座標にする）
 
 オプション:
 

@@ -5,12 +5,16 @@
 //   npm run data:check -- --require-coords     座標が未確定のスポットも問題にする（CI 用）
 import { parseArgs } from 'node:util';
 import { readCatalog } from './lib/data.mjs';
-import { checkCoords, checkData } from './lib/ingest.mjs';
+import { checkCoordSources, checkCoords, checkData } from './lib/ingest.mjs';
 
 const { values: args } = parseArgs({ options: { 'require-coords': { type: 'boolean' } } });
 
 const catalog = readCatalog();
-const errors = [...checkData(catalog), ...(args['require-coords'] ? checkCoords(catalog) : [])];
+const errors = [
+  ...checkData(catalog),
+  ...checkCoordSources(catalog),
+  ...(args['require-coords'] ? checkCoords(catalog) : []),
+];
 
 if (errors.length) {
   console.error(`問題 ${errors.length} 件:\n  ${errors.join('\n  ')}`);

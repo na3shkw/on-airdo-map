@@ -177,3 +177,22 @@ export function checkData({ episodes, spots, others, ignored, airports = [] }) {
 export function checkCoords({ spots }) {
   return spots.filter((spot) => !spot.coords && !spot.airport).map((spot) => `座標が未確定: ${spot.id} ${spot.name}`);
 }
+
+// 座標の出典の記録（geocode-candidates.json の applied）と、spots.json の座標が合わないスポット。
+// 出典はライセンスの表示（OSM 由来かどうか）の根拠なので、座標を手で直したら applied も直す。
+// 記録のないスポット（座標を直接書いたもの）は調べない
+export function checkCoordSources({ spots, geocode = {} }) {
+  const same = (a, b) => Math.abs(a.lat - b.lat) < 1e-5 && Math.abs(a.lng - b.lng) < 1e-5;
+  const errors = [];
+  for (const spot of spots) {
+    const entry = geocode[spot.id];
+    if (!spot.coords || !entry?.applied) continue;
+    const { source, ref } = entry.applied;
+    const chosen =
+      source === 'manual' ? entry.accept : entry.candidates?.find((c) => c.source === source && c.ref === ref);
+    if (!chosen || !same(spot.coords, chosen)) {
+      errors.push(`座標が出典の記録（geocode-candidates.json の applied）と合わない: ${spot.id} ${spot.name}`);
+    }
+  }
+  return errors;
+}

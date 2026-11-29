@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { checkCoords, checkData, ingest } from './ingest.mjs';
+import { checkCoordSources, checkCoords, checkData, ingest } from './ingest.mjs';
 
 const ep = (number, date, labels, extra = {}) => ({
   number,
@@ -133,6 +133,27 @@ test('checkCoords: 座標が null のスポットだけを挙げる', () => {
     { id: 'dddddddddd', name: 'D空港', coords: null, airport: 'CTS' },
   ];
   assert.deepEqual(checkCoords({ spots }), ['座標が未確定: cccccccccc C']);
+});
+
+test('checkCoordSources: applied と座標が合わないスポットだけを挙げる', () => {
+  const spots = [
+    { id: 'aaaaaaaaaa', name: 'A', coords: { lat: 43, lng: 141 } },
+    { id: 'bbbbbbbbbb', name: 'B', coords: { lat: 43, lng: 141.5 } },
+    { id: 'cccccccccc', name: 'C', coords: { lat: 44, lng: 142 } },
+    { id: 'dddddddddd', name: 'D', coords: { lat: 45, lng: 143 } },
+    { id: 'eeeeeeeeee', name: 'E', coords: null },
+  ];
+  const osm = { source: 'osm', ref: 'node/1', lat: 43, lng: 141 };
+  const geocode = {
+    aaaaaaaaaa: { candidates: [osm], accept: 0, applied: { source: 'osm', ref: 'node/1' } },
+    bbbbbbbbbb: { candidates: [osm], accept: 0, applied: { source: 'osm', ref: 'node/1' } }, // 座標が違う
+    cccccccccc: { candidates: [], accept: { lat: 44, lng: 142 }, applied: { source: 'manual', ref: null } },
+    // dddddddddd は記録なし（調べない）
+    eeeeeeeeee: { candidates: [], accept: null },
+  };
+  assert.deepEqual(checkCoordSources({ spots, geocode }), [
+    '座標が出典の記録（geocode-candidates.json の applied）と合わない: bbbbbbbbbb B',
+  ]);
 });
 
 test('checkData: airports.json にない空港と、空港なのに座標を持つスポットを検出する', () => {
