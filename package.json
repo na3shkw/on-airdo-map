@@ -18,15 +18,16 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/preact": "^6.1.6",
-    "astro": "^7.4.12",
-    "fast-xml-parser": "^5.12.1",
     "maplibre-gl": "^6.18.0",
-    "nanoid": "^6.0.2",
     "preact": "^11.2.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/preact": "^6.1.6",
+    "@types/node": "^24",
+    "astro": "^7.4.12",
+    "fast-xml-parser": "^5.12.1",
+    "nanoid": "^6.0.2",
     "typescript": "^6.0.3"
   }
 }

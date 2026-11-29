@@ -63,7 +63,17 @@ export default function About({ airports }: { airports: Airport[] }) {
 
         <p class="sub">掲載内容は収録時点のものです。お出かけの際は各施設の最新情報をご確認ください。</p>
         <p class="sub">
-          一部の場所の座標は、© OpenStreetMap contributors（ODbL）および Wikidata（CC0）のデータによります。
+          一部の場所の座標は、<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">
+            © OpenStreetMap contributors
+            <span class="visually-hidden">（新しいタブで開く）</span>
+          </a>
+          （ODbL）および Wikidata（CC0）のデータによります。
+        </p>
+        <p class="sub">
+          <a href="/third-party-notices.txt" target="_blank" rel="noopener">
+            利用しているライブラリのライセンス
+            <span class="visually-hidden">（新しいタブで開く）</span>
+          </a>
         </p>
         <form method="dialog">
           <button type="submit" class="button">
