@@ -1,0 +1,31 @@
+name: 不具合
+description: 表示や操作がおかしいときに
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたこと
+      description: 何をしたときに、どうなりましたか。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動き
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現の手順
+      description: 起きたページの URL も入力してください。
+  - type: input
+    id: env
+    attributes:
+      label: 端末とブラウザ
+      description: 例：iPhone の Safari、Windows の Chrome
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: スクリーンショット
+      description: 画像をここに貼り付けられます。

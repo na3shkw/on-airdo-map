@@ -1,0 +1,31 @@
+name: 載っていない場所の提案
+description: 番組で紹介されているのに地図にない場所を教えてください
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 場所の名前
+    validations:
+      required: true
+  - type: input
+    id: episode
+    attributes:
+      label: 紹介された回
+      description: 回の番号か、エピソードの URL を入力してください。
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: 市町村など
+  - type: input
+    id: url
+    attributes:
+      label: 公式サイトなどの URL
+  - type: textarea
+    id: note
+    attributes:
+      label: 補足
+      description: |
+        わかる範囲で、位置の手がかり（住所、最寄り駅など）を入力してください。
+        Google マップなど、Google のサービスから取った座標は、規約上利用できないので入力しないでください。

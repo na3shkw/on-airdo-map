@@ -1,0 +1,36 @@
+name: 場所の誤り・掲載の削除依頼
+description: 位置・名前・URL などの誤りや、掲載内容の削除のご依頼
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 対象の場所
+      description: サイトで開いた場所のページの URL（`/spot/…/`）か、場所の名前を入力してください。
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 内容の種類
+      options:
+        - 位置（ピンの場所）が違う
+        - 名前や地域が違う
+        - リンク先の URL が違う
+        - 掲載内容の削除を依頼したい
+        - その他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 詳しい内容
+      description: 何がどう違うか、正しくはどうなっているべきかを入力してください。
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 根拠・出典
+      description: |
+        公式サイトや、国土地理院の地図などの URL があれば入力してください。
+        Google マップなど、Google のサービスから取った座標は、規約上利用できないので入力しないでください。
