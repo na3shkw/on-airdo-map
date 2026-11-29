@@ -4528,5 +4528,40 @@
       "ref": "node/12770295862",
       "appliedAt": "2026-11-23T13:52:18.170Z"
     }
+  },
+  "vahw3rtm5z": {
+    "name": "大丸札幌店",
+    "region": "札幌市",
+    "fetchedAt": "2026-11-29T02:39:49.622Z",
+    "candidates": [
+      {
+        "source": "wikidata",
+        "ref": "Q116771250",
+        "label": "大丸札幌店",
+        "lat": 43.06758,
+        "lng": 141.34931
+      }
+    ],
+    "accept": 0,
+    "applied": {
+      "source": "wikidata",
+      "ref": "Q116771250",
+      "appliedAt": "2026-11-29T02:41:32.629Z"
+    }
+  },
+  "rv2d2nlbw8": {
+    "name": "御菓子司 小鹿",
+    "region": "稚内市",
+    "fetchedAt": "2026-11-29T02:39:52.836Z",
+    "candidates": [],
+    "accept": {
+      "lat": 45.42035,
+      "lng": 141.67336
+    },
+    "applied": {
+      "source": "manual",
+      "ref": null,
+      "appliedAt": "2026-11-29T02:41:32.630Z"
+    }
   }
 }
