@@ -87,13 +87,19 @@ jobs:
           ROUTINE_TOKEN: ${{ secrets.INGEST_ROUTINE_TOKEN }}
           PR: ${{ github.event.pull_request.number }}
         run: |
-          curl -sS --fail-with-body -X POST "$ROUTINE_URL" \
+          # 応答にはセッションの URL が含まれる。公開ログに出さないよう、失敗したときも error の部分だけを出す
+          body="$RUNNER_TEMP/routine-response.json"
+          status=$(curl -sS -o "$body" -w '%{http_code}' -X POST "$ROUTINE_URL" \
             -H "Authorization: Bearer $ROUTINE_TOKEN" \
             -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
             -H "anthropic-version: 2023-06-01" \
             -H "Content-Type: application/json" \
-            -d "$(jq -n --arg text "PR #$PR" '{text: $text}')" \
-            | jq -r '"セッション: \(.claude_code_session_url)"' | tee -a "$GITHUB_STEP_SUMMARY"
+            -d "$(jq -n --arg text "PR #$PR" '{text: $text}')")
+          echo "HTTP $status"
+          if [ "$status" -ge 400 ]; then
+            jq -r '(.error.message? // .error? // empty)' "$body" || true
+            exit 1
+          fi
 
       - name: needs transcription ラベルを外す
         env:
