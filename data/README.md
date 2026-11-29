@@ -150,3 +150,15 @@
 - `airdo` は、AIRDO 公式サイトの「運航路線・就航地」に載っている就航地かどうかです（2026年11月14日に確認）。就航地が変わったら、ここを書き換えます。
 - 定期便のない空港（礼文空港など）は入れていません。
 - 番組で紹介された空港は、`spots.json` のスポットから `airport` でつなぎます（上の「`coords` は」の段落）。
+
+## ライセンスと出典
+
+`data/` は、再利用を許可していません（All rights reserved）。閲覧とこのリポジトリへの貢献はできます。ただし、下の第三者に由来する部分は、それぞれの権利者の条件に従います。
+
+`data/` には第三者に由来するものが含まれます。
+
+- **番組の RSS の記述**（`rss`、`ignored.json`、`episodes.json` の `number`・`title`・`date`・`url`）: 権利は番組の権利者にあります。
+- **OpenStreetMap 由来の座標**（`airports.json` の `lat`・`lng`、`geocode-candidates.json` の `source` が `osm` の候補、それを採用した `spots.json` の `coords`）: © OpenStreetMap contributors（[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)）。
+- **Wikidata 由来の座標**: CC0。
+
+`spots.json` の座標の出典は `geocode-candidates.json` の `applied.source`（`manual`、`wikidata`、`osm`）で分かります。

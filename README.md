@@ -65,3 +65,13 @@ npm run data:fetch -- --text
 | `src/config.ts` | サイト名、地図のスタイルなどの設定 |
 
 地図は [MapLibre GL JS](https://maplibre.org/)、地図データは [OpenFreeMap](https://openfreemap.org/)（© OpenMapTiles、© OpenStreetMap contributors）を使っています。
+
+## ライセンス
+
+| 対象 | ライセンス |
+|---|---|
+| コード（下の2つ以外） | [MIT](LICENSE) |
+| `CODE_OF_CONDUCT.md` | [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html) を元にした文書（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)） |
+| `data/` | [再利用は許可していません](data/LICENSE)（詳細は [data/README.md](data/README.md#ライセンスと出典)） |
+
+「ON-AIRDO 声で旅する北海道」の名称・内容、および AIRDO の名称・商標の権利はそれぞれの権利者に帰属します。削除などのご連絡はこのリポジトリの Issues へお願いします。

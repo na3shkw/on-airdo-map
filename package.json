@@ -1,5 +1,6 @@
 {
   "name": "on-airdo-map",
+  "license": "MIT",
   "type": "module",
   "private": true,
   "engines": {
