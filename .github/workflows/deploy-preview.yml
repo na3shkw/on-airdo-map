@@ -104,8 +104,6 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: >-
             preview
-            --config wrangler.preview.jsonc
-            --worker-name ${{ vars.CLOUDFLARE_WORKER_NAME }}
             --name pr-${{ env.PR_NUMBER }}
             --message "PR #${{ env.PR_NUMBER }}"
 
