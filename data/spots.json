@@ -6,7 +6,9 @@
     "url": "https://www.town.koshimizu.hokkaido.jp/hanayaka/",
     "coords": {
       "lat": 43.93372,
-      "lng": 144.45325
+      "lng": 144.45325,
+      "source": "osm",
+      "ref": "node/5603043121"
     },
     "categories": [],
     "rss": [
@@ -21,7 +23,8 @@
     "url": "https://koshimizu-kanko.com/visitor/",
     "coords": {
       "lat": 43.9335,
-      "lng": 144.45431
+      "lng": 144.45431,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -35,7 +38,9 @@
     "url": "https://www.town.koshimizu.hokkaido.jp/sightseeing/detail/00007017.html",
     "coords": {
       "lat": 43.93333,
-      "lng": 144.4
+      "lng": 144.4,
+      "source": "wikidata",
+      "ref": "Q6478187"
     },
     "categories": [],
     "rss": [
@@ -49,7 +54,9 @@
     "url": "http://www.museum.ashoro.hokkaido.jp/",
     "coords": {
       "lat": 43.23112,
-      "lng": 143.54337
+      "lng": 143.54337,
+      "source": "wikidata",
+      "ref": "Q11636869"
     },
     "categories": [],
     "rss": [
@@ -64,7 +71,9 @@
     "url": "https://www.town.ashoro.hokkaido.jp/kanko/spot/spot-21.html",
     "coords": {
       "lat": 43.24433,
-      "lng": 143.54644
+      "lng": 143.54644,
+      "source": "wikidata",
+      "ref": "Q11640618"
     },
     "categories": [],
     "rss": [
@@ -78,7 +87,9 @@
     "url": "https://g.co/kgs/nTtJ5E3",
     "coords": {
       "lat": 43.39534,
-      "lng": 143.9836
+      "lng": 143.9836,
+      "source": "wikidata",
+      "ref": "Q11659371"
     },
     "categories": [],
     "rss": [
@@ -105,7 +116,9 @@
     "url": "https://lake-shikotsu.jp/",
     "coords": {
       "lat": 42.75,
-      "lng": 141.33333
+      "lng": 141.33333,
+      "source": "wikidata",
+      "ref": "Q1196295"
     },
     "categories": [],
     "rss": [
@@ -120,7 +133,9 @@
     "url": "https://lake-shikotsu.jp/enjoy/enjoy03.html",
     "coords": {
       "lat": 42.77389,
-      "lng": 141.40333
+      "lng": 141.40333,
+      "source": "wikidata",
+      "ref": "Q11498826"
     },
     "categories": [],
     "rss": [
@@ -134,7 +149,9 @@
     "url": "https://maps.app.goo.gl/6YT9KEYk2quwiS6Y7",
     "coords": {
       "lat": 42.49506,
-      "lng": 141.14406
+      "lng": 141.14406,
+      "source": "wikidata",
+      "ref": "Q3888689"
     },
     "categories": [],
     "rss": [
@@ -148,7 +165,8 @@
     "url": "https://noboribetsu-spa.jp/spot/spot0068/",
     "coords": {
       "lat": 42.50206,
-      "lng": 141.1434
+      "lng": 141.1434,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -162,7 +180,9 @@
     "url": "https://bearpark.jp/",
     "coords": {
       "lat": 42.49017,
-      "lng": 141.15925
+      "lng": 141.15925,
+      "source": "wikidata",
+      "ref": "Q11275229"
     },
     "categories": [],
     "rss": [
@@ -176,7 +196,9 @@
     "url": "https://takimotokan.co.jp/ja/",
     "coords": {
       "lat": 42.49475,
-      "lng": 141.1444
+      "lng": 141.1444,
+      "source": "wikidata",
+      "ref": "Q22806784"
     },
     "categories": [],
     "rss": [
@@ -191,7 +213,9 @@
     "url": "https://noboribetsu-spa.jp/spot/spot0034/",
     "coords": {
       "lat": 42.49746,
-      "lng": 141.14693
+      "lng": 141.14693,
+      "source": "osm",
+      "ref": "node/3115960330"
     },
     "categories": [],
     "rss": [
@@ -205,7 +229,8 @@
     "url": "https://gwc.noboribetsu.co.jp/",
     "coords": {
       "lat": 42.49126,
-      "lng": 141.1432
+      "lng": 141.1432,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -219,7 +244,9 @@
     "url": "https://ainu-upopoy.jp/",
     "coords": {
       "lat": 42.56028,
-      "lng": 141.36553
+      "lng": 141.36553,
+      "source": "wikidata",
+      "ref": "Q76283211"
     },
     "categories": [],
     "rss": [
@@ -234,7 +261,8 @@
     "url": "https://www.visit-hokkaido.jp/spot/detail_11182.html",
     "coords": {
       "lat": 42.20722,
-      "lng": 140.26804
+      "lng": 140.26804,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -248,7 +276,9 @@
     "url": "https://www.kunimare.co.jp/",
     "coords": {
       "lat": 43.8579,
-      "lng": 141.52314
+      "lng": 141.52314,
+      "source": "osm",
+      "ref": "node/4607776589"
     },
     "categories": [],
     "rss": [
@@ -262,7 +292,9 @@
     "url": "http://www.kitanonishiki.com/",
     "coords": {
       "lat": 43.06025,
-      "lng": 141.76983
+      "lng": 141.76983,
+      "source": "osm",
+      "ref": "way/1101897074"
     },
     "categories": [],
     "rss": [
@@ -276,7 +308,8 @@
     "url": "https://michinoeki-otofuke.jp/",
     "coords": {
       "lat": 42.97528,
-      "lng": 143.18152
+      "lng": 143.18152,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -290,7 +323,8 @@
     "url": "https://tokachibare.jp/post_spot/post_spot-2601/",
     "coords": {
       "lat": 43.46868,
-      "lng": 143.74313
+      "lng": 143.74313,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -304,7 +338,9 @@
     "url": "https://g.co/kgs/vy4NVS2",
     "coords": {
       "lat": 43.05994,
-      "lng": 141.35656
+      "lng": 141.35656,
+      "source": "osm",
+      "ref": "node/4849391221"
     },
     "categories": [],
     "rss": [
@@ -318,7 +354,8 @@
     "url": "https://g.co/kgs/RB9Nkfg",
     "coords": {
       "lat": 43.06045,
-      "lng": 141.35883
+      "lng": 141.35883,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -332,7 +369,8 @@
     "url": "https://g.co/kgs/7pcUW5Z",
     "coords": {
       "lat": 43.06423,
-      "lng": 141.33952
+      "lng": 141.33952,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -346,7 +384,8 @@
     "url": "https://g.co/kgs/nyiR6c1",
     "coords": {
       "lat": 43.04935,
-      "lng": 141.32464
+      "lng": 141.32464,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -360,7 +399,9 @@
     "url": "https://g.co/kgs/1GA2DJq",
     "coords": {
       "lat": 43.33233,
-      "lng": 141.42621
+      "lng": 141.42621,
+      "source": "osm",
+      "ref": "way/972711086"
     },
     "categories": [],
     "rss": [
@@ -374,7 +415,9 @@
     "url": "https://maps.app.goo.gl/bu3PELL2aosFfz2L9",
     "coords": {
       "lat": 44.05472,
-      "lng": 145.105
+      "lng": 145.105,
+      "source": "wikidata",
+      "ref": "Q11584577"
     },
     "categories": [],
     "rss": [
@@ -388,7 +431,8 @@
     "url": "https://g.co/kgs/mFwUqCA",
     "coords": {
       "lat": 43.58806,
-      "lng": 142.46549
+      "lng": 142.46549,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -402,7 +446,9 @@
     "url": "https://www.shibetsutown.jp/shokai/about/melody_road/",
     "coords": {
       "lat": 43.68746,
-      "lng": 145.05163
+      "lng": 145.05163,
+      "source": "osm",
+      "ref": "way/216679448"
     },
     "categories": [],
     "rss": [
@@ -416,7 +462,9 @@
     "url": "https://maps.app.goo.gl/4Vx3So3bW7S12Qk7A",
     "coords": {
       "lat": 43.60028,
-      "lng": 145.29761
+      "lng": 145.29761,
+      "source": "wikidata",
+      "ref": "Q11645050"
     },
     "categories": [],
     "rss": [
@@ -442,7 +490,9 @@
     "url": "http://www.kiritappu.jp/spot/",
     "coords": {
       "lat": 43.07603,
-      "lng": 145.17265
+      "lng": 145.17265,
+      "source": "osm",
+      "ref": "node/1445082979"
     },
     "categories": [],
     "rss": [
@@ -469,7 +519,9 @@
     "url": "https://www.ryuhyokan.com/",
     "coords": {
       "lat": 44.00106,
-      "lng": 144.23978
+      "lng": 144.23978,
+      "source": "wikidata",
+      "ref": "Q11292382"
     },
     "categories": [],
     "rss": [
@@ -485,7 +537,8 @@
     "url": "https://www.ms-aurora.com/abashiri/",
     "coords": {
       "lat": 44.02207,
-      "lng": 144.27417
+      "lng": 144.27417,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -499,7 +552,9 @@
     "url": "https://g.co/kgs/6kqgtHo",
     "coords": {
       "lat": 44.02044,
-      "lng": 144.26462
+      "lng": 144.26462,
+      "source": "osm",
+      "ref": "node/4003716931"
     },
     "categories": [],
     "rss": [
@@ -513,7 +568,8 @@
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/132/",
     "coords": {
       "lat": 42.78731,
-      "lng": 141.6807
+      "lng": 141.6807,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -527,7 +583,9 @@
     "url": "https://hoppohm.org/",
     "coords": {
       "lat": 43.99675,
-      "lng": 144.23967
+      "lng": 144.23967,
+      "source": "wikidata",
+      "ref": "Q11402956"
     },
     "categories": [],
     "rss": [
@@ -541,7 +599,9 @@
     "url": "https://www.kiritappu.or.jp/center/",
     "coords": {
       "lat": 43.08361,
-      "lng": 145.08056
+      "lng": 145.08056,
+      "source": "wikidata",
+      "ref": "Q6415346"
     },
     "categories": [],
     "rss": [
@@ -555,7 +615,8 @@
     "url": "https://g.co/kgs/PLEuRwm",
     "coords": {
       "lat": 43.14975,
-      "lng": 145.10185
+      "lng": 145.10185,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -569,7 +630,8 @@
     "url": "https://g.co/kgs/UX431xX",
     "coords": {
       "lat": 43.22698,
-      "lng": 141.54745
+      "lng": 141.54745,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -583,7 +645,8 @@
     "url": "https://g.co/kgs/kYRxBRE",
     "coords": {
       "lat": 42.48858,
-      "lng": 141.24478
+      "lng": 141.24478,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -597,7 +660,9 @@
     "url": "https://hokkaido-michinoeki.jp/michinoeki/2217/",
     "coords": {
       "lat": 44.01715,
-      "lng": 145.19201
+      "lng": 145.19201,
+      "source": "osm",
+      "ref": "way/561669229"
     },
     "categories": [],
     "rss": [
@@ -612,7 +677,8 @@
     "url": "https://kanko.rausu-town.jp/spots/view/2",
     "coords": {
       "lat": 44.17217,
-      "lng": 145.30676
+      "lng": 145.30676,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -626,7 +692,9 @@
     "url": "https://www.rishiri-plus.jp/",
     "coords": {
       "lat": 45.19194,
-      "lng": 141.2225
+      "lng": 141.2225,
+      "source": "wikidata",
+      "ref": "Q495476"
     },
     "categories": [],
     "rss": [
@@ -640,7 +708,9 @@
     "url": "https://www.rebun-island.jp/",
     "coords": {
       "lat": 45.36861,
-      "lng": 141.01528
+      "lng": 141.01528,
+      "source": "wikidata",
+      "ref": "Q623490"
     },
     "categories": [],
     "rss": [
@@ -655,7 +725,9 @@
     "url": "https://teuri-yagishiri.jp/yagishiri.html",
     "coords": {
       "lat": 44.43333,
-      "lng": 141.4
+      "lng": 141.4,
+      "source": "wikidata",
+      "ref": "Q3108859"
     },
     "categories": [],
     "rss": [
@@ -670,7 +742,9 @@
     "url": "http://www.town.toyako.hokkaido.jp/tourism/",
     "coords": {
       "lat": 42.58333,
-      "lng": 140.85
+      "lng": 140.85,
+      "source": "wikidata",
+      "ref": "Q1323974"
     },
     "categories": [],
     "rss": [
@@ -684,7 +758,9 @@
     "url": "https://sobetsu-kanko.com/spot/showashinzan",
     "coords": {
       "lat": 42.5425,
-      "lng": 140.86444
+      "lng": 140.86444,
+      "source": "wikidata",
+      "ref": "Q1138090"
     },
     "categories": [],
     "rss": [
@@ -698,7 +774,8 @@
     "url": "https://kumakuma.co.jp/",
     "coords": {
       "lat": 42.53853,
-      "lng": 140.86173
+      "lng": 140.86173,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -712,7 +789,9 @@
     "url": "https://fromtoya.shop-pro.jp/?mode=cate&cbid=2595359&csid=0",
     "coords": {
       "lat": 42.64732,
-      "lng": 140.83254
+      "lng": 140.83254,
+      "source": "osm",
+      "ref": "node/4952733721"
     },
     "categories": [],
     "rss": [
@@ -726,7 +805,9 @@
     "url": "https://www.touyanet.com/",
     "coords": {
       "lat": 42.64675,
-      "lng": 140.83278
+      "lng": 140.83278,
+      "source": "wikidata",
+      "ref": "Q11272925"
     },
     "categories": [],
     "rss": [
@@ -740,7 +821,9 @@
     "url": "https://www.laketoya.com/",
     "coords": {
       "lat": 42.56417,
-      "lng": 140.81778
+      "lng": 140.81778,
+      "source": "wikidata",
+      "ref": "Q11555858"
     },
     "categories": [],
     "rss": [
@@ -754,7 +837,8 @@
     "url": "https://route148.ishiya.co.jp/",
     "coords": {
       "lat": 43.08854,
-      "lng": 141.27328
+      "lng": 141.27328,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -768,7 +852,9 @@
     "url": "https://www.shiroikoibitopark.jp/",
     "coords": {
       "lat": 43.08861,
-      "lng": 141.27167
+      "lng": 141.27167,
+      "source": "wikidata",
+      "ref": "Q56963453"
     },
     "categories": [],
     "rss": [
@@ -782,7 +868,8 @@
     "url": "https://www.kamishihoro.jp/place/00000254",
     "coords": {
       "lat": 43.23009,
-      "lng": 143.29039
+      "lng": 143.29039,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -796,7 +883,9 @@
     "url": "https://www.kamishihoro.jp/page/00000140",
     "coords": {
       "lat": 43.58694,
-      "lng": 143.12917
+      "lng": 143.12917,
+      "source": "wikidata",
+      "ref": "Q11354739"
     },
     "categories": [],
     "rss": [
@@ -810,7 +899,9 @@
     "url": "https://kamishihoro.info/sg_detail.php?id=5",
     "coords": {
       "lat": 43.5791,
-      "lng": 143.12946
+      "lng": 143.12946,
+      "source": "osm",
+      "ref": "way/992336769"
     },
     "categories": [],
     "rss": [
@@ -836,7 +927,8 @@
     "url": "https://www.angeliquevoyage.com/",
     "coords": {
       "lat": 41.76795,
-      "lng": 140.70916
+      "lng": 140.70916,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -850,7 +942,9 @@
     "url": "https://www.hakobura.jp/spots/355",
     "coords": {
       "lat": 41.79694,
-      "lng": 140.75694
+      "lng": 140.75694,
+      "source": "wikidata",
+      "ref": "Q1196357"
     },
     "categories": [],
     "rss": [
@@ -864,7 +958,8 @@
     "url": "https://kodomonokuni.sakuraweb.com/",
     "coords": {
       "lat": 41.75688,
-      "lng": 140.71654
+      "lng": 140.71654,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -878,7 +973,9 @@
     "url": "https://shiraoi.net/see/kuttaralake/",
     "coords": {
       "lat": 42.5,
-      "lng": 141.18333
+      "lng": 141.18333,
+      "source": "wikidata",
+      "ref": "Q3214990"
     },
     "categories": [],
     "rss": [
@@ -892,7 +989,8 @@
     "url": "https://g.co/kgs/Nmw28Pr",
     "coords": {
       "lat": 42.46323,
-      "lng": 141.20778
+      "lng": 141.20778,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -906,7 +1004,8 @@
     "url": "https://nachunomori.jp/",
     "coords": {
       "lat": 42.46424,
-      "lng": 141.1986
+      "lng": 141.1986,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -920,7 +1019,8 @@
     "url": "https://www.mothers-egg.com/",
     "coords": {
       "lat": 42.56444,
-      "lng": 141.38119
+      "lng": 141.38119,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -934,7 +1034,9 @@
     "url": "http://www.pirikarera.com/",
     "coords": {
       "lat": 42.55943,
-      "lng": 141.36895
+      "lng": 141.36895,
+      "source": "osm",
+      "ref": "way/907618031"
     },
     "categories": [],
     "rss": [
@@ -948,7 +1050,9 @@
     "url": "https://hoshinoresorts.com/ja/hotels/kaiporoto/",
     "coords": {
       "lat": 42.56017,
-      "lng": 141.36186
+      "lng": 141.36186,
+      "source": "wikidata",
+      "ref": "Q141191394"
     },
     "categories": [],
     "rss": [
@@ -962,7 +1066,9 @@
     "url": "https://shiraoi.net/see/porotolake/",
     "coords": {
       "lat": 42.56456,
-      "lng": 141.36286
+      "lng": 141.36286,
+      "source": "wikidata",
+      "ref": "Q141213234"
     },
     "categories": [],
     "rss": [
@@ -976,7 +1082,8 @@
     "url": "https://www.hokkaidohotel.co.jp/",
     "coords": {
       "lat": 42.91018,
-      "lng": 143.19705
+      "lng": 143.19705,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -990,7 +1097,9 @@
     "url": "https://www.ryugetsu.co.jp/sweetpia",
     "coords": {
       "lat": 42.97466,
-      "lng": 143.17887
+      "lng": 143.17887,
+      "source": "osm",
+      "ref": "way/524345133"
     },
     "categories": [],
     "rss": [
@@ -1006,7 +1115,8 @@
     "url": "https://karch.jp/naitai.php",
     "coords": {
       "lat": 43.28652,
-      "lng": 143.1855
+      "lng": 143.1855,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1020,7 +1130,9 @@
     "url": "https://hokkaido.shibecha.jp/tawadaira",
     "coords": {
       "lat": 43.43691,
-      "lng": 144.58835
+      "lng": 144.58835,
+      "source": "osm",
+      "ref": "node/5603039928"
     },
     "categories": [],
     "rss": [
@@ -1034,7 +1146,8 @@
     "url": "https://www.instagram.com/explore/locations/300991808/marisanno-mu-chi-cha/",
     "coords": {
       "lat": 44.35991,
-      "lng": 143.33484
+      "lng": 143.33484,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1048,7 +1161,9 @@
     "url": "https://mombetsu.furusato-direct.jp/spot/37/",
     "coords": {
       "lat": 44.32769,
-      "lng": 143.37734
+      "lng": 143.37734,
+      "source": "osm",
+      "ref": "node/7185356140"
     },
     "categories": [],
     "rss": [
@@ -1062,7 +1177,9 @@
     "url": "https://www.instagram.com/tokkaricenter_official/",
     "coords": {
       "lat": 44.33358,
-      "lng": 143.37353
+      "lng": 143.37353,
+      "source": "wikidata",
+      "ref": "Q11292366"
     },
     "categories": [],
     "rss": [
@@ -1076,7 +1193,9 @@
     "url": "https://www.hokudai.ac.jp/fsc/bg/",
     "coords": {
       "lat": 43.06389,
-      "lng": 141.34265
+      "lng": 141.34265,
+      "source": "wikidata",
+      "ref": "Q2842754"
     },
     "categories": [],
     "rss": [
@@ -1090,7 +1209,9 @@
     "url": "https://aoao-sapporo.blue/",
     "coords": {
       "lat": 43.05776,
-      "lng": 141.35358
+      "lng": 141.35358,
+      "source": "osm",
+      "ref": "node/11422689477"
     },
     "categories": [],
     "rss": [
@@ -1104,7 +1225,8 @@
     "url": "https://www.marukoendh.com/",
     "coords": {
       "lat": 43.85588,
-      "lng": 141.52832
+      "lng": 141.52832,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1118,7 +1240,9 @@
     "url": "https://amaebi.life/factory/",
     "coords": {
       "lat": 44.35873,
-      "lng": 141.69331
+      "lng": 141.69331,
+      "source": "osm",
+      "ref": "node/7748170583"
     },
     "categories": [],
     "rss": [
@@ -1132,7 +1256,8 @@
     "url": "https://haboro.tv/gourmet/1978.html",
     "coords": {
       "lat": 44.35826,
-      "lng": 141.69292
+      "lng": 141.69292,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1146,7 +1271,8 @@
     "url": "https://nagatasengyoten.main.jp/",
     "coords": {
       "lat": 43.94177,
-      "lng": 141.65197
+      "lng": 141.65197,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1160,7 +1286,9 @@
     "url": "https://www.kiyosatokankou.com/sakuranotaki.html",
     "coords": {
       "lat": 43.73189,
-      "lng": 144.52308
+      "lng": 144.52308,
+      "source": "wikidata",
+      "ref": "Q22661164"
     },
     "categories": [],
     "rss": [
@@ -1174,7 +1302,9 @@
     "url": "https://papasland-satturu.com/",
     "coords": {
       "lat": 43.79064,
-      "lng": 144.53453
+      "lng": 144.53453,
+      "source": "wikidata",
+      "ref": "Q11641052"
     },
     "categories": [],
     "rss": [
@@ -1188,7 +1318,9 @@
     "url": "https://www.kawayu-eco-museum.com/mtiwo/",
     "coords": {
       "lat": 43.61028,
-      "lng": 144.43861
+      "lng": 144.43861,
+      "source": "wikidata",
+      "ref": "Q6921465"
     },
     "categories": [],
     "rss": [
@@ -1202,7 +1334,9 @@
     "url": "https://www.kawayu-onsen.com/",
     "coords": {
       "lat": 43.63778,
-      "lng": 144.43722
+      "lng": 144.43722,
+      "source": "wikidata",
+      "ref": "Q11478935"
     },
     "categories": [],
     "rss": [
@@ -1217,7 +1351,9 @@
     "url": "https://kita8theater.com/",
     "coords": {
       "lat": 43.0711,
-      "lng": 141.35358
+      "lng": 141.35358,
+      "source": "osm",
+      "ref": "node/13524193422"
     },
     "categories": [],
     "rss": [
@@ -1231,7 +1367,8 @@
     "url": "https://shiraoi.net/gourmet/kawashoizakaya/",
     "coords": {
       "lat": 42.55207,
-      "lng": 141.3584
+      "lng": 141.3584,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1245,7 +1382,9 @@
     "url": "https://otaru-aq.jp/",
     "coords": {
       "lat": 43.23681,
-      "lng": 141.01125
+      "lng": 141.01125,
+      "source": "wikidata",
+      "ref": "Q11261729"
     },
     "categories": [],
     "rss": [
@@ -1259,7 +1398,9 @@
     "url": "https://kamaei.co.jp/",
     "coords": {
       "lat": 43.19571,
-      "lng": 141.00507
+      "lng": 141.00507,
+      "source": "osm",
+      "ref": "node/9963279214"
     },
     "categories": [],
     "rss": [
@@ -1273,7 +1414,9 @@
     "url": "https://otaru.gr.jp/shop/otarucanal",
     "coords": {
       "lat": 43.19972,
-      "lng": 141.00167
+      "lng": 141.00167,
+      "source": "wikidata",
+      "ref": "Q10959355"
     },
     "categories": [],
     "rss": [
@@ -1287,7 +1430,9 @@
     "url": "https://www.hitsujigaoka.jp/",
     "coords": {
       "lat": 42.99917,
-      "lng": 141.39472
+      "lng": 141.39472,
+      "source": "wikidata",
+      "ref": "Q3348373"
     },
     "categories": [],
     "rss": [
@@ -1302,7 +1447,8 @@
     "url": "https://www.hibarido.jp/",
     "coords": {
       "lat": 43.05665,
-      "lng": 141.3574
+      "lng": 141.3574,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1316,7 +1462,9 @@
     "url": "https://www.instagram.com/honten_pf_sato_do/?hl=ja",
     "coords": {
       "lat": 43.05921,
-      "lng": 141.35536
+      "lng": 141.35536,
+      "source": "osm",
+      "ref": "node/12135446421"
     },
     "categories": [],
     "rss": [
@@ -1330,7 +1478,9 @@
     "url": "https://mt-moiwa.jp/",
     "coords": {
       "lat": 43.0269,
-      "lng": 141.3293
+      "lng": 141.3293,
+      "source": "wikidata",
+      "ref": "Q6922232"
     },
     "categories": [],
     "rss": [
@@ -1345,7 +1495,8 @@
     "url": "https://www.instagram.com/burgerindustrymaruyama/",
     "coords": {
       "lat": 43.05457,
-      "lng": 141.32645
+      "lng": 141.32645,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1359,7 +1510,8 @@
     "url": "https://share.google/IJ6zCDRFzc6lXRKj9",
     "coords": {
       "lat": 42.73506,
-      "lng": 140.87438
+      "lng": 140.87438,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1373,7 +1525,8 @@
     "url": "https://kashikoubou-monparis.com/",
     "coords": {
       "lat": 42.3228,
-      "lng": 140.99706
+      "lng": 140.99706,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1387,7 +1540,8 @@
     "url": "https://green-owl-hokkaido.com/ ",
     "coords": {
       "lat": 42.55231,
-      "lng": 141.35757
+      "lng": 141.35757,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1401,7 +1555,8 @@
     "url": "https://www.rakunoukan.com/icecreem-pudding/milk-pudding.html ",
     "coords": {
       "lat": 42.45904,
-      "lng": 141.11795
+      "lng": 141.11795,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1415,7 +1570,8 @@
     "url": "https://www.hogaja.com/ ",
     "coords": {
       "lat": 43.91234,
-      "lng": 144.45967
+      "lng": 144.45967,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1429,7 +1585,8 @@
     "url": "https://iwamizawa-kankou.jp/facility_post/725/",
     "coords": {
       "lat": 43.2054,
-      "lng": 141.77222
+      "lng": 141.77222,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1445,7 +1602,8 @@
     "url": "https://www.ja-hamanaka.or.jp/wp/archives/1928",
     "coords": {
       "lat": 43.13132,
-      "lng": 145.0282
+      "lng": 145.0282,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1459,7 +1617,8 @@
     "url": "https://share.google/E59oLGxUAamvBG33I",
     "coords": {
       "lat": 42.83065,
-      "lng": 141.67364
+      "lng": 141.67364,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1473,7 +1632,8 @@
     "url": "https://share.google/4ep7vVJnVXEeP8lcq",
     "coords": {
       "lat": 42.8192,
-      "lng": 141.6533
+      "lng": 141.6533,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1487,7 +1647,8 @@
     "url": "https://share.google/8ZxrZHq9jnKowia2Q",
     "coords": {
       "lat": 42.83583,
-      "lng": 141.66008
+      "lng": 141.66008,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1501,7 +1662,8 @@
     "url": "https://share.google/fGfEfHWLhWOGzgOoI",
     "coords": {
       "lat": 42.82442,
-      "lng": 141.65453
+      "lng": 141.65453,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1515,7 +1677,8 @@
     "url": "https://share.google/RHdzWHoxV8bxAC9cM",
     "coords": {
       "lat": 42.82085,
-      "lng": 141.65566
+      "lng": 141.65566,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1529,7 +1692,8 @@
     "url": "https://share.google/fAlF1sPGKuV2nFuht",
     "coords": {
       "lat": 42.82462,
-      "lng": 141.64789
+      "lng": 141.64789,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1543,7 +1707,9 @@
     "url": "https://www.salmonpark.com/",
     "coords": {
       "lat": 42.83389,
-      "lng": 141.65944
+      "lng": 141.65944,
+      "source": "wikidata",
+      "ref": "Q11641034"
     },
     "categories": [],
     "rss": [
@@ -1557,7 +1723,9 @@
     "url": "https://chitose-aq.jp/",
     "coords": {
       "lat": 42.83272,
-      "lng": 141.65917
+      "lng": 141.65917,
+      "source": "wikidata",
+      "ref": "Q11405627"
     },
     "categories": [],
     "rss": [
@@ -1571,7 +1739,8 @@
     "url": "https://www.sato-suisan.co.jp/shop-info/kukou.html",
     "coords": {
       "lat": 42.78801,
-      "lng": 141.68032
+      "lng": 141.68032,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1585,7 +1754,8 @@
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/141/",
     "coords": {
       "lat": 42.78795,
-      "lng": 141.68025
+      "lng": 141.68025,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1599,7 +1769,8 @@
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/66/",
     "coords": {
       "lat": 42.78738,
-      "lng": 141.68072
+      "lng": 141.68072,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1614,7 +1785,8 @@
     "url": "https://shop.laterre.com/collections/fermelaterre",
     "coords": {
       "lat": 43.60125,
-      "lng": 142.44452
+      "lng": 142.44452,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1628,7 +1800,8 @@
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/42/",
     "coords": {
       "lat": 42.78824,
-      "lng": 141.68057
+      "lng": 141.68057,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1642,7 +1815,8 @@
     "url": "https://share.google/FLB9lGz8WxkrRmb8w",
     "coords": {
       "lat": 44.80664,
-      "lng": 142.07407
+      "lng": 142.07407,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1656,7 +1830,9 @@
     "url": "https://www.north-hokkaido.com/spot/detail_1021.html",
     "coords": {
       "lat": 45.49092,
-      "lng": 141.89674
+      "lng": 141.89674,
+      "source": "osm",
+      "ref": "way/129393203"
     },
     "categories": [],
     "rss": [
@@ -1670,7 +1846,9 @@
     "url": "https://www.north-hokkaido.com/spot/detail_1018.html",
     "coords": {
       "lat": 45.52277,
-      "lng": 141.93665
+      "lng": 141.93665,
+      "source": "wikidata",
+      "ref": "Q389239"
     },
     "categories": [],
     "rss": [
@@ -1684,7 +1862,8 @@
     "url": "https://maps.app.goo.gl/ca63tvmaLR7hXenu6",
     "coords": {
       "lat": 45.52201,
-      "lng": 141.93755
+      "lng": 141.93755,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1698,7 +1877,9 @@
     "url": "https://www.north-hokkaido.com/spot/detail_1075.html",
     "coords": {
       "lat": 45.42022,
-      "lng": 141.68044
+      "lng": 141.68044,
+      "source": "wikidata",
+      "ref": "Q11404374"
     },
     "categories": [],
     "rss": [
@@ -1712,7 +1893,9 @@
     "url": "https://www.north-hokkaido.com/spot/detail_1110.html",
     "coords": {
       "lat": 45.17865,
-      "lng": 141.24192
+      "lng": 141.24192,
+      "source": "wikidata",
+      "ref": "Q2154758"
     },
     "categories": [],
     "rss": [
@@ -1726,7 +1909,9 @@
     "url": "https://www.north-hokkaido.com/spot/detail_1082.html",
     "coords": {
       "lat": 45.44975,
-      "lng": 141.64528
+      "lng": 141.64528,
+      "source": "wikidata",
+      "ref": "Q11645315"
     },
     "categories": [],
     "rss": [
@@ -1740,7 +1925,9 @@
     "url": "https://www.city.wakkanai.hokkaido.jp/suizokukan/",
     "coords": {
       "lat": 45.44933,
-      "lng": 141.64492
+      "lng": 141.64492,
+      "source": "wikidata",
+      "ref": "Q11596319"
     },
     "categories": [],
     "rss": [
@@ -1754,7 +1941,9 @@
     "url": "https://www.north-hokkaido.com/spot/detail_1009.html",
     "coords": {
       "lat": 45.11087,
-      "lng": 141.70392
+      "lng": 141.70392,
+      "source": "osm",
+      "ref": "way/263592532"
     },
     "categories": [],
     "rss": [
@@ -1768,7 +1957,9 @@
     "url": "https://toyotomi-onsen.com/",
     "coords": {
       "lat": 45.07361,
-      "lng": 141.83972
+      "lng": 141.83972,
+      "source": "wikidata",
+      "ref": "Q11633402"
     },
     "categories": [],
     "rss": [
@@ -1782,7 +1973,9 @@
     "url": "https://kawashimaryokan.co.jp/",
     "coords": {
       "lat": 45.07403,
-      "lng": 141.83945
+      "lng": 141.83945,
+      "source": "osm",
+      "ref": "way/577709929"
     },
     "categories": [],
     "rss": [
@@ -1796,7 +1989,8 @@
     "url": "https://www.iwanai-kanko.jp/iwanai_camp/",
     "coords": {
       "lat": 42.94755,
-      "lng": 140.50835
+      "lng": 140.50835,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1810,7 +2004,8 @@
     "url": "https://www.tomuraushionsen.com/",
     "coords": {
       "lat": 43.46007,
-      "lng": 142.87536
+      "lng": 142.87536,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1824,7 +2019,8 @@
     "url": "https://okushiba.net/okushibachan/",
     "coords": {
       "lat": 43.05745,
-      "lng": 141.30527
+      "lng": 141.30527,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1838,7 +2034,9 @@
     "url": "https://risunomori.com/",
     "coords": {
       "lat": 43.95617,
-      "lng": 144.21811
+      "lng": 144.21811,
+      "source": "osm",
+      "ref": "way/488301578"
     },
     "categories": [],
     "rss": [
@@ -1852,7 +2050,8 @@
     "url": "https://www.instagram.com/sapporotsukimiyu/",
     "coords": {
       "lat": 43.02664,
-      "lng": 141.40415
+      "lng": 141.40415,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1866,7 +2065,9 @@
     "url": "https://michinoeki-matsumae.jp/",
     "coords": {
       "lat": 41.42655,
-      "lng": 140.10718
+      "lng": 140.10718,
+      "source": "osm",
+      "ref": "way/493277763"
     },
     "categories": [],
     "rss": [
@@ -1880,7 +2081,9 @@
     "url": "https://www.kushiro-park.com/pages/72/",
     "coords": {
       "lat": 43.05792,
-      "lng": 144.19661
+      "lng": 144.19661,
+      "source": "wikidata",
+      "ref": "Q22677838"
     },
     "categories": [],
     "rss": [
@@ -1894,7 +2097,8 @@
     "url": "https://bakkai.com/",
     "coords": {
       "lat": 45.31032,
-      "lng": 141.62089
+      "lng": 141.62089,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1908,7 +2112,8 @@
     "url": "https://share.google/jESfXZUspcMngQQeD",
     "coords": {
       "lat": 43.85741,
-      "lng": 141.52574
+      "lng": 141.52574,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1922,7 +2127,9 @@
     "url": "https://nixe-aqua.com/",
     "coords": {
       "lat": 42.45497,
-      "lng": 141.18219
+      "lng": 141.18219,
+      "source": "wikidata",
+      "ref": "Q11579106"
     },
     "categories": [],
     "rss": [
@@ -1936,7 +2143,9 @@
     "url": "https://edo-trip.jp/",
     "coords": {
       "lat": 42.46389,
-      "lng": 141.16067
+      "lng": 141.16067,
+      "source": "wikidata",
+      "ref": "Q11579107"
     },
     "categories": [],
     "rss": [
@@ -1950,7 +2159,8 @@
     "url": "https://www.shimokawa-time.net/sightseeingspot/%E4%B8%87%E9%87%8C%E9%95%B7%E5%9F%8E%E3%83%BB%E6%A1%9C%E3%83%B6%E4%B8%98%E5%85%AC%E5%9C%92/",
     "coords": {
       "lat": 44.29432,
-      "lng": 142.62762
+      "lng": 142.62762,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1964,7 +2174,8 @@
     "url": "https://www.instagram.com/bakery.hukahuka/",
     "coords": {
       "lat": 43.20101,
-      "lng": 141.76248
+      "lng": 141.76248,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -1978,7 +2189,9 @@
     "url": null,
     "coords": {
       "lat": 43.16444,
-      "lng": 145.51528
+      "lng": 145.51528,
+      "source": "wikidata",
+      "ref": "Q11620656"
     },
     "categories": [],
     "rss": [
@@ -1992,7 +2205,9 @@
     "url": "https://sarufutsu.jp/sightseeing/%E3%82%A8%E3%82%B5%E3%83%8C%E3%82%AB%E7%B7%9A/",
     "coords": {
       "lat": 45.19212,
-      "lng": 142.30993
+      "lng": 142.30993,
+      "source": "osm",
+      "ref": "way/151807942"
     },
     "categories": [],
     "rss": [
@@ -2006,7 +2221,8 @@
     "url": "https://tsumura-seimen.co.jp/",
     "coords": {
       "lat": 43.78771,
-      "lng": 143.85169
+      "lng": 143.85169,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2020,7 +2236,8 @@
     "url": "https://tumugu.tsumura-seimen.co.jp/",
     "coords": {
       "lat": 43.7877,
-      "lng": 143.85169
+      "lng": 143.85169,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2035,7 +2252,9 @@
     "url": "https://www.town.yoichi.hokkaido.jp/machi/syoukai/fugoppe.html",
     "coords": {
       "lat": 43.19508,
-      "lng": 140.83833
+      "lng": 140.83833,
+      "source": "wikidata",
+      "ref": "Q11333073"
     },
     "categories": [],
     "rss": [
@@ -2049,7 +2268,9 @@
     "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
     "coords": {
       "lat": 43.76805,
-      "lng": 142.47978
+      "lng": 142.47978,
+      "source": "wikidata",
+      "ref": "Q993926"
     },
     "categories": [],
     "rss": [
@@ -2063,7 +2284,9 @@
     "url": "https://www.city.asahikawa.hokkaido.jp/science/",
     "coords": {
       "lat": 43.75631,
-      "lng": 142.3705
+      "lng": 142.3705,
+      "source": "wikidata",
+      "ref": "Q11511737"
     },
     "categories": [],
     "rss": [
@@ -2077,7 +2300,8 @@
     "url": "https://pudding-taba.com/",
     "coords": {
       "lat": 43.78501,
-      "lng": 142.34228
+      "lng": 142.34228,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2091,7 +2315,8 @@
     "url": "https://www.ginneko.co.jp/",
     "coords": {
       "lat": 43.77007,
-      "lng": 142.36085
+      "lng": 142.36085,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2105,7 +2330,8 @@
     "url": "https://www.biei-hokkaido.jp/ja/facility/okanokura",
     "coords": {
       "lat": 43.59216,
-      "lng": 142.46384
+      "lng": 142.46384,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2120,7 +2346,8 @@
     "url": "https://daikoku-jgs.com/free/asahikawa",
     "coords": {
       "lat": 43.76943,
-      "lng": 142.35728
+      "lng": 142.35728,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2134,7 +2361,9 @@
     "url": "https://hokkaido-michinoeki.jp/michinoeki/2390/",
     "coords": {
       "lat": 43.6995,
-      "lng": 142.07067
+      "lng": 142.07067,
+      "source": "wikidata",
+      "ref": "Q11641071"
     },
     "categories": [],
     "rss": [
@@ -2148,7 +2377,8 @@
     "url": "https://www.city.fukagawa.lg.jp/kankou/pages2/ne5dau00000007gq.html",
     "coords": {
       "lat": 43.69951,
-      "lng": 142.07073
+      "lng": 142.07073,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2162,7 +2392,8 @@
     "url": "https://gosh-coffee.com/",
     "coords": {
       "lat": 43.53895,
-      "lng": 142.44319
+      "lng": 142.44319,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2176,7 +2407,8 @@
     "url": "https://www.instagram.com/okuizumi_s/",
     "coords": {
       "lat": 43.67908,
-      "lng": 142.54185
+      "lng": 142.54185,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2190,7 +2422,8 @@
     "url": "https://www.instagram.com/chamise_higashikawa/",
     "coords": {
       "lat": 43.69025,
-      "lng": 142.52126
+      "lng": 142.52126,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2204,7 +2437,9 @@
     "url": "https://higashikawa-town.jp/CENTPURE",
     "coords": {
       "lat": 43.69874,
-      "lng": 142.50745
+      "lng": 142.50745,
+      "source": "osm",
+      "ref": "way/471184731"
     },
     "categories": [],
     "rss": [
@@ -2218,7 +2453,8 @@
     "url": "http://tonakai-farm.com/",
     "coords": {
       "lat": 45.04087,
-      "lng": 141.86108
+      "lng": 141.86108,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2232,7 +2468,9 @@
     "url": "https://iburi.net/murosui/index.html",
     "coords": {
       "lat": 42.33975,
-      "lng": 140.94375
+      "lng": 140.94375,
+      "source": "wikidata",
+      "ref": "Q11480658"
     },
     "categories": [],
     "rss": [
@@ -2246,7 +2484,9 @@
     "url": "https://www.letao-brand.jp/shop/letao/",
     "coords": {
       "lat": 43.19131,
-      "lng": 141.00744
+      "lng": 141.00744,
+      "source": "osm",
+      "ref": "way/525978314"
     },
     "categories": [],
     "rss": [
@@ -2260,7 +2500,9 @@
     "url": "http://otaru-sankaku.com/",
     "coords": {
       "lat": 43.19906,
-      "lng": 140.99392
+      "lng": 140.99392,
+      "source": "wikidata",
+      "ref": "Q108764479"
     },
     "categories": [],
     "rss": [
@@ -2274,7 +2516,9 @@
     "url": "https://kitaichiglass.co.jp/",
     "coords": {
       "lat": 43.19154,
-      "lng": 141.0073
+      "lng": 141.0073,
+      "source": "osm",
+      "ref": "node/1256671118"
     },
     "categories": [],
     "rss": [
@@ -2288,7 +2532,8 @@
     "url": "https://kitaichiglass.co.jp/kitaichihall/",
     "coords": {
       "lat": 43.19222,
-      "lng": 141.00732
+      "lng": 141.00732,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2302,7 +2547,9 @@
     "url": "https://rusutsu.com/",
     "coords": {
       "lat": 42.74968,
-      "lng": 140.90329
+      "lng": 140.90329,
+      "source": "wikidata",
+      "ref": "Q7382688"
     },
     "categories": [],
     "rss": [
@@ -2316,7 +2563,8 @@
     "url": "https://midorinokaze-resort.com/",
     "coords": {
       "lat": 42.62415,
-      "lng": 141.02567
+      "lng": 141.02567,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2330,7 +2578,8 @@
     "url": "https://www.instagram.com/currynoko_kuroshio_/?hl=ja",
     "coords": {
       "lat": 43.06057,
-      "lng": 141.3564
+      "lng": 141.3564,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2344,7 +2593,8 @@
     "url": "https://share.google/J3s8L5QhXjBkHQ92p",
     "coords": {
       "lat": 43.07926,
-      "lng": 141.35415
+      "lng": 141.35415,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2358,7 +2608,8 @@
     "url": "https://share.google/X2ocFOrkrlabiQqTF",
     "coords": {
       "lat": 43.06603,
-      "lng": 141.35025
+      "lng": 141.35025,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2372,7 +2623,8 @@
     "url": "https://makaritei.com/",
     "coords": {
       "lat": 43.05819,
-      "lng": 141.35149
+      "lng": 141.35149,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2386,7 +2638,9 @@
     "url": "http://www.syakotan.net/maruyamakyoujyu/",
     "coords": {
       "lat": 43.05352,
-      "lng": 141.3261
+      "lng": 141.3261,
+      "source": "osm",
+      "ref": "node/9837656741"
     },
     "categories": [],
     "rss": [
@@ -2400,7 +2654,9 @@
     "url": "https://www.f-sugihara.com/",
     "coords": {
       "lat": 43.05782,
-      "lng": 141.30745
+      "lng": 141.30745,
+      "source": "osm",
+      "ref": "node/6535980554"
     },
     "categories": [],
     "rss": [
@@ -2414,7 +2670,8 @@
     "url": "https://northplainfarm.co.jp/wp/",
     "coords": {
       "lat": 44.45791,
-      "lng": 143.09792
+      "lng": 143.09792,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2428,7 +2685,9 @@
     "url": "https://o-tower.co.jp/okhotsktower.html",
     "coords": {
       "lat": 44.33685,
-      "lng": 143.38077
+      "lng": 143.38077,
+      "source": "osm",
+      "ref": "way/1062351201"
     },
     "categories": [],
     "rss": [
@@ -2442,7 +2701,9 @@
     "url": "https://town.takinoue.hokkaido.jp/shokai/shisetsu/kankou/takinouekouen.html",
     "coords": {
       "lat": 44.19716,
-      "lng": 143.07673
+      "lng": 143.07673,
+      "source": "osm",
+      "ref": "way/426337396"
     },
     "categories": [],
     "rss": [
@@ -2456,7 +2717,9 @@
     "url": "https://engaru-mori-no-okhotsk.jp/",
     "coords": {
       "lat": 44.02214,
-      "lng": 143.49656
+      "lng": 143.49656,
+      "source": "wikidata",
+      "ref": "Q78620619"
     },
     "categories": [],
     "rss": [
@@ -2470,7 +2733,9 @@
     "url": "https://engaru.jp/tourism/page.php?id=431",
     "coords": {
       "lat": 43.93142,
-      "lng": 143.33614
+      "lng": 143.33614,
+      "source": "wikidata",
+      "ref": "Q11368387"
     },
     "categories": [],
     "rss": [
@@ -2484,7 +2749,9 @@
     "url": "https://www.farm-tomita.co.jp/",
     "coords": {
       "lat": 43.41889,
-      "lng": 142.42658
+      "lng": 142.42658,
+      "source": "wikidata",
+      "ref": "Q10954584"
     },
     "categories": [],
     "rss": [
@@ -2498,7 +2765,9 @@
     "url": "https://www.miyama-ap.com/",
     "coords": {
       "lat": 43.51713,
-      "lng": 142.44925
+      "lng": 142.44925,
+      "source": "osm",
+      "ref": "node/4712633328"
     },
     "categories": [],
     "rss": [
@@ -2512,7 +2781,9 @@
     "url": "https://www.furano-cheese.jp/",
     "coords": {
       "lat": 43.32068,
-      "lng": 142.37721
+      "lng": 142.37721,
+      "source": "osm",
+      "ref": "node/3080114647"
     },
     "categories": [],
     "rss": [
@@ -2526,7 +2797,9 @@
     "url": "https://marche.furano.jp/",
     "coords": {
       "lat": 43.34222,
-      "lng": 142.38694
+      "lng": 142.38694,
+      "source": "wikidata",
+      "ref": "Q23954838"
     },
     "categories": [],
     "rss": [
@@ -2540,7 +2813,9 @@
     "url": "https://www.goryokaku-tower.co.jp/",
     "coords": {
       "lat": 41.79469,
-      "lng": 140.754
+      "lng": 140.754,
+      "source": "wikidata",
+      "ref": "Q17222936"
     },
     "categories": [],
     "rss": [
@@ -2554,7 +2829,9 @@
     "url": "https://www.taie1965.com/",
     "coords": {
       "lat": 43.32006,
-      "lng": 145.56213
+      "lng": 145.56213,
+      "source": "osm",
+      "ref": "node/5676981612"
     },
     "categories": [],
     "rss": [
@@ -2568,7 +2845,9 @@
     "url": "https://www.kaminokuni.com/",
     "coords": {
       "lat": 41.8084,
-      "lng": 140.0953
+      "lng": 140.0953,
+      "source": "osm",
+      "ref": "way/561540110"
     },
     "categories": [],
     "rss": [
@@ -2582,7 +2861,8 @@
     "url": "https://senshuan.co.jp/northman/",
     "coords": {
       "lat": 43.05756,
-      "lng": 141.35839
+      "lng": 141.35839,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2596,7 +2876,9 @@
     "url": "https://betsukai.jp/kanko/kanko_spot/keikan_spot/10kei/todowara/",
     "coords": {
       "lat": 43.58101,
-      "lng": 145.32852
+      "lng": 145.32852,
+      "source": "wikidata",
+      "ref": "Q11321308"
     },
     "categories": [],
     "rss": [
@@ -2610,7 +2892,8 @@
     "url": "・はねもん屋（札幌市）",
     "coords": {
       "lat": 43.06284,
-      "lng": 141.35185
+      "lng": 141.35185,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2624,7 +2907,8 @@
     "url": "http://otaru-naruto.jp/naruto/",
     "coords": {
       "lat": 43.20028,
-      "lng": 140.99511
+      "lng": 140.99511,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2638,7 +2922,9 @@
     "url": "https://www.city.kushiro.lg.jp/museum/",
     "coords": {
       "lat": 42.97444,
-      "lng": 144.40343
+      "lng": 144.40343,
+      "source": "osm",
+      "ref": "way/104783369"
     },
     "categories": [],
     "rss": [
@@ -2652,7 +2938,9 @@
     "url": "https://ja.kushiro-lakeakan.com/overview/23739/",
     "coords": {
       "lat": 43.07175,
-      "lng": 144.38856
+      "lng": 144.38856,
+      "source": "wikidata",
+      "ref": "Q11648300"
     },
     "categories": [],
     "rss": [
@@ -2666,7 +2954,8 @@
     "url": "https://www.sennosuke.net/pukupuku/",
     "coords": {
       "lat": 43.00677,
-      "lng": 144.40431
+      "lng": 144.40431,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2680,7 +2969,9 @@
     "url": "http://www.renga.jp/",
     "coords": {
       "lat": 42.98246,
-      "lng": 144.38269
+      "lng": 144.38269,
+      "source": "osm",
+      "ref": "way/531720975"
     },
     "categories": [],
     "rss": [
@@ -2694,7 +2985,9 @@
     "url": "https://www.kiyosatokankou.com/kaminokoike.html",
     "coords": {
       "lat": 43.64528,
-      "lng": 144.55028
+      "lng": 144.55028,
+      "source": "wikidata",
+      "ref": "Q11588633"
     },
     "categories": [],
     "rss": [
@@ -2708,7 +3001,8 @@
     "url": "https://www.hokkaido-airports.com/ja/new-chitose/spend/shop/17/",
     "coords": {
       "lat": 42.78878,
-      "lng": 141.68111
+      "lng": 141.68111,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2722,7 +3016,9 @@
     "url": "https://www.sapporo.travel/spot/facility/nakajima_park/",
     "coords": {
       "lat": 43.04735,
-      "lng": 141.35438
+      "lng": 141.35438,
+      "source": "wikidata",
+      "ref": "Q5371866"
     },
     "categories": [],
     "rss": [
@@ -2736,7 +3032,8 @@
     "url": "https://www.s-sandwich.com/",
     "coords": {
       "lat": 43.04944,
-      "lng": 141.34583
+      "lng": 141.34583,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2750,7 +3047,8 @@
     "url": "https://www.tachibana-coffee.com/",
     "coords": {
       "lat": 42.67388,
-      "lng": 141.10708
+      "lng": 141.10708,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2764,7 +3062,9 @@
     "url": "https://visit-abashiri.jp/scenery/ab85b317b07f8abd9ba4c196ebddea9a9ddd65c2.html",
     "coords": {
       "lat": 44.06667,
-      "lng": 144.15
+      "lng": 144.15,
+      "source": "wikidata",
+      "ref": "Q5371411"
     },
     "categories": [],
     "rss": [
@@ -2778,7 +3078,8 @@
     "url": "https://www.instagram.com/udonnext.abashiri/",
     "coords": {
       "lat": 44.0031,
-      "lng": 144.23087
+      "lng": 144.23087,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2792,7 +3093,8 @@
     "url": "https://visit-abashiri.jp/meal/4f801b02ac431204d8644ef1275d3def468aa470.html",
     "coords": {
       "lat": 43.96656,
-      "lng": 144.2284
+      "lng": 144.2284,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2806,7 +3108,9 @@
     "url": "https://www.atca.jp/kankouspoy/%E5%B0%B1%E5%AE%9F%E3%81%AE%E4%B8%98/",
     "coords": {
       "lat": 43.63056,
-      "lng": 142.49667
+      "lng": 142.49667,
+      "source": "wikidata",
+      "ref": "Q11464828"
     },
     "categories": [],
     "rss": [
@@ -2820,7 +3124,9 @@
     "url": "http://shiga1917.com/",
     "coords": {
       "lat": 43.84787,
-      "lng": 143.93726
+      "lng": 143.93726,
+      "source": "osm",
+      "ref": "way/478661257"
     },
     "categories": [],
     "rss": [
@@ -2834,7 +3140,9 @@
     "url": "https://www.city.kitami.lg.jp/administration/education/detail.php?content=9567",
     "coords": {
       "lat": 43.79972,
-      "lng": 143.89389
+      "lng": 143.89389,
+      "source": "wikidata",
+      "ref": "Q22118516"
     },
     "categories": [],
     "rss": [
@@ -2848,7 +3156,8 @@
     "url": "https://www.hokkaido-airports.com/ja/memanbetsu/spend/shop/restaurant-soranowa/",
     "coords": {
       "lat": 43.88196,
-      "lng": 144.15891
+      "lng": 144.15891,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2862,7 +3171,8 @@
     "url": "https://shiraoi.net/porotomintar/",
     "coords": {
       "lat": 42.55657,
-      "lng": 141.36197
+      "lng": 141.36197,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2876,7 +3186,8 @@
     "url": "https://kanko.rausu-town.jp/spots/view/28 ",
     "coords": {
       "lat": 44.03189,
-      "lng": 145.15557
+      "lng": 145.15557,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2890,7 +3201,8 @@
     "url": "https://www.masyuko.or.jp/enjoy/kotannoyu/",
     "coords": {
       "lat": 43.56476,
-      "lng": 144.34135
+      "lng": 144.34135,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2904,7 +3216,9 @@
     "url": "https://www.yunni-spa.com/",
     "coords": {
       "lat": 42.99769,
-      "lng": 141.77664
+      "lng": 141.77664,
+      "source": "wikidata",
+      "ref": "Q11577541"
     },
     "categories": [],
     "rss": [
@@ -2918,7 +3232,9 @@
     "url": "https://www.heidi-farm.com/",
     "coords": {
       "lat": 42.97106,
-      "lng": 141.73247
+      "lng": 141.73247,
+      "source": "osm",
+      "ref": "node/4776284126"
     },
     "categories": [],
     "rss": [
@@ -2932,7 +3248,9 @@
     "url": "https://bikkyatelier3more.wixsite.com/atelier3more",
     "coords": {
       "lat": 44.73765,
-      "lng": 142.19605
+      "lng": 142.19605,
+      "source": "osm",
+      "ref": "way/965858038"
     },
     "categories": [],
     "rss": [
@@ -2946,7 +3264,8 @@
     "url": "https://www.instagram.com/ekisoba.otoineppu/",
     "coords": {
       "lat": 44.72904,
-      "lng": 142.25992
+      "lng": 142.25992,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2960,7 +3279,8 @@
     "url": "https://www.viva-alpaca.jp/",
     "coords": {
       "lat": 44.10374,
-      "lng": 142.39668
+      "lng": 142.39668,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2974,7 +3294,8 @@
     "url": "https://mochigome.jp/eki/",
     "coords": {
       "lat": 44.28738,
-      "lng": 142.41386
+      "lng": 142.41386,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -2988,7 +3309,8 @@
     "url": "https://hitsujitokumo.net/hitsujikainoie.html",
     "coords": {
       "lat": 44.17508,
-      "lng": 142.36078
+      "lng": 142.36078,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3002,7 +3324,9 @@
     "url": "https://www.kamishihoro.jp/place/00000072",
     "coords": {
       "lat": 43.41556,
-      "lng": 143.18917
+      "lng": 143.18917,
+      "source": "wikidata",
+      "ref": "Q11315863"
     },
     "categories": [],
     "rss": [
@@ -3016,7 +3340,8 @@
     "url": "https://1riki.jp/",
     "coords": {
       "lat": 43.09088,
-      "lng": 141.34256
+      "lng": 141.34256,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3030,7 +3355,8 @@
     "url": "https://www.ja-doutouasahi.or.jp/local/%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%8F%E3%82%A6%E3%82%B9/",
     "coords": {
       "lat": 43.38519,
-      "lng": 145.13042
+      "lng": 145.13042,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3044,7 +3370,8 @@
     "url": "https://www.kushiro-shitsugen-np.jp/kansatu/onnenaiv/",
     "coords": {
       "lat": 43.11025,
-      "lng": 144.32731
+      "lng": 144.32731,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3058,7 +3385,8 @@
     "url": "https://www.e-ippei.com/",
     "coords": {
       "lat": 42.35294,
-      "lng": 141.01604
+      "lng": 141.01604,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3072,7 +3400,8 @@
     "url": "https://share.google/4s7lTNVUlWWT6umR5",
     "coords": {
       "lat": 42.37161,
-      "lng": 141.05835
+      "lng": 141.05835,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3086,7 +3415,9 @@
     "url": "https://muro-kanko.com/eat-buy/mutekirou.html",
     "coords": {
       "lat": 42.33811,
-      "lng": 140.93233
+      "lng": 140.93233,
+      "source": "osm",
+      "ref": "way/360098202"
     },
     "categories": [],
     "rss": [
@@ -3100,7 +3431,8 @@
     "url": "https://muro-kanko.com/eat-buy/wasabi.html",
     "coords": {
       "lat": 42.34932,
-      "lng": 141.02058
+      "lng": 141.02058,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3114,7 +3446,9 @@
     "url": "https://restaurant-nonchalant.com/",
     "coords": {
       "lat": 42.33091,
-      "lng": 140.96589
+      "lng": 140.96589,
+      "source": "osm",
+      "ref": "way/360100927"
     },
     "categories": [],
     "rss": [
@@ -3128,7 +3462,8 @@
     "url": "https://share.google/G5z23Ow0DgW3b4eWM",
     "coords": {
       "lat": 42.35554,
-      "lng": 141.04207
+      "lng": 141.04207,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3142,7 +3477,8 @@
     "url": "https://www.instagram.com/nozaki1949/",
     "coords": {
       "lat": 42.31769,
-      "lng": 140.97204
+      "lng": 140.97204,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3156,7 +3492,8 @@
     "url": "https://www.instagram.com/yakitori_nokaoi/",
     "coords": {
       "lat": 42.35151,
-      "lng": 141.0218
+      "lng": 141.0218,
+      "source": "manual"
     },
     "categories": [],
     "rss": [
@@ -3170,7 +3507,9 @@
     "url": null,
     "coords": {
       "lat": 43.06459,
-      "lng": 141.35089
+      "lng": 141.35089,
+      "source": "osm",
+      "ref": "node/13005843034"
     },
     "categories": [],
     "rss": []
@@ -3182,7 +3521,9 @@
     "url": null,
     "coords": {
       "lat": 43.88,
-      "lng": 144.14819
+      "lng": 144.14819,
+      "source": "wikidata",
+      "ref": "Q7040377"
     },
     "categories": [],
     "rss": []
@@ -3194,7 +3535,9 @@
     "url": null,
     "coords": {
       "lat": 43.71583,
-      "lng": 141.52306
+      "lng": 141.52306,
+      "source": "wikidata",
+      "ref": "Q6923625"
     },
     "categories": [],
     "rss": []
@@ -3206,7 +3549,8 @@
     "url": null,
     "coords": {
       "lat": 44.01377,
-      "lng": 145.18952
+      "lng": 145.18952,
+      "source": "manual"
     },
     "categories": [],
     "rss": []
@@ -3218,7 +3562,9 @@
     "url": null,
     "coords": {
       "lat": 45.31686,
-      "lng": 141.64456
+      "lng": 141.64456,
+      "source": "wikidata",
+      "ref": "Q4849467"
     },
     "categories": [],
     "rss": []
@@ -3230,7 +3576,8 @@
     "url": null,
     "coords": {
       "lat": 43.05608,
-      "lng": 141.35096
+      "lng": 141.35096,
+      "source": "manual"
     },
     "categories": [],
     "rss": []
@@ -3242,7 +3589,9 @@
     "url": null,
     "coords": {
       "lat": 43.34524,
-      "lng": 142.39121
+      "lng": 142.39121,
+      "source": "osm",
+      "ref": "node/4931127322"
     },
     "categories": [],
     "rss": []
@@ -3254,7 +3603,8 @@
     "url": "https://www.lake-hill.com",
     "coords": {
       "lat": 42.61549,
-      "lng": 140.78639
+      "lng": 140.78639,
+      "source": "manual"
     },
     "categories": [],
     "rss": []
@@ -3266,7 +3616,9 @@
     "url": null,
     "coords": {
       "lat": 44.13703,
-      "lng": 141.65497
+      "lng": 141.65497,
+      "source": "wikidata",
+      "ref": "Q11640693"
     },
     "categories": [],
     "rss": []
@@ -3278,7 +3630,8 @@
     "url": "https://www.instagram.com/kihen_wine",
     "coords": {
       "lat": 43.1863,
-      "lng": 140.79421
+      "lng": 140.79421,
+      "source": "manual"
     },
     "categories": [],
     "rss": []
@@ -3290,7 +3643,9 @@
     "url": "https://www.jrhokkaido.co.jp/okhotsk/kitahama.html",
     "coords": {
       "lat": 43.9584,
-      "lng": 144.353
+      "lng": 144.353,
+      "source": "wikidata",
+      "ref": "Q6417718"
     },
     "categories": [],
     "rss": []
@@ -3302,7 +3657,9 @@
     "url": null,
     "coords": {
       "lat": 44.11437,
-      "lng": 142.13859
+      "lng": 142.13859,
+      "source": "osm",
+      "ref": "node/7409905212"
     },
     "categories": [],
     "rss": []
@@ -3314,7 +3671,8 @@
     "url": null,
     "coords": {
       "lat": 45.16327,
-      "lng": 141.14237
+      "lng": 141.14237,
+      "source": "manual"
     },
     "categories": [],
     "rss": []
@@ -3326,7 +3684,8 @@
     "url": "https://odajimasuisan-hakodate.com/",
     "coords": {
       "lat": 41.77422,
-      "lng": 140.70137
+      "lng": 140.70137,
+      "source": "manual"
     },
     "categories": [],
     "rss": []
@@ -3338,7 +3697,9 @@
     "url": "https://engaru-cci.jp/products-yoshikawa/",
     "coords": {
       "lat": 44.0612,
-      "lng": 143.5245
+      "lng": 143.5245,
+      "source": "osm",
+      "ref": "node/12770295862"
     },
     "categories": [],
     "rss": []
@@ -3350,7 +3711,9 @@
     "url": "https://www.bluepond.jp/",
     "coords": {
       "lat": 43.06758,
-      "lng": 141.34931
+      "lng": 141.34931,
+      "source": "wikidata",
+      "ref": "Q116771250"
     },
     "categories": [],
     "rss": []
@@ -3362,7 +3725,8 @@
     "url": "https://www.koshika.co.jp/",
     "coords": {
       "lat": 45.42035,
-      "lng": 141.67336
+      "lng": 141.67336,
+      "source": "manual"
     },
     "categories": [],
     "rss": []
