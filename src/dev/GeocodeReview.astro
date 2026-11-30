@@ -91,13 +91,15 @@ import 'maplibre-gl/dist/maplibre-gl.css';
   import { INITIAL_BOUNDS, MAP_STYLE_URL } from '../config';
 
   type Coords = { lat: number; lng: number };
-  type Candidate = Coords & { source: string; ref: string; label: string };
+  type Candidate = Coords & { source: string; ref: string; label: string; detail?: string | null };
   type Accept = number | Coords | false | null;
   type Entry = { name: string; region?: string; candidates: Candidate[]; accept: Accept };
 
   const API = '/__geocode';
   const $ = (id: string) => document.getElementById(id)!;
   const round5 = (n: number) => Math.round(n * 1e5) / 1e5;
+  // 候補の名前と説明は Wikidata・OSM の文字列のため HTML として解釈させない
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
   const refUrl = (c: Candidate) =>
     c.source === 'wikidata' ? `https://www.wikidata.org/wiki/${c.ref}` : `https://www.openstreetmap.org/${c.ref}`;
 
@@ -158,7 +160,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 
     const items = entry.candidates.map((c, i) => {
       const li = document.createElement('li');
-      li.innerHTML = `<button aria-pressed="${accept === i}">#${i} 採用</button> ${c.label}（${c.source}） <a href="${refUrl(c)}" target="_blank" rel="noopener">${c.ref}</a>`;
+      li.innerHTML = `<button aria-pressed="${accept === i}">#${i} 採用</button> ${esc(c.label)}（${c.source}）${c.detail ? ` <small>${esc(c.detail)}</small>` : ''} <a href="${refUrl(c)}" target="_blank" rel="noopener">${c.ref}</a>`;
       li.querySelector('button')!.onclick = () => save(i);
       return li;
     });

@@ -65,13 +65,15 @@ const episodesOf = (id: string, key: 'spotIds' | 'otherIds') =>
 
 const airportCoords = new Map(airportsJson.map(({ iata, lat, lng }) => [iata, { lat, lng }]));
 
+const latLng = (coords: Coords | null): Coords | null => coords && { lat: coords.lat, lng: coords.lng };
+
 const spots = spotsJson
   .map(({ rss, ...spot }) => {
     const airport = 'airport' in spot ? (spot.airport as string) : undefined;
     return {
       ...spot,
       airport,
-      coords: airport ? (airportCoords.get(airport) ?? null) : (spot.coords as Coords | null),
+      coords: airport ? (airportCoords.get(airport) ?? null) : latLng(spot.coords as Coords | null),
       episodes: episodesOf(spot.id, 'spotIds'),
     };
   })
