@@ -24,7 +24,7 @@ ON-AIRDO マップに関心を持っていただき、ありがとうござい�
 |---|---|
 | どれでも | `npm run check`（型チェック）、`npm run build` |
 | `scripts/` | `npm test` |
-| `data/` を手で直した | `npm run data:check` |
+| `data/` を手で直した | `npm run data:check -- --require-coords` |
 
 プルリクエストには、何を、なぜ変えたかを書いてください。見た目が変わるときは、スクリーンショットがあると助かります。
 
