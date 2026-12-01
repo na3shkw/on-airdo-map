@@ -2,5 +2,7 @@
   "name": "on-airdo-map",
   "compatibility_date": "2026-11-01",
   "assets": { "directory": "./dist" },
+  "workers_dev": false,
+  "preview_urls": true,
   "previews": {}
 }
