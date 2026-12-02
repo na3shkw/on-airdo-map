@@ -178,20 +178,25 @@ export function checkCoords({ spots }) {
   return spots.filter((spot) => !spot.coords && !spot.airport).map((spot) => `座標が未確定: ${spot.id} ${spot.name}`);
 }
 
-// 座標の出典の記録（geocode-candidates.json の applied）と、spots.json の座標が合わないスポット。
-// 出典はライセンスの表示（OSM 由来かどうか）の根拠なので、座標を手で直したら applied も直す。
-// 記録のないスポット（座標を直接書いたもの）は調べない
-export function checkCoordSources({ spots, geocode = {} }) {
-  const same = (a, b) => Math.abs(a.lat - b.lat) < 1e-5 && Math.abs(a.lng - b.lng) < 1e-5;
+// 座標の出典（coords の source・ref）が書かれていないか、形が正しくないスポット。
+// 出典はライセンスの表示（OSM 由来かどうか）の根拠なので、座標には必ず書く。
+const REF_FORMATS = { osm: /^(node|way|relation)\/\d+$/, wikidata: /^Q\d+$/ };
+export function checkCoordSources({ spots }) {
   const errors = [];
   for (const spot of spots) {
-    const entry = geocode[spot.id];
-    if (!spot.coords || !entry?.applied) continue;
-    const { source, ref } = entry.applied;
-    const chosen =
-      source === 'manual' ? entry.accept : entry.candidates?.find((c) => c.source === source && c.ref === ref);
-    if (!chosen || !same(spot.coords, chosen)) {
-      errors.push(`座標が出典の記録（geocode-candidates.json の applied）と合わない: ${spot.id} ${spot.name}`);
+    const { coords } = spot;
+    if (!coords) continue;
+    const label = `${spot.id} ${spot.name}`;
+    if (typeof coords.lat !== 'number' || typeof coords.lng !== 'number') {
+      errors.push(`座標の lat・lng が数値でない: ${label}`);
+    }
+    const { source, ref } = coords;
+    if (source === 'manual') {
+      if (ref !== undefined) errors.push(`手で決めた座標（manual）に ref は書かない: ${label}`);
+    } else if (Object.hasOwn(REF_FORMATS, source ?? '')) {
+      if (!REF_FORMATS[source].test(ref ?? '')) errors.push(`座標の ref が ${source} の形でない: ${label}`);
+    } else {
+      errors.push(`座標の出典（source）がない、または osm・wikidata・manual でない: ${label}`);
     }
   }
   return errors;

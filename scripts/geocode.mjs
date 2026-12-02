@@ -1,13 +1,13 @@
 // 座標が未登録・仮のスポットの候補を Wikidata / Nominatim から探す。手順は data/README.md 参照。
 //   npm run geocode [-- ID...]           対象を表示（通信なし）
 //   npm run geocode -- --run [ID...]     候補を data/geocode-candidates.json に書く（GEOCODE_USER_AGENT 必須）
-//   npm run geocode -- --apply           accept を spots.json に反映
+//   npm run geocode -- --apply [ID...]   accept を spots.json に反映
 import { parseArgs } from 'node:util';
 import { readData, writeData } from './lib/data.mjs';
+import { applyAccepts, BOUNDS, inBounds, needsCoords, pickUnique, round5 } from './lib/geocode.mjs';
 
 const INTERVAL_MS = 1200; // Nominatim は 1 req/s まで
 const MAX_CANDIDATES = 5;
-const BOUNDS = { latMin: 41.3, latMax: 45.6, lngMin: 139.3, lngMax: 148.9 }; // 北海道
 
 const CANDIDATES = 'geocode-candidates.json';
 
@@ -16,6 +16,7 @@ const { values: opt, positionals: ids } = parseArgs({
   options: {
     run: { type: 'boolean' },
     apply: { type: 'boolean' },
+    auto: { type: 'boolean' },
     overwrite: { type: 'boolean' },
     limit: { type: 'string', default: '10' },
     help: { type: 'boolean', short: 'h' },
@@ -27,20 +28,18 @@ if (opt.help) {
   オプションなしの場合は対象を表示する（通信なし）
 
   --run         候補を data/${CANDIDATES} に書く（GEOCODE_USER_AGENT 必須）
+  --auto        --run で、名前と地域で一意に決まる候補を accept にする
   --apply       accept を spots.json に反映する
   --overwrite   --apply で正式な座標も上書きする
   --limit N     ID 未指定時の対象数（既定 10）
-  ID...         指定したスポットを状態に関係なく対象にする`);
+  ID...         --run: 指定したスポットを状態に関係なく対象にする
+                --apply: 指定したスポットだけ反映する`);
   process.exit(0);
 }
 
 const spots = readData('spots.json');
 const store = readData(CANDIDATES, {});
 
-const needsCoords = (s) => !s.coords && !s.airport; // 空港は airports.json の座標を使う
-const inBounds = ({ lat, lng }) =>
-  lat >= BOUNDS.latMin && lat <= BOUNDS.latMax && lng >= BOUNDS.lngMin && lng <= BOUNDS.lngMax;
-const round5 = (n) => Math.round(n * 1e5) / 1e5;
 // 読み仮名などの括弧書きと鉤括弧を除く
 const searchName = (name) =>
   name.normalize('NFKC').replace(/\([^()]*\)|[「」『』]/g, '').replace(/\s+/g, ' ').trim();
@@ -76,7 +75,7 @@ const wikidata = (params) => get('https://www.wikidata.org/w/api.php', { ...para
 async function fromWikidata(name) {
   const { search = [] } = await wikidata({ action: 'wbsearchentities', search: name, language: 'ja', type: 'item', limit: '5' });
   if (!search.length) return [];
-  const { entities } = await wikidata({ action: 'wbgetentities', ids: search.map((h) => h.id).join('|'), props: 'claims|labels', languages: 'ja' });
+  const { entities } = await wikidata({ action: 'wbgetentities', ids: search.map((h) => h.id).join('|'), props: 'claims|labels|descriptions', languages: 'ja' });
   return Object.values(entities).flatMap((e) => {
     const v = e.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
     if (!v) return [];
@@ -84,6 +83,7 @@ async function fromWikidata(name) {
       source: 'wikidata',
       ref: e.id,
       label: e.labels?.ja?.value ?? e.id,
+      detail: e.descriptions?.ja?.value ?? null,
       lat: round5(v.latitude),
       lng: round5(v.longitude),
     }];
@@ -104,6 +104,7 @@ async function fromNominatim(name, region) {
     source: 'osm',
     ref: `${r.osm_type}/${r.osm_id}`,
     label: r.name || r.display_name,
+    detail: r.display_name,
     lat: round5(Number(r.lat)),
     lng: round5(Number(r.lon)),
   }));
@@ -121,9 +122,10 @@ async function run() {
   for (const spot of targets) {
     try {
       const candidates = await findCandidates(spot);
-      store[spot.id] = { ...store[spot.id], name: spot.name, region: spot.region, fetchedAt: new Date().toISOString(), candidates, accept: null };
+      const accept = opt.auto ? pickUnique(spot, candidates) : null;
+      store[spot.id] = { name: spot.name, region: spot.region, fetchedAt: new Date().toISOString(), candidates, accept };
       writeData(CANDIDATES, store);
-      console.log(`${spot.id} ${spot.name}: ${candidates.length} 件`);
+      console.log(`${spot.id} ${spot.name}: ${candidates.length} 件${accept === null ? '' : `（#${accept} に決定）`}`);
     } catch (e) {
       fail(`中止: ${e.message}`); // 再試行しない
     }
@@ -133,22 +135,9 @@ async function run() {
 // ---- 反映 ----
 
 function apply() {
-  let usedOsm = false;
-  for (const [id, entry] of Object.entries(store)) {
-    const { accept } = entry;
-    if (accept == null || accept === false) continue;
-    const spot = spots.find((s) => s.id === id);
-    const label = `${id} ${entry.name}`;
-    if (!spot) { console.warn(`${label}: spots.json にない`); continue; }
-    if (spot.airport) { console.warn(`${label}: 空港は airports.json の座標を使う`); continue; }
-    if (!needsCoords(spot) && !opt.overwrite) continue;
-    const chosen = Number.isInteger(accept) ? entry.candidates[accept] : { source: 'manual', ref: null, ...accept };
-    if (typeof chosen?.lat !== 'number' || !inBounds(chosen)) { console.warn(`${label}: accept が不正`); continue; }
-    spot.coords = { lat: round5(chosen.lat), lng: round5(chosen.lng) };
-    entry.applied = { source: chosen.source, ref: chosen.ref, appliedAt: new Date().toISOString() };
-    usedOsm ||= chosen.source === 'osm';
-    console.log(`${label} ← ${chosen.source} ${chosen.ref ?? ''}`);
-  }
+  const { logs, usedOsm, changed } = applyAccepts({ spots, store, ids, overwrite: opt.overwrite });
+  for (const line of logs) console.log(line);
+  if (!changed) return;
   writeData('spots.json', spots);
   writeData(CANDIDATES, store);
   if (usedOsm) console.log('OSM 由来の座標あり: 出典表示（© OpenStreetMap contributors）を確認');
