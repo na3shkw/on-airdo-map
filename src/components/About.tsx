@@ -19,8 +19,7 @@ export default function About({ airports }: { airports: Airport[] }) {
       <dialog ref={dialog} class="about" aria-labelledby="about-title" {...{ closedby: 'any' }}>
         <h2 id="about-title">{SITE_NAME}について</h2>
         <p>
-          ポッドキャスト「{PODCAST_NAME}」で紹介された場所を、地図で探せるサイトです。
-          各エピソードの概要欄に掲載されている情報をもとにしています。
+          ポッドキャスト「{PODCAST_NAME}」で紹介された場所を、地図で探せるサイトです。各エピソードの概要欄に掲載されている情報をもとにしています。
         </p>
         <p>
           <strong>{SITE_NOTICE}</strong>
