@@ -137,7 +137,7 @@ a.link-row .icon:last-child {
 
 /* ---- 地図 ---- */
 
-/* 全画面。スマホのアドレスバーの出入りに追従させるため dvh を使う */
+/* 全画面。スマホのアドレスバーの出入りに追従させるためdvhを使う */
 .map {
   position: fixed;
   inset-block-start: 0;
@@ -148,7 +148,7 @@ a.link-row .icon:last-child {
 
 /*
  * 下端のコントロール（帰属表示・ズーム）は、ボトムシートに隠れないよう上へ逃がす。
- * MapLibre 自身のスタイルより後に読まれるとは限らないので、.map を付けて優先させる。
+ * MapLibre自身のスタイルより後に読まれるとは限らないので、.mapを付けて優先させる。
  */
 .map .maplibregl-ctrl-bottom-left,
 .map .maplibregl-ctrl-bottom-right {
@@ -222,7 +222,7 @@ a.link-row .icon:last-child {
   border: 0;
   border-radius: 0.5rem;
   background: none;
-  /* 16px 未満だと iOS で入力時に画面が拡大される */
+  /* 16px未満だとiOSで入力時に画面が拡大される */
   font: inherit;
   font-size: 1rem;
   color: inherit;
@@ -289,12 +289,12 @@ a.link-row .icon:last-child {
 /* ---- 詳細パネル（狭い画面：下からのボトムシート） ---- */
 
 /*
- * .panel は検索バーの下から画面下端までを覆う縦スクロール領域。
+ * .panelは検索バーの下から画面下端までを覆う縦スクロール領域。
  * 中身は「余白（::before）→ シート」の順に並び、スクロール位置でシートの高さが決まる。
  *   先頭            … シートが少しだけ見える
  *   .panel-snap     … 半分
  *   .panel-sheet    … 全画面（それより先はシートの中身のスクロール）
- * 領域そのものは pointer-events: none にして、シート以外の場所では地図を操作できるようにする。
+ * 領域そのものはpointer-events: noneにして、シート以外の場所では地図を操作できるようにする。
  */
 .panel {
   position: fixed;
@@ -343,7 +343,7 @@ a.link-row .icon:last-child {
 }
 
 .panel[data-open] .panel-sheet {
-  /* 0 ではなく none。変形が残っているとシートがスナップ位置として扱われない（Chromium で確認） */
+  /* 0ではなくnone。変形が残っているとシートがスナップ位置として扱われない（Chromiumで確認） */
   translate: none;
 }
 
@@ -470,7 +470,7 @@ a.link-row .icon:last-child {
 
 /* ---- 詳細パネル（広い画面：左の縦長パネル） ---- */
 
-/* 境目は src/config.ts の WIDE と合わせること */
+/* 境目はsrc/config.tsのWIDEと合わせること */
 @media (min-width: 48rem) {
   .topbar {
     inset-inline-end: auto;

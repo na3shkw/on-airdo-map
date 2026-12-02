@@ -1,5 +1,5 @@
 ---
-// geocode-candidates.json の accept を地図で決める開発用ページ（geocode-review.mjs から dev のときだけ登録）
+// geocode-candidates.jsonのacceptを地図で決める開発用ページ（geocode-review.mjsからdevのときだけ登録）
 import 'maplibre-gl/dist/maplibre-gl.css';
 ---
 
@@ -158,7 +158,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 
     const items = entry.candidates.map((c, i) => {
       const li = document.createElement('li');
-      li.innerHTML = `<button aria-pressed="${accept === i}">#${i} 採用</button> ${c.label}（${c.source}） <a href="${refUrl(c)}" target="_blank" rel="noopener">${c.ref}</a>`;
+      li.innerHTML = `<button aria-pressed="${accept === i}">#${i}採用</button> ${c.label}（${c.source}） <a href="${refUrl(c)}" target="_blank" rel="noopener">${c.ref}</a>`;
       li.querySelector('button')!.onclick = () => save(i);
       return li;
     });

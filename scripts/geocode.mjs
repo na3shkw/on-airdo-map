@@ -47,7 +47,7 @@ const searchName = (name) =>
 
 // ID 指定時は状態に関係なく対象にする
 const targets = ids.length
-  ? ids.map((id) => spots.find((s) => s.id === id) ?? fail(`spots.json にないID: ${id}`))
+  ? ids.map((id) => spots.find((s) => s.id === id) ?? fail(`spots.json にない ID: ${id}`))
   : spots.filter((s) => needsCoords(s) && !store[s.id]).slice(0, Number(opt.limit));
 
 function fail(message) {

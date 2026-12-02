@@ -43,7 +43,7 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
     mounted.current = true;
   }, []);
 
-  // シートが見えている高さを CSS に伝え、地図のコントロールをシートの上に逃がす
+  // シートが見えている高さをCSSに伝え、地図のコントロールをシートの上に逃がす
   useEffect(() => {
     const el = scroller.current!;
     const update = () => {

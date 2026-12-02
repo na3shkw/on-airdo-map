@@ -44,7 +44,7 @@ export default function App({ initial }: Props) {
       .then(setFullData);
   }, []);
 
-  // 検索バーの高さを CSS に伝える（パネルとボトムシートがその下から始まるようにする）
+  // 検索バーの高さをCSSに伝える（パネルとボトムシートがその下から始まるようにする）
   useEffect(() => {
     const el = topbar.current!;
     const observer = new ResizeObserver(() =>
@@ -78,7 +78,7 @@ export default function App({ initial }: Props) {
     };
   }, [data]);
 
-  // パネルを切り替え、URL を個別ページのものにする
+  // パネルを切り替え、URLを個別ページのものにする
   const show = (next: PanelState | null, nextCamera: Camera | null = null) => {
     setPanel(next);
     if (nextCamera) setCamera(nextCamera);

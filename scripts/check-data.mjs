@@ -1,5 +1,5 @@
 // data/ の episodes.json・spots.json・others.json・ignored.json の整合性を調べる（通信なし）。
-// 問題があれば一覧して終了コード1で終わる。手編集のあとに実行する（data/README.md 参照）。
+// 問題があれば一覧して終了コード 1 で終わる。手編集のあとに実行する（data/README.md 参照）。
 //
 //   npm run data:check                         整合性を調べる
 //   npm run data:check -- --require-coords     座標が未確定のスポットも問題にする（CI 用）

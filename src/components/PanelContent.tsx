@@ -123,7 +123,7 @@ export function EpisodePanel({ episode, lookup, onSpot }: { episode: Episode; lo
       <h2 id="panel-title" tabIndex={-1}>
         {episodeTitle(episode.title)}
       </h2>
-      <p class="panel-sub">{formatDate(episode.date)} 配信</p>
+      <p class="panel-sub">{formatDate(episode.date)}配信</p>
       <ul class="links" role="list">
         <li>
           <ExternalLink href={episode.url} icon="headphones">

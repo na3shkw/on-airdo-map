@@ -2,14 +2,14 @@ const REPO = "na3shkw/on-airdo-map";
 const WORKFLOW = "ingest.yml";
 const REF = "main";
 
-const MAX_ATTEMPTS = 4; // 初回 + リトライ3回
-const BASE_DELAY_MS = 1000; // 1秒、2秒、4秒と待つ
+const MAX_ATTEMPTS = 4; // 初回 + リトライ 3 回
+const BASE_DELAY_MS = 1000; // 1 秒、2 秒、4 秒と待つ
 const EXPIRY_WARN_DAYS = 14;
 
 interface Env {
   /** fine-grained PAT（このリポジトリの Actions: Read and write） */
   GH_DISPATCH_TOKEN: string;
-  /** 動作確認用に、GitHub API の代わりのURLを指す（本番では設定しない） */
+  /** 動作確認用に、GitHub API の代わりの URL を指す（本番では設定しない） */
   GITHUB_API_URL?: string;
 }
 

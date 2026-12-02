@@ -10,7 +10,7 @@ export const episodeLabel = (ep) => (ep.number === null ? ep.title : `第${ep.nu
 const newestFirst = (a, b) => b.date.localeCompare(a.date);
 
 // RSS の行を、spots / others のどの紹介物のことかに結びつける。
-// 引き当てるための索引と、足した紹介物・表記違いの記録を1つにまとめて持つ。
+// 引き当てるための索引と、足した紹介物・表記違いの記録を 1 つにまとめて持つ。
 // 結びつける過程で spots / others を書き換える（spots への新規追加と、既存の紹介物の rss への追記）。
 function createLinker({ spots, others, ignored, newId }) {
   const byLabel = new Map(); // 行そのまま → 紹介物
@@ -26,7 +26,7 @@ function createLinker({ spots, others, ignored, newId }) {
   };
   for (const entry of [...spots, ...others]) entry.rss.forEach((label) => register(label, entry));
 
-  // 1行がどの紹介物かを決める。書き方まで同じ紹介物がなければ、spots に足す。
+  // 1 行がどの紹介物かを決める。書き方まで同じ紹介物がなければ、spots に足す。
   const resolve = ({ label, name, region, url }) => {
     const exact = byLabel.get(label);
     if (exact) return exact;
@@ -40,7 +40,7 @@ function createLinker({ spots, others, ignored, newId }) {
       return variant;
     }
 
-    // 初めて出てきた紹介物。IDを発行して spots.json の末尾に足す
+    // 初めて出てきた紹介物。ID を発行して spots.json の末尾に足す
     const entry = { id: newId(), name, region, url, coords: null, categories: [], rss: [label] };
     spots.push(entry);
     added.push(`${entry.id} ${label}`);
@@ -105,7 +105,7 @@ export function ingest({ existing, feed, spots, others, ignored, newId }) {
   };
 }
 
-// 値が2回以上出てくるものを返す。
+// 値が 2 回以上出てくるものを返す。
 const duplicates = (values) => {
   const seen = new Set();
   const dup = new Set();
@@ -131,7 +131,7 @@ export function checkData({ episodes, spots, others, ignored, airports = [] }) {
     errors.push(`spots.json / others.json で id が重複: ${id}`);
   }
 
-  // rss の行は、1つの紹介物にだけ書き、ignored.json には書かない（照合の結果が変わってしまう）
+  // rss の行は、1 つの紹介物にだけ書き、ignored.json には書かない（照合の結果が変わってしまう）
   const owners = new Map(); // 行 → それを rss に持つ紹介物
   for (const entry of [...spots, ...others]) {
     for (const label of new Set(entry.rss)) owners.set(label, [...(owners.get(label) ?? []), entry]);

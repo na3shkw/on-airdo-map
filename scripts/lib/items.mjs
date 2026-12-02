@@ -14,7 +14,7 @@ const text = (html) => decode(html.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ')
 // 「カシオペアの丘（嶺泊駐車場公園）」のように名前の一部の括弧で終わる行があるため。
 const REGION = /(市|町|村|区|県|各地|全域|地域|エリア|空港|AIRDO)$/;
 
-// descriptionのHTMLから紹介物の一覧を取り出す。見出しがなければnull。
+// description の HTML から紹介物の一覧を取り出す。見出しがなければ null。
 export function parseItems(description) {
   const html = clean(description);
   const heading = html.match(/✦今回[^<✦]*魅力[^<✦]*/);
@@ -51,7 +51,7 @@ export const labelKey = (label) =>
     .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
     .replace(/[\s・「」『』【】"'“”‘’、。,.!?~〜\-‐–—]/g, '');
 
-// RSS の item を、episodes.json の1件の素（items つき）にする。
+// RSS の item を、episodes.json の 1 件の素（items つき）にする。
 export function toEpisode(item) {
   const title = clean(item.title).trim();
   const number = title.match(/#\s*(\d+)/);

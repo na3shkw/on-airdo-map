@@ -2,7 +2,7 @@
 
 ポッドキャスト「ON-AIRDO 声で旅する北海道」（#おんえあどぅ）で紹介された場所を、地図で探せるサイトです。
 
-AIRDO公式とは無関係の、非公式ファンサイトです。番組の音声や画像は掲載せず、各エピソードへのリンクにとどめています。
+AIRDO 公式とは無関係の、非公式ファンサイトです。番組の音声や画像は掲載せず、各エピソードへのリンクにとどめています。
 
 ## 必要なもの
 
@@ -38,7 +38,7 @@ npm run preview
 npm run data:fetch -- --text
 ```
 
-番組のRSSを読み、まだ `data/episodes.json` にない回だけを追記します（既存の回は書き換えません）。`--text` を付けないと、結果を JSON で出力します。更新後の手作業（名前の修正、座標の入力など）は [data/README.md](data/README.md) を参照してください。
+番組の RSS を読み、まだ `data/episodes.json` にない回だけを追記します（既存の回は書き換えません）。`--text` を付けないと、結果を JSON で出力します。更新後の手作業（名前の修正、座標の入力など）は [data/README.md](data/README.md) を参照してください。
 
 ## 設定
 
@@ -46,8 +46,8 @@ npm run data:fetch -- --text
 
 | 環境変数 | 内容 | 既定値 |
 |---|---|---|
-| `SITE_URL` | 公開先のURL（例：`https://example.com`）。OGP・canonical・サイトマップの絶対URLに使う。公開時は必ず指定する | `http://localhost:4321` |
-| `PUBLIC_MAP_STYLE_URL` | 地図のスタイルのURL | OpenFreeMap の Liberty スタイル |
+| `SITE_URL` | 公開先の URL（例：`https://example.com`）。OGP・canonical・サイトマップの絶対 URL に使う。公開時は必ず指定する | `http://localhost:4321` |
+| `PUBLIC_MAP_STYLE_URL` | 地図のスタイルの URL | OpenFreeMap の Liberty スタイル |
 
 地図のスタイルを差し替える場合は、ピンのラベルに使うフォント（[src/config.ts](src/config.ts) の `MAP_LABEL_FONT`）を、そのスタイルが提供しているものに合わせてください。
 
@@ -56,12 +56,12 @@ npm run data:fetch -- --text
 | 場所 | 内容 |
 |---|---|
 | `data/` | エピソード、スポット、空港のデータ（JSON） |
-| `scripts/fetch-episodes.mjs` | RSSを読んで、新しい回を `data/` に追記するスクリプト（解析・照合は `scripts/lib/`、テストは `npm test`） |
+| `scripts/fetch-episodes.mjs` | RSS を読んで、新しい回を `data/` に追記するスクリプト（解析・照合は `scripts/lib/`、テストは `npm test`） |
 | `transcribe/` | エピソードの音声を文字起こしするスクリプト |
 | `worker/` | 新しい回の取り込み（`ingest.yml`）を cron で起動する Cloudflare Worker（サイト本体とは別。[worker/README.md](worker/README.md)） |
 | `src/pages/` | トップ、`/spot/<id>/`、`/episode/<番号>/`、サイトマップなど |
 | `src/components/` | 地図・検索・詳細パネル（Preact のアイランド） |
-| `src/lib/` | データの読み込み、検索、URLとの対応 |
+| `src/lib/` | データの読み込み、検索、URL との対応 |
 | `src/config.ts` | サイト名、地図のスタイルなどの設定 |
 
 地図は [MapLibre GL JS](https://maplibre.org/)、地図データは [OpenFreeMap](https://openfreemap.org/)（© OpenMapTiles、© OpenStreetMap contributors）を使っています。
@@ -70,7 +70,7 @@ npm run data:fetch -- --text
 
 | 対象 | ライセンス |
 |---|---|
-| コード（下の2つ以外） | [MIT](LICENSE) |
+| コード（下の 2 つ以外） | [MIT](LICENSE) |
 | `CODE_OF_CONDUCT.md` | [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html) を元にした文書（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)） |
 | `data/` | [再利用は許可していません](data/LICENSE)（詳細は [data/README.md](data/README.md#ライセンスと出典)） |
 

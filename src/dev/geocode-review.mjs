@@ -1,5 +1,5 @@
-// npm run dev のときだけ /geocode/ に geocode-candidates.json の accept を決める画面を出す。
-// 書き込みは Vite の開発サーバーのミドルウェアで行うので、ビルド結果には何も含まれない。
+// npm run devのときだけ/geocode/にgeocode-candidates.jsonのacceptを決める画面を出す。
+// 書き込みはViteの開発サーバーのミドルウェアで行うので、ビルド結果には何も含まれない。
 import { readFile, writeFile } from 'node:fs/promises';
 
 const dataDir = new URL('../../data/', import.meta.url);

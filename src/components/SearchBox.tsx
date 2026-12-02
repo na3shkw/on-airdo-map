@@ -29,7 +29,7 @@ export default function SearchBox({ index, onSpot, onEpisode }: Props) {
   useEffect(() => {
     if (!expanded) return setStatus('');
     const text = options.length
-      ? `スポット ${result.spots.length} 件、エピソード ${result.episodes.length} 件`
+      ? `スポット${result.spots.length}件、エピソード${result.episodes.length}件`
       : '見つかりませんでした';
     const timer = setTimeout(() => setStatus(text), 500);
     return () => clearTimeout(timer);
@@ -42,7 +42,7 @@ export default function SearchBox({ index, onSpot, onEpisode }: Props) {
     else onEpisode(option.episode);
   };
 
-  // Enter はフォームの送信として受ける。変換確定の Enter ではブラウザが送信しないので、
+  // Enterはフォームの送信として受ける。変換確定のEnterではブラウザが送信しないので、
   // 日本語入力中に候補が選ばれてしまうことがない
   const onSubmit = (event: SubmitEvent) => {
     event.preventDefault();
@@ -51,7 +51,7 @@ export default function SearchBox({ index, onSpot, onEpisode }: Props) {
   };
 
   const onKeyDown = (event: KeyboardEvent) => {
-    // 変換中の矢印キーや Esc は変換候補の操作なので何もしない（keyCode 229 は Safari 向け）
+    // 変換中の矢印キーやEscは変換候補の操作なので何もしない（keyCode 229はSafari向け）
     if (event.isComposing || event.keyCode === 229) return;
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
       event.preventDefault();
@@ -114,7 +114,7 @@ export default function SearchBox({ index, onSpot, onEpisode }: Props) {
       </label>
       <input
         id="search-input"
-        // ARIA の仕様上、combobox にできるのは type="text" の入力欄（type="search" は不可）
+        // ARIAの仕様上、comboboxにできるのはtype="text"の入力欄（type="search"は不可）
         type="text"
         role="combobox"
         aria-expanded={expanded}
