@@ -22,7 +22,7 @@ description: 新しい回の Draft PR（ingest/episode-<回> ブランチ）を�
   - 重複を既存の紹介物にまとめるときの、既存のほうの `rss` への追記と、`episodes.json` の ID の置き換え。
   - 手順 4 で、既存の紹介物の ID をこの回の `spotIds`・`otherIds` に足すこと。
 - 直さないもの: `rss`（RSS の記録）、`episodes.json` の `number`・`title`・`date`、一度発行した ID。
-- 座標は書かない。`coords` は `null`、`geocode-candidates.json` の `accept` も `null` のままにし、候補は人がレビューで選ぶ（Google マップなどで調べた座標も書かない）。
+- 座標を自分で書かない。`npm run geocode -- --run --auto` で一意に決まったものだけを反映し、それ以外の `coords` は `null` のままにして、候補は人がレビューで選ぶ（Google マップなどで調べた座標も書かない）。
 
 ### 名前と url
 
@@ -81,19 +81,21 @@ description: 新しい回の Draft PR（ingest/episode-<回> ブランチ）を�
    - 対象のものが `spots.json`・`others.json` にすでにあれば（`name` と `rss` で、表記ゆれや同音異字も含めて探す）、その ID をこの回の `spotIds`・`otherIds` に足すだけにする（この回にすでに入っていれば足さない）。
    - なければ新しく足す。`spots.json`・`others.json` への分け方と店・施設への関連付けは、手順 3 と同じ。
    - 対象にしなかったもの（2 分未満、名前が出ないもの）は報告する。名前が出ないものは時刻だけ書く。
-5. 座標の候補を探す
+5. 座標を探す
    - 対象は、手順 3・4 のあとに `spots.json` にあって `coords` が `null` の、この PR のスポット（`airport` があるものは除く）。
-   - `npm run geocode -- --run <ID>...` で候補を探す（`GEOCODE_USER_AGENT` は環境変数で設定してある）。
+   - `npm run geocode -- --run --auto <ID>...` で候補を探す（`GEOCODE_USER_AGENT` は環境変数で設定してある）。名前と地域で一意に決まる候補は、`accept` に入る。
    - 途中でエラーになったら、そこで止まる。それまでの候補は保存されているので、残りは候補なしで続ける。
+   - `npm run geocode -- --apply <ID>...` で、`accept` の入ったスポットだけ `coords` に反映する。
 6. 確かめる
    - `npm run data:check` と `npm run build` が通ること。何度か直しても通らなければ中止する。
 7. コミットして、PR のブランチに push する
-   - コミットするのは `data/` の変更だけ（`geocode-candidates.json` も含める）。
+   - コミットするのは `data/` の変更だけ（`geocode-candidates.json` は git 管理外なので含まれない）。
    - コミットメッセージは「エピソードデータ校正（<回>）」。複数の回は `, ` 区切り。
    - `git push origin HEAD:<head.ref>`。拒否されたら `git pull --rebase origin <head.ref>` して手順 6 からやり直す。それでもだめなら中止する。
 8. PR にコメントする。本文には次のことを書く。
    - 直したこと、足したもの（手順 4 で足したものは話した時間も）、この回に関連付けた既存の紹介物、`others.json`・`ignored.json` に移したもの。
-   - 候補を探したスポットと、それぞれの候補の数。
+   - 座標を反映したスポット（出典と `ref`）。
+   - 座標が決まらなかったスポットと、その候補（番号・名前・出典・`ref`・説明）。候補がなければ、その旨。
    - 補った固有名詞（文字起こしの表記 → 補った表記）。
    - 報告だけにしたもの: 2 分未満の紹介物、名前が出ない紹介物、1 か所だけかどうかわからず `spotId` を付けなかったもの、`url` を `null` にしたもの、文字起こしがなかった回。
 9. PR を Ready for review にする

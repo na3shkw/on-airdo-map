@@ -135,24 +135,27 @@ test('checkCoords: 座標が null のスポットだけを挙げる', () => {
   assert.deepEqual(checkCoords({ spots }), ['座標が未確定: cccccccccc C']);
 });
 
-test('checkCoordSources: applied と座標が合わないスポットだけを挙げる', () => {
+test('checkCoordSources: 座標の出典がない・形が違うスポットだけを挙げる', () => {
+  const spot = (id, coords) => ({ id, name: id.slice(0, 1).toUpperCase(), coords });
   const spots = [
-    { id: 'aaaaaaaaaa', name: 'A', coords: { lat: 43, lng: 141 } },
-    { id: 'bbbbbbbbbb', name: 'B', coords: { lat: 43, lng: 141.5 } },
-    { id: 'cccccccccc', name: 'C', coords: { lat: 44, lng: 142 } },
-    { id: 'dddddddddd', name: 'D', coords: { lat: 45, lng: 143 } },
-    { id: 'eeeeeeeeee', name: 'E', coords: null },
+    spot('aaaaaaaaaa', { lat: 43, lng: 141, source: 'osm', ref: 'node/1' }),
+    spot('bbbbbbbbbb', { lat: 43, lng: 141, source: 'wikidata', ref: 'Q1' }),
+    spot('cccccccccc', { lat: 43, lng: 141, source: 'manual' }),
+    spot('dddddddddd', null),
+    spot('eeeeeeeeee', { lat: 43, lng: 141 }), // 出典なし
+    spot('ffffffffff', { lat: 43, lng: 141, source: 'google' }), // 使えない出典
+    spot('gggggggggg', { lat: 43, lng: 141, source: 'osm', ref: 'Q1' }), // ref の形が違う
+    spot('hhhhhhhhhh', { lat: 43, lng: 141, source: 'wikidata' }), // ref なし
+    spot('iiiiiiiiii', { lat: 43, lng: 141, source: 'manual', ref: null }), // manual に ref
+    spot('jjjjjjjjjj', { lat: '43', lng: 141, source: 'manual' }), // 数値でない
   ];
-  const osm = { source: 'osm', ref: 'node/1', lat: 43, lng: 141 };
-  const geocode = {
-    aaaaaaaaaa: { candidates: [osm], accept: 0, applied: { source: 'osm', ref: 'node/1' } },
-    bbbbbbbbbb: { candidates: [osm], accept: 0, applied: { source: 'osm', ref: 'node/1' } }, // 座標が違う
-    cccccccccc: { candidates: [], accept: { lat: 44, lng: 142 }, applied: { source: 'manual', ref: null } },
-    // dddddddddd は記録なし（調べない）
-    eeeeeeeeee: { candidates: [], accept: null },
-  };
-  assert.deepEqual(checkCoordSources({ spots, geocode }), [
-    '座標が出典の記録（geocode-candidates.json の applied）と合わない: bbbbbbbbbb B',
+  assert.deepEqual(checkCoordSources({ spots }), [
+    '座標の出典（source）がない、または osm・wikidata・manual でない: eeeeeeeeee E',
+    '座標の出典（source）がない、または osm・wikidata・manual でない: ffffffffff F',
+    '座標の ref が osm の形でない: gggggggggg G',
+    '座標の ref が wikidata の形でない: hhhhhhhhhh H',
+    '手で決めた座標（manual）に ref は書かない: iiiiiiiiii I',
+    '座標の lat・lng が数値でない: jjjjjjjjjj J',
   ]);
 });
 

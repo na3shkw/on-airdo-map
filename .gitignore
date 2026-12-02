@@ -8,3 +8,6 @@ __pycache__/
 .venv/
 .dev.vars
 .wrangler/
+
+# 座標の候補（npm run geocode の作業用）
+data/geocode-candidates.json

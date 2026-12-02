@@ -3,8 +3,16 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const dataDir = new URL('../../data/', import.meta.url);
-const read = async (name) => JSON.parse(await readFile(new URL(name, dataDir), 'utf8'));
 const CANDIDATES = 'geocode-candidates.json';
+// 候補のファイルがない場合は空として扱う
+async function readStore() {
+  try {
+    return JSON.parse(await readFile(new URL(CANDIDATES, dataDir), 'utf8'));
+  } catch (e) {
+    if (e.code === 'ENOENT') return {};
+    throw e;
+  }
+}
 const API = '/__geocode';
 
 async function body(req) {
@@ -22,7 +30,7 @@ function isValidAccept(accept, entry) {
 const middleware = async (req, res, next) => {
   if (!req.url.startsWith(API)) return next();
   try {
-    const store = await read(CANDIDATES);
+    const store = await readStore();
     if (req.method === 'POST') {
       const { id, accept } = await body(req);
       if (!store[id] || !isValidAccept(accept, store[id])) {

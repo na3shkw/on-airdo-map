@@ -38,7 +38,8 @@ ON-AIRDO マップに関心を持っていただき、ありがとうござい�
   - 新しいスポットの ID は `npm run data:generate-id` で発行します。
 - **座標は Google マップなど Google のサービスから取りません。**
   - 規約上、緯度経度を保存できないためです。
-  - 国土地理院の地図や、OpenStreetMap、Wikidata などで調べて、出典をプルリクエストに書いてください。
+  - 国土地理院の地図や、OpenStreetMap、Wikidata などで調べてください。
+  - 座標には出典（`source`・`ref`）を一緒に書きます。手で調べた座標は `"source": "manual"` です（[data/README.md](data/README.md) の `coords` の説明）。
 - **新しい回の追加は不要です。**
   - 番組の更新はメンテナーが取り込みます。
 - **番組の音声や画像は掲載しません。**
