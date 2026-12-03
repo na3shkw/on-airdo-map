@@ -3747,7 +3747,12 @@
     "name": "麺処 白樺山荘",
     "region": "札幌市",
     "url": "https://www.shirakaba-sansou.jp/",
-    "coords": null,
+    "coords": {
+      "lat": 43.10047,
+      "lng": 141.32684,
+      "source": "osm",
+      "ref": "node/5065256554"
+    },
     "categories": [],
     "rss": [
       "麺処 白樺山荘（札幌市）"
