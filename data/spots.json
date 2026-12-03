@@ -3730,5 +3730,49 @@
     },
     "categories": [],
     "rss": []
+  },
+  {
+    "id": "kmwmpuzeb5",
+    "name": "らーめん つけ麺 NOFUJI",
+    "region": "札幌市",
+    "url": "https://www.instagram.com/nofuji20171123/",
+    "coords": null,
+    "categories": [],
+    "rss": [
+      "らーめん つけ麺 NOFUJI（札幌市）"
+    ]
+  },
+  {
+    "id": "w46a2pktm0",
+    "name": "麺処 白樺山荘",
+    "region": "札幌市",
+    "url": "https://www.shirakaba-sansou.jp/",
+    "coords": null,
+    "categories": [],
+    "rss": [
+      "麺処 白樺山荘（札幌市）"
+    ]
+  },
+  {
+    "id": "d4bfkdfjc6",
+    "name": "麺屋 おざわ",
+    "region": "札幌市",
+    "url": "https://ozawa.360cvt.com/",
+    "coords": null,
+    "categories": [],
+    "rss": [
+      "麺屋 おざわ（札幌市）"
+    ]
+  },
+  {
+    "id": "o15d4u9v1f",
+    "name": "鶏白湯ラーメン 白鶏舎 北1条店",
+    "region": "札幌市",
+    "url": "https://www.eastone.co.jp/hakkeisha/",
+    "coords": null,
+    "categories": [],
+    "rss": [
+      "鶏白湯ラーメン 白鶏舎 北1条店（札幌市）"
+    ]
   }
 ]
