@@ -6,7 +6,6 @@
 | `others.json` | 場所そのものではない紹介物（イベント、商品・お土産、料理、各地にあるチェーン店、AIRDOのサービスなど） | する |
 | `ignored.json` | RSSの一覧にあるが、紹介物として扱わない行 | する |
 | `airports.json` | 北海道内の空港の位置と、AIRDO が就航しているか | する |
-| `geocode-candidates.json` | 座標の候補の検索結果と、どの候補を採用したかの記録（`npm run geocode` が書く） | しない |
 | `episodes.json` | エピソードの一覧と、各回に登場する地点・地点以外のID | 基本はしない（新しい回が追記される。紹介物を直したときだけ ID を直す。下の「直し方」） |
 
 `spots.json` の1件はこの形です。`others.json` も、`coords` がないほかは同じです。
@@ -25,7 +24,17 @@
 
 `name`・`region`・`url` はサイトに表示する内容で、自由に直せます。
 
-`coords` は地図にピンを置く位置で、`{ "lat": 緯度, "lng": 経度 }` の形で書きます。`null` は座標が未確定の印で、そのあいだは地図に出ません（スポットのページには「位置が未登録」と表示されます）。
+`coords` は地図にピンを置く位置です。`null` は座標が未確定の印で、そのあいだは地図に出ません（スポットのページには「位置が未登録」と表示されます）。
+
+```json
+"coords": { "lat": 43.93372, "lng": 144.45325, "source": "osm", "ref": "node/5603043121" }
+```
+
+- `lat`・`lng`: 緯度・経度。
+- `source`: 座標の出典。必ず書きます。
+  - `osm`: OpenStreetMap。`ref` に `node/<数字>`・`way/<数字>`・`relation/<数字>` を書く。
+  - `wikidata`: Wikidata。`ref` に `Q<数字>` を書く。
+  - `manual`: 地理院地図などで調べて手で決めた座標。`ref` は書かない。
 
 空港そのもののスポットには、`"airport": "<airports.json の iata>"` を書き、`coords` は `null` にします。座標は `airports.json` のものを使い、地図には空港のアイコンだけが出ます（アイコンを押すとそのスポットが開きます）。
 
@@ -61,7 +70,7 @@
 - 回: `url`・回番号の重複
 - `rss` の行: 複数の紹介物にある、`ignored.json` にもある
 - どの回にも登場しない紹介物
-- 座標: `geocode-candidates.json` の `applied` に記録された出典と、`spots.json` の座標が合っているか。合わないときは、`applied` を `spots.json` の座標に合わせて直す（手で決めた座標なら、`applied` を `{ "source": "manual", "ref": null }` に、`accept` を同じ座標にする）
+- 座標: `coords` に出典（`source`・`ref`）が正しく書かれているか
 
 オプション:
 
@@ -104,6 +113,7 @@
 2. 候補を探す
    - `GEOCODE_USER_AGENT='on-airdo-map-geocoder/1.0 (+https://github.com/na3shkw/on-airdo-map)' npm run geocode -- --run --limit 10`
    - 結果は `geocode-candidates.json` に書かれる。`spots.json` は変わらない。
+   - `geocode-candidates.json` は作業用のファイルで、git では管理しない。
 3. 各スポットの `accept` を決める
    - 画面で決める（おすすめ）:
      - `npm run dev` で開き、`/geocode/` にアクセスする。
@@ -118,13 +128,17 @@
      - 採用しない: `false`
 4. 反映する（通信しない）
    - `npm run geocode -- --apply`
-   - `accept` を `spots.json` の `coords` に反映する。
+   - `accept` を `spots.json` の `coords` に、出典（`source`・`ref`）と一緒に反映する。
+   - 反映したスポットは `geocode-candidates.json` から消える。
 
 オプション:
 
-- `<ID> <ID>`: 指定したスポットだけを調べる（例: `npm run geocode -- --run <ID> <ID>`）。
-  - 座標の有無や調査済みかに関係なく調べ直す。
-- `--overwrite`: `--apply` で、すでにある正式な座標も置き換える。
+- `<ID> <ID>`: 指定したスポットだけを対象にする。
+  - `--run` では、座標の有無や調査済みかに関係なく調べ直す（例: `npm run geocode -- --run <ID> <ID>`）。
+  - `--apply` では、指定したスポットだけ反映する。
+- `--overwrite`: `--apply` で、すでにある正式な座標も置き換える（例: `npm run geocode -- --apply --overwrite <ID>`）。
+- `--auto`: `--run` で、一意に決まる候補を `accept` にする。
+  - 名前が同じ候補がちょうど1件で、その説明（Wikidata の説明文、OSM の住所）にスポットの `region` が含まれるときだけ。
 
 通信について:
 
@@ -139,9 +153,8 @@
   - 例のようにリポジトリの URL を入れておくと、運営側が Issues から連絡できる。
   - メールアドレスなどの個人情報は入れなくてよい。
 
-記録と出典:
+出典:
 
-- `geocode-candidates.json` は、どの座標をどこから採ったかの記録なので残す。
 - OSM 由来の座標を使うときは、出典（© OpenStreetMap contributors）を表示する。
 
 ## 空港
@@ -160,7 +173,7 @@
 `data/` には第三者に由来するものが含まれます。
 
 - **番組の RSS の記述**（`rss`、`ignored.json`、`episodes.json` の `number`・`title`・`date`・`url`）: 権利は番組の権利者にあります。
-- **OpenStreetMap 由来の座標**（`airports.json` の `lat`・`lng`、`geocode-candidates.json` の `source` が `osm` の候補、それを採用した `spots.json` の `coords`）: © OpenStreetMap contributors（[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)）。
+- **OpenStreetMap 由来の座標**（`airports.json` の `lat`・`lng`、`spots.json` で `coords.source` が `osm` の座標）: © OpenStreetMap contributors（[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)）。
 - **Wikidata 由来の座標**: CC0。
 
-`spots.json` の座標の出典は `geocode-candidates.json` の `applied.source`（`manual`、`wikidata`、`osm`）で分かります。
+`spots.json` の座標の出典は `coords.source`（`manual`、`wikidata`、`osm`）で分かります。
