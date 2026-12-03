@@ -455,7 +455,13 @@ export default function MapView({ spots, airports, selectedId, highlightIds, cam
     const map = mapRef.current!;
     const opacity = highlightIds.length ? DIMMED : 1;
     map.setPaintProperty('spot-pins', 'icon-opacity', opacity);
-    map.setPaintProperty('spot-pins', 'text-opacity', opacity);
+    // マウスを乗せたピンの文字は、大きくなったアイコン（spot-hover-icon）と同じく濃く戻す
+    map.setPaintProperty('spot-pins', 'text-opacity', [
+      'case',
+      ['boolean', ['feature-state', 'hover'], false],
+      1,
+      opacity,
+    ]);
     map.setPaintProperty('spot-dots', 'circle-opacity', opacity);
     map.setPaintProperty('spot-dots', 'circle-stroke-opacity', opacity);
   }, [ready, highlightIds]);
