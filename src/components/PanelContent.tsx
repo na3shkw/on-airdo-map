@@ -88,10 +88,10 @@ export function SpotPanel({ spot, lookup, onSpot, onEpisode }: { spot: Spot; loo
           const episode = lookup.episode(number)!;
           return (
             <li class="item">
-              <button type="button" class="link-button" onClick={() => onEpisode(episode)}>
-                {episodeTitle(episode.title)}
+              <button type="button" class="item-button" onClick={() => onEpisode(episode)}>
+                <span class="item-title">{episodeTitle(episode.title)}</span>
+                <span class="sub">{formatDate(episode.date)}</span>
               </button>
-              <span class="sub">{formatDate(episode.date)}</span>
             </li>
           );
         })}
@@ -141,10 +141,10 @@ export function EpisodePanel({ episode, lookup, onSpot }: { episode: Episode; lo
           <ul class="list" role="list">
             {spots.map((spot) => (
               <li class="item">
-                <button type="button" class="link-button" onClick={() => onSpot(spot)}>
-                  {spot.name}
+                <button type="button" class="item-button" onClick={() => onSpot(spot)}>
+                  <span class="item-title">{spot.name}</span>
+                  {spot.region && <span class="sub">{spot.region}</span>}
                 </button>
-                {spot.region && <span class="sub">{spot.region}</span>}
               </li>
             ))}
           </ul>

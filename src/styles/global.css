@@ -468,6 +468,33 @@ a.link-row .icon:last-child {
   border-block-start: 1px solid var(--line);
 }
 
+/*
+ * 操作が1つだけの行は、名前と補足をまとめて1つのボタンにする。
+ * 2行ぶんの文字で押せる大きさを満たすので、名前と補足のあいだに隙間ができない。
+ * 行の上下の余白も押せる範囲に含める。
+ */
+.item-button {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  inline-size: 100%;
+  min-block-size: var(--target-size);
+  margin-block: -0.5rem;
+  padding: 0.5rem 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.item-button .item-title {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* ---- 詳細パネル（広い画面：左の縦長パネル） ---- */
 
 /* 境目は src/config.ts の WIDE と合わせること */
