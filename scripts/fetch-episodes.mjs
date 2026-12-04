@@ -1,4 +1,4 @@
-// RSSを取得し、まだ data/episodes.json にない回だけを追記する。既存の回は書き換えない。
+// RSS を取得し、まだ data/episodes.json にない回だけを追記する。既存の回は書き換えない。
 // 初めて出てきた紹介物は data/spots.json に追加する。
 // data/spots.json、data/others.json、data/ignored.json、data/episodes.json は手で編集できる（data/README.md 参照）。
 // 手編集のあとの検査は check-data.mjs（npm run data:check）。
@@ -33,10 +33,10 @@ const { episodes: existing, spots, others, ignored, airports } = readCatalog();
 const check = (episodes) => checkData({ episodes, spots, others, ignored, airports });
 
 const res = await fetch(RSS_URL, { signal: AbortSignal.timeout(TIMEOUT_MS) });
-if (!res.ok) fail(`RSSを取得できませんでした: ${res.status} ${res.statusText}`);
+if (!res.ok) fail(`RSS を取得できませんでした: ${res.status} ${res.statusText}`);
 const rssItems = new XMLParser({ parseTagValue: false }).parse(await res.text())?.rss?.channel?.item;
 if (!Array.isArray(rssItems) || rssItems.length === 0) {
-  fail('RSSの形式が想定と違います（rss.channel.item が配列ではありません）');
+  fail('RSS の形式が想定と違います（rss.channel.item が配列ではありません）');
 }
 
 const result = ingest({

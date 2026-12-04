@@ -1,4 +1,4 @@
-// 開いているパネルと URL・ページタイトルの対応
+// 開いているパネルとURL・ページタイトルの対応
 import { SITE_NAME } from '../config';
 import type { Episode, Spot } from './data';
 import { episodeTitle } from './format';
@@ -19,7 +19,7 @@ export function parsePath(pathname: string): PanelState | null {
 
 export const spotTitle = (spot: Spot) => (spot.region ? `${spot.name}（${spot.region}）` : spot.name);
 
-/** <title> と OGP に使うページタイトル */
+/** <title>とOGPに使うページタイトル */
 export const pageTitle = (item?: { spot?: Spot; episode?: Episode }) => {
   const title = item?.spot ? spotTitle(item.spot) : item?.episode ? episodeTitle(item.episode.title) : null;
   return title ? `${title} | ${SITE_NAME}` : SITE_NAME;

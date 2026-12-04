@@ -13,7 +13,7 @@ interface Props {
 
 const { spot } = Astro.props;
 const episodes = spot.episodes.map((number) => `#${number}`).join('、');
-const description = `${spot.name}${spot.region ? `（${spot.region}）` : ''}は、ポッドキャスト「${PODCAST_NAME}」の ${episodes} で紹介されました。${SITE_NOTICE}`;
+const description = `${spot.name}${spot.region ? `（${spot.region}）` : ''}は、ポッドキャスト「${PODCAST_NAME}」の${episodes}で紹介されました。${SITE_NOTICE}`;
 ---
 
 <Base title={pageTitle({ spot })} description={description}>

@@ -1,4 +1,4 @@
-"""ON-AIRDO の1回分の音声を、ReazonSpeech（nemo-v2）で文字起こしする。
+"""ON-AIRDO の 1 回分の音声を、ReazonSpeech（nemo-v2）で文字起こしする。
 
 使い方:
     python transcribe.py <回> [--out <出力先>] [--encrypt-for <証明書の PEM>]
@@ -13,10 +13,10 @@ ReazonSpeech が入っていなければ、最初に pip で入れる。
 
 区切り方:
     ReazonSpeech は長い音声をまとめて渡すと、発話の区間を丸ごと飛ばしたり、区間の時刻を残したまま
-    中身だけを落としたりする。15〜25秒ずつに区切るとほとんど起きない。
+    中身だけを落としたりする。15〜25 秒ずつに区切るとほとんど起きない。
     番組は BGM が流れ続けていて無音がほとんどないので、音量の閾値ではなく、
     その範囲で相対的に一番静かな瞬間（話の切れ目）で区切る。
-    それでも1回に1か所ほど抜けることがあるので、空きだけを区切り直して1度取り直す。
+    それでも 1 回に 1 か所ほど抜けることがあるので、空きだけを区切り直して 1 度取り直す。
 """
 
 import argparse
@@ -48,14 +48,14 @@ PUSH_ARGS: list[str] = []
 RSS_URL = "https://anchor.fm/s/fe6f8048/podcast/rss"
 REAZONSPEECH = "git+https://github.com/reazon-research/ReazonSpeech.git#subdirectory=pkg/nemo-asr"
 
-MIN_LEN = 15  # 1回に文字起こしする長さの最短（秒）
-MAX_LEN = 25  # 1回に文字起こしする長さの最長（秒）。この間で一番静かな瞬間で区切る
+MIN_LEN = 15  # 1 回に文字起こしする長さの最短（秒）
+MAX_LEN = 25  # 1 回に文字起こしする長さの最長（秒）。この間で一番静かな瞬間で区切る
 FRAME = 0.05  # 音の大きさを測る単位（秒）
 QUIET_SEC = 0.3  # この長さの平均で静かさを比べる（一瞬の小さい音より、短い間を優先する）
 
 GAP_WARN = 12  # この秒数以上の空きを、取りこぼしの疑いとして取り直し、残ったものを記録する
 RETRY_PAD = 3  # 空きを取り直すとき、前後に広げる長さ（秒）
-SPEECH_CPS = 6  # 発話1秒あたりのおおよその文字数。中身が抜けた区間の判定に使う
+SPEECH_CPS = 6  # 発話 1 秒あたりのおおよその文字数。中身が抜けた区間の判定に使う
 
 
 class Segment(TypedDict):
@@ -137,7 +137,7 @@ def cut_points(start: float, end: float, power: "np.ndarray") -> list[float]:
 
 
 def transcribe_chunks(model: Any, wav: Path, cuts: list[float], workdir: Path) -> list[Segment]:
-    """cuts で区切った音声を1つずつ文字起こしし、区間（時刻は回の先頭から）の一覧を返す。"""
+    """cuts で区切った音声を 1 つずつ文字起こしし、区間（時刻は回の先頭から）の一覧を返す。"""
     from reazonspeech.nemo.asr import audio_from_path, transcribe
 
     clip = workdir / "clip.wav"
@@ -201,7 +201,7 @@ def mmss(sec: float) -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="ON-AIRDO の1回分を文字起こしする")
+    parser = argparse.ArgumentParser(description="ON-AIRDO の 1 回分を文字起こしする")
     parser.add_argument("episode", type=episode_key, help="回番号（タイトルの「#99」）か、番号のない回は公開日（YYYY-MM-DD）")
     parser.add_argument("--out", type=Path, default=OUT_DIR, help=f"出力先のディレクトリ（既定: {OUT_DIR}）")
     parser.add_argument("--encrypt-for", metavar="CERT_PEM",

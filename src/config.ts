@@ -2,8 +2,8 @@ export const SITE_NAME = 'ON-AIRDO マップ';
 export const SITE_NOTICE = 'AIRDO公式とは無関係の、非公式ファンサイトです。';
 export const PODCAST_NAME = 'ON-AIRDO 声で旅する北海道';
 
-// 地図のスタイル。環境変数 PUBLIC_MAP_STYLE_URL で差し替えられる。
-// ピンのラベルに使うフォントは、スタイルの glyphs が提供しているものに合わせる。
+// 地図のスタイル。環境変数PUBLIC_MAP_STYLE_URLで差し替えられる。
+// ピンのラベルに使うフォントは、スタイルのglyphsが提供しているものに合わせる。
 export const MAP_STYLE_URL: string =
   import.meta.env.PUBLIC_MAP_STYLE_URL ?? 'https://tiles.openfreemap.org/styles/liberty';
 export const MAP_LABEL_FONT = ['Noto Sans Regular'];
@@ -23,5 +23,5 @@ export const INITIAL_BOUNDS: [[number, number], [number, number]] = [
 // 番組のページ（Spotify for Creators）
 export const PODCAST_URL = 'https://podcasters.spotify.com/pod/show/airdo';
 
-// 広い画面（左パネル）と狭い画面（ボトムシート）の境目。src/styles/global.css と合わせること
+// 広い画面（左パネル）と狭い画面（ボトムシート）の境目。src/styles/global.cssと合わせること
 export const WIDE = '(min-width: 48rem)';

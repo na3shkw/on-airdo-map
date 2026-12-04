@@ -1,4 +1,4 @@
-// data/ のJSONを読み、サイトで使う形にまとめる（ビルド時に実行される）。
+// data/のJSONを読み、サイトで使う形にまとめる（ビルド時に実行される）。
 import spotsJson from '../../data/spots.json';
 import othersJson from '../../data/others.json';
 import episodesJson from '../../data/episodes.json';
@@ -21,9 +21,9 @@ export interface Item {
 
 export interface Spot extends Item {
   coords: Coords | null;
-  /** 空港なら、airports.json の IATA コード。座標は空港のものを使い、地図では空港のアイコンだけを出す */
+  /** 空港なら、airports.jsonのIATAコード。座標は空港のものを使い、地図では空港のアイコンだけを出す */
   airport?: string;
-  /** ピンの優先順位。0 が最優先（登場回数が多い順、次に新しい回の順） */
+  /** ピンの優先順位。0が最優先（登場回数が多い順、次に新しい回の順） */
   rank: number;
 }
 
@@ -46,7 +46,7 @@ export interface Airport {
   name: string;
   lat: number;
   lng: number;
-  /** AIRDO が就航しているか */
+  /** AIRDOが就航しているか */
   airdo: boolean;
 }
 

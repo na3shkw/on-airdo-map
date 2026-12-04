@@ -2,7 +2,7 @@
 
 エピソードの音声を文字起こしするスクリプトです。RSS に載っていない紹介物を拾ったり、RSS の誤りを直したりするために使います。
 
-`transcribe.py` は、RSS から指定した回の音声を取得し、[ReazonSpeech](https://github.com/reazon-research/ReazonSpeech)（nemo-v2）で文字起こしします。結果は次の2つのファイルに書き出します。
+`transcribe.py` は、RSS から指定した回の音声を取得し、[ReazonSpeech](https://github.com/reazon-research/ReazonSpeech)（nemo-v2）で文字起こしします。結果は次の 2 つのファイルに書き出します。
 
 - `transcript-<回番号>.json`: 区間ごとの開始・終了の秒と本文、区切った位置（`cuts`）、取りこぼしの疑いがある空き（`gaps`）
 - `transcript-<回番号>.txt`: `[mm:ss] 本文` の可読性の高い形式
@@ -19,7 +19,7 @@
 
 ## 実行方法
 
-Colab と Kaggle のどちらでも動かせます。2つのスクリプトは同じ使い方で、結果も同じ形（`out/transcript-<回番号>.json` と `.txt`）です。処理の流れは、各スクリプトの先頭のコメントを参照してください。
+Colab と Kaggle のどちらでも動かせます。2 つのスクリプトは同じ使い方で、結果も同じ形（`out/transcript-<回番号>.json` と `.txt`）です。処理の流れは、各スクリプトの先頭のコメントを参照してください。
 
 スクリプトは `uv run --project transcribe` で実行します。Colab CLI と Kaggle CLI を含む依存は、`pyproject.toml` に従って uv がインストールします。
 
@@ -95,6 +95,6 @@ curl -s -X POST https://www.googleapis.com/drive/v3/files \
 
 ## 区切り方について
 
-- ReazonSpeech は長い音声をまとめて渡すと取りこぼすため、15〜25秒ずつに区切る。
+- ReazonSpeech は長い音声をまとめて渡すと取りこぼすため、15〜25 秒ずつに区切る。
 - 区切る位置は、その範囲で一番静かな瞬間（話の切れ目）にする。番組は BGM が流れ続けていて、無音がほとんどないため。
-- 12秒以上の空きは取りこぼしの疑いとして、前後を少し広げて1度だけ取り直す。残った空きは最後に一覧を表示する。
+- 12 秒以上の空きは取りこぼしの疑いとして、前後を少し広げて 1 度だけ取り直す。残った空きは最後に一覧を表示する。

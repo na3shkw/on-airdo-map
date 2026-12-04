@@ -10,7 +10,7 @@ export const round5 = (n) => Math.round(n * 1e5) / 1e5;
 // 空港は airports.json の座標を使う
 export const needsCoords = (spot) => !spot.coords && !spot.airport;
 
-// 名前が同じ候補がちょうど1件で、その説明（detail）にスポットの地域が含まれるときだけ、その番号を返す。
+// 名前が同じ候補がちょうど 1 件で、その説明（detail）にスポットの地域が含まれるときだけ、その番号を返す。
 export function pickUnique(spot, candidates) {
   if (!spot.region) return null;
   const key = labelKey(spot.name);

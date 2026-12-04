@@ -3,7 +3,7 @@ import { PODCAST_NAME, PODCAST_URL, SITE_NAME, SITE_NOTICE } from '../config';
 import type { Airport } from '../lib/data';
 import { Icon } from './Icons';
 
-// 「このサイトについて」。ネイティブの <dialog> をモーダルで開く
+// 「このサイトについて」。ネイティブの<dialog>をモーダルで開く
 export default function About({ airports }: { airports: Airport[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const names = (served: boolean) =>
@@ -19,8 +19,7 @@ export default function About({ airports }: { airports: Airport[] }) {
       <dialog ref={dialog} class="about" aria-labelledby="about-title" {...{ closedby: 'any' }}>
         <h2 id="about-title">{SITE_NAME}について</h2>
         <p>
-          ポッドキャスト「{PODCAST_NAME}」で紹介された場所を、地図で探せるサイトです。
-          各エピソードの概要欄に掲載されている情報をもとにしています。
+          ポッドキャスト「{PODCAST_NAME}」で紹介された場所を、地図で探せるサイトです。各エピソードの概要欄に掲載されている情報をもとにしています。
         </p>
         <p>
           <strong>{SITE_NOTICE}</strong>
@@ -45,7 +44,7 @@ export default function About({ airports }: { airports: Airport[] }) {
             <span class="legend-mark legend-airport-airdo">
               <Icon name="plane" />
             </span>
-            AIRDO が就航している空港{airports.length > 0 && `（${names(true)}）`}
+            AIRDOが就航している空港{airports.length > 0 && `（${names(true)}）`}
           </li>
           <li>
             <span class="legend-mark legend-airport">
@@ -67,7 +66,7 @@ export default function About({ airports }: { airports: Airport[] }) {
             © OpenStreetMap contributors
             <span class="visually-hidden">（新しいタブで開く）</span>
           </a>
-          （ODbL）および Wikidata（CC0）のデータによります。
+          （ODbL）およびWikidata（CC0）のデータによります。
         </p>
         <p class="sub">
           <a href="/third-party-notices.txt" target="_blank" rel="noopener">

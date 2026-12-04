@@ -1,10 +1,10 @@
-// ブラウザに配信する JS に含まれるライブラリのライセンス表示を /third-party-notices.txt として書き出す。
-// maplibre-gl のように依存パッケージが配信用の JS に埋め込まれているものがあるため、依存関係をたどって生成する。
+// ブラウザに配信するJSに含まれるライブラリのライセンス表示を/third-party-notices.txtとして書き出す。
+// maplibre-glのように依存パッケージが配信用のJSに埋め込まれているものがあるため、依存関係をたどって生成する。
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { APIRoute } from 'astro';
 
-// dependencies にないが配信されるもの（依存関係をたどる）
+// dependenciesにないが配信されるもの（依存関係をたどる）
 const EXTRA = ['@preact/signals'];
 // 実行時のコードだけが配信されるもの（依存関係をたどらない）
 const SINGLE = ['astro', '@astrojs/preact'];
@@ -22,17 +22,17 @@ const fail = (message: string): never => {
 };
 type Pkg = { version: string; license?: string; dependencies?: Record<string, string> };
 const pkgJson = (name: string): Pkg =>
-  JSON.parse(tryRead(`node_modules/${name}/package.json`) ?? fail(`${name} が node_modules にない`));
+  JSON.parse(tryRead(`node_modules/${name}/package.json`) ?? fail(`${name}がnode_modulesにない`));
 
 const licenseText = (name: string): string => {
   for (const file of ['LICENSE', 'LICENSE.txt', 'LICENSE.md', 'LICENCE', 'license']) {
     const text = tryRead(`node_modules/${name}/${file}`);
     if (text) return text;
   }
-  // ライセンスのファイルがないときは、README の「License」の節を使う
+  // ライセンスのファイルがないときは、READMEの「License」の節を使う
   const readme = tryRead(`node_modules/${name}/README.md`) ?? '';
   const section = readme.match(/^#+\s*licen[sc]e[^\n]*\n([\s\S]*?)(?=^#+\s|(?![\s\S]))/im);
-  return section?.[1].trim() ? section[1] : fail(`${name} のライセンス表示が見つからない`);
+  return section?.[1].trim() ? section[1] : fail(`${name}のライセンス表示が見つからない`);
 };
 
 export const GET: APIRoute = () => {

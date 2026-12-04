@@ -17,8 +17,8 @@ export function readData(name, fallback) {
 export const readCatalog = () => ({
   episodes: readData('episodes.json'), // 新しい回が先頭
   spots: readData('spots.json'), // 地図にピンを置ける地点
-  others: readData('others.json'), // 地点を1つに決められない紹介物
-  ignored: new Set(readData('ignored.json')), // 取り込まないRSSの行
+  others: readData('others.json'), // 地点を 1 つに決められない紹介物
+  ignored: new Set(readData('ignored.json')), // 取り込まない RSS の行
   airports: readData('airports.json'), // 空港（spots.json の airport が指す）
 });
 

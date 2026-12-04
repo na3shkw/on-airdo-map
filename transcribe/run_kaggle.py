@@ -52,7 +52,7 @@ def build(workdir: Path, kernel: str, push_args: list[str]) -> None:
     """push するディレクトリ（transcribe.py の写しと kernel-metadata.json）を作る。"""
     source = SCRIPT.read_text(encoding="utf-8")
     if source.count(PLACEHOLDER) != 1:
-        raise SystemExit(f"{SCRIPT.name} に「{PLACEHOLDER}」の行がちょうど1つありません")
+        raise SystemExit(f"{SCRIPT.name} に「{PLACEHOLDER}」の行がちょうど 1 つありません")
     replaced = source.replace(PLACEHOLDER, f"PUSH_ARGS: list[str] = {push_args!r}")
     (workdir / SCRIPT.name).write_text(replaced, encoding="utf-8")
     slug = kernel.split("/", 1)[1]

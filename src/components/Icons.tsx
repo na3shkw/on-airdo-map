@@ -1,4 +1,4 @@
-// アイコン。形の定義（IconSprite）をページに1回だけ置き、各所からは <use> で参照する
+// アイコン。形の定義（IconSprite）をページに1回だけ置き、各所からは<use>で参照する
 
 // 飛行機の形。地図上の空港アイコンでも使う
 export const PLANE_PATH =
@@ -75,7 +75,7 @@ export function IconSprite() {
   );
 }
 
-// 飾りのアイコン。意味は隣の文字か、ボタンの aria-label で伝える
+// 飾りのアイコン。意味は隣の文字か、ボタンのaria-labelで伝える
 export function Icon({ name }: { name: IconName }) {
   return (
     <svg class="icon" aria-hidden="true" width="20" height="20">

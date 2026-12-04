@@ -1,5 +1,5 @@
 ---
-// geocode-candidates.json の accept を地図で決める開発用ページ（geocode-review.mjs から dev のときだけ登録）
+// geocode-candidates.jsonのacceptを地図で決める開発用ページ（geocode-review.mjsからdevのときだけ登録）
 import 'maplibre-gl/dist/maplibre-gl.css';
 ---
 
@@ -98,7 +98,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
   const API = '/__geocode';
   const $ = (id: string) => document.getElementById(id)!;
   const round5 = (n: number) => Math.round(n * 1e5) / 1e5;
-  // innerHTML に差し込む文字列（スポットや候補の名前・説明など）を HTML として解釈させない
+  // innerHTMLに差し込む文字列（スポットや候補の名前・説明など）をHTMLとして解釈させない
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
   const refUrl = (c: Candidate) =>
     c.source === 'wikidata' ? `https://www.wikidata.org/wiki/${c.ref}` : `https://www.openstreetmap.org/${c.ref}`;
@@ -160,7 +160,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 
     const items = entry.candidates.map((c, i) => {
       const li = document.createElement('li');
-      li.innerHTML = `<button aria-pressed="${accept === i}">#${i} 採用</button> ${esc(c.label)}（${c.source}）${c.detail ? ` <small>${esc(c.detail)}</small>` : ''} <a href="${esc(refUrl(c))}" target="_blank" rel="noopener">${esc(c.ref)}</a>`;
+      li.innerHTML = `<button aria-pressed="${accept === i}">#${i}採用</button> ${esc(c.label)}（${c.source}）${c.detail ? ` <small>${esc(c.detail)}</small>` : ''} <a href="${esc(refUrl(c))}" target="_blank" rel="noopener">${esc(c.ref)}</a>`;
       li.querySelector('button')!.onclick = () => save(i);
       return li;
     });

@@ -25,6 +25,9 @@ jobs:
       - name: 型チェック
         run: npm run check
 
+      - name: 文書の表記チェック
+        run: npm run lint:text
+
       - name: ユニットテスト
         run: npm test
 
