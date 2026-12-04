@@ -41,7 +41,11 @@ body {
 body {
   overflow: hidden;
   overflow-wrap: anywhere;
-  /* 日本語を文節の区切りで折り返す。対応していないブラウザでは無視され、通常の折り返しになる */
+  /*
+   * 日本語を文節の区切りで折り返す。見出しや名前など短い文で、語の途中で切れないようにする。
+   * 何行も続く文章は行末がそろわなくなるので、通常の折り返しに戻す（.about を参照）。
+   * 対応していないブラウザでは無視され、通常の折り返しになる
+   */
   word-break: auto-phrase;
 }
 
@@ -546,6 +550,12 @@ a.link-row .icon:last-child {
 .about h3 {
   margin: 1rem 0 0.375rem;
   font-size: 0.875rem;
+}
+
+/* 何行も続く文章。行末がそろうよう通常の折り返しにし、最後の行に1〜2文字だけ残るのを避ける */
+.about :is(p, li) {
+  word-break: normal;
+  text-wrap: pretty;
 }
 
 .about form {
