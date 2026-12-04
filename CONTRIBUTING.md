@@ -62,7 +62,7 @@ ON-AIRDO マップに関心を持っていただき、ありがとうござい�
 
 半角英数字と日本語の間の半角スペースは、次のとおりにそろえます。
 
-- `.md` ファイルは入れる（[Mozilla Japan の翻訳スタイルガイド](https://github.com/mozilla-japan/translation/wiki/Editorial-Guideline)に準拠し、textlint で確認）。
+- `.md` ファイルは入れる（textlint のルールに従う。`npm run lint:text` で確認）。
 - `src/` と `data/` の、`.md` 以外のファイルは入れない（サイトに表示される番組情報の表記に合わせる）。
 - それ以外のファイルは入れる。
 
