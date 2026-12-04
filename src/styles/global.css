@@ -309,6 +309,11 @@ a.link-row .icon:last-child {
   scrollbar-width: none;
   scroll-snap-type: y mandatory;
   pointer-events: none;
+  /*
+   * 上端の角を丸めて中身を切り抜く。シートを全画面まで上げてさらに中身を送っても、
+   * 上端が直線にならず角丸のまま残る（それ以外の高さではシートの上端より上なので影響しない）
+   */
+  border-radius: 1rem 1rem 0 0;
   /* 閉じているあいだは操作も読み上げもされないようにする */
   visibility: hidden;
 }
@@ -369,12 +374,19 @@ a.link-row .icon:last-child {
 
 /* シートの高さを切り替えるつまみ */
 .panel-handle {
+  /* 中身を送っても上端に残す。左右はシートの余白まで広げ、下を通る中身を隠す */
+  position: sticky;
+  z-index: 1;
+  inset-block-start: 0;
   display: block;
-  inline-size: 100%;
+  inline-size: calc(100% + 2rem);
   block-size: 1.75rem;
+  margin-inline: -1rem;
   padding: 0;
   border: 0;
-  background: none;
+  /* 背景がシートの角丸を覆わないよう、同じ丸みを付ける */
+  border-radius: 1rem 1rem 0 0;
+  background: var(--surface);
   cursor: pointer;
 }
 
@@ -472,6 +484,33 @@ a.link-row .icon:last-child {
   border-block-start: 1px solid var(--line);
 }
 
+/*
+ * 操作が1つだけの行は、名前と補足をまとめて1つのボタンにする。
+ * 2行ぶんの文字で押せる大きさを満たすので、名前と補足のあいだに隙間ができない。
+ * 行の上下の余白も押せる範囲に含める。
+ */
+.item-button {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  inline-size: 100%;
+  min-block-size: var(--target-size);
+  margin-block: -0.5rem;
+  padding: 0.5rem 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.item-button .item-title {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* ---- 詳細パネル（広い画面：左の縦長パネル） ---- */
 
 /* 境目はsrc/config.tsのWIDEと合わせること */
@@ -484,6 +523,7 @@ a.link-row .icon:last-child {
   .panel {
     inset: 0 auto 0 0;
     inline-size: var(--panel-w);
+    border-radius: 0;
     padding-block-start: var(--below-topbar);
     background: var(--surface);
     box-shadow: var(--shadow);
