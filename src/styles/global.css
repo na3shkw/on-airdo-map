@@ -9,13 +9,17 @@
   --accent: #1971c2;
   --accent-bg: #e7f5ff;
   --shadow: 0 1px 4px rgb(0 0 0 / 0.3);
+  --sheet-shadow: 0 -1px 6px rgb(0 0 0 / 0.25);
   --target-size: 24px;
+  /* 地図の右下のボタン（ズーム・出典）の大きさ。そろえないと左右の中心がずれる */
+  --map-button: max(29px, var(--target-size));
   /* 検索バーの上端。ノッチやシステムバーを避ける */
   --top-inset: max(var(--gap), env(safe-area-inset-top, 0px));
   /* 検索バーの下端より少し下。パネルの中身とボトムシートはここから始まる */
   --below-topbar: calc(var(--top-inset) + var(--topbar-h, 6.75rem) + var(--gap));
   color-scheme: light;
-  font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  --font: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  font-family: var(--font);
   line-height: 1.5;
   color: var(--text);
 }
@@ -168,9 +172,94 @@ a.link-row .icon:last-child {
   padding-inline-end: env(safe-area-inset-right, 0px);
 }
 
+/* ズームボタン。角丸と影を検索バーなど他の浮いている部品に合わせる */
+.map .maplibregl-ctrl-group {
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
 .map .maplibregl-ctrl-group button {
-  inline-size: max(29px, var(--target-size));
-  block-size: max(29px, var(--target-size));
+  inline-size: var(--map-button);
+  block-size: var(--map-button);
+}
+
+/* 押したときの背景やフォーカスの枠が角からはみ出さないよう、ボタンにも同じ丸みを付ける */
+.map .maplibregl-ctrl-group button:first-child {
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.map .maplibregl-ctrl-group button:last-child {
+  border-radius: 0 0 0.5rem 0.5rem;
+}
+
+/*
+ * 地図データの出典。表示は外さず、見た目だけ他の部品に合わせる。
+ * 「©」ボタンで開閉する形（compact）になる
+ */
+.map .maplibregl-ctrl-attrib {
+  /* MapLibreが地図全体にHelvetica系の書体を指定しているので、サイトの書体に戻す */
+  font-family: var(--font);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--text-sub);
+}
+
+.map .maplibregl-ctrl-attrib a {
+  color: inherit;
+}
+
+.map .maplibregl-ctrl-attrib.maplibregl-compact {
+  box-sizing: border-box;
+  min-block-size: var(--map-button);
+  padding: 0 var(--map-button) 0 0;
+  border-radius: calc(var(--map-button) / 2);
+  background: var(--surface);
+  color: var(--text-sub);
+  box-shadow: var(--shadow);
+}
+
+.map .maplibregl-ctrl-attrib.maplibregl-compact-show {
+  /* 1行目の文字を「©」ボタンの高さの中央にそろえる */
+  padding: calc((var(--map-button) - 1.125rem) / 2) var(--map-button) calc((var(--map-button) - 1.125rem) / 2) 0.75rem;
+  border-radius: 0.75rem;
+}
+
+/* ヘッダーの「i」（このサイトについて）と区別できるよう、アイコンは「©」にする。色はヘッダーのボタンに合わせる */
+.map .maplibregl-ctrl-attrib-button {
+  inline-size: var(--map-button);
+  block-size: var(--map-button);
+  border-radius: 50%;
+  background: none;
+}
+
+.map .maplibregl-ctrl-attrib-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  background: var(--text-sub);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M14.5 9.5A3.5 3.5 0 1 0 14.5 14.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+@media (hover: hover) {
+  .map .maplibregl-ctrl-attrib-button:hover {
+    background: var(--line);
+  }
+}
+
+/* MapLibreはクリックでもフォーカスの枠を出すので、キーボード操作のときだけにする */
+.map .maplibregl-ctrl-attrib-button:focus:not(:focus-visible) {
+  box-shadow: none;
+}
+
+/* 強制カラーモードでは背景のマスクが見えなくなるので、文字色で塗る */
+@media (forced-colors: active) {
+  .map .maplibregl-ctrl-attrib-button::before {
+    forced-color-adjust: none;
+    background: ButtonText;
+  }
 }
 
 /* ---- 左上に浮かせる検索バー ---- */
@@ -345,10 +434,18 @@ a.link-row .icon:last-child {
   padding: 0 1rem max(1.5rem, env(safe-area-inset-bottom, 0px));
   border-radius: 1rem 1rem 0 0;
   background: var(--surface);
-  box-shadow: 0 -1px 6px rgb(0 0 0 / 0.25);
+  box-shadow: var(--sheet-shadow);
   pointer-events: auto;
   scroll-snap-align: start;
   translate: 0 100%;
+}
+
+/*
+ * 全画面まで上げると、シートの上向きの影はスクロール領域の外にはみ出して切り取られる。
+ * このときシートは領域とちょうど重なるので、同じ影を領域のほうに付ける
+ */
+.panel[data-full] {
+  box-shadow: var(--sheet-shadow);
 }
 
 .panel[data-open] .panel-sheet {
@@ -356,11 +453,15 @@ a.link-row .icon:last-child {
   translate: none;
 }
 
-/* 開閉の動き。動きを減らす設定のときは付けず、すぐに切り替える */
+/*
+ * 開閉の動き。動きを減らす設定のときは付けず、すぐに切り替える。
+ * シートは自分の高さぶん（画面の高さ以上）動くので、広い画面のパネルより少し長くする。
+ * 閉じるときはゆっくり動き出して加速させ、見えている部分が一瞬で消えないようにする
+ */
 @media (prefers-reduced-motion: no-preference) {
   .panel {
     scroll-behavior: smooth;
-    transition: visibility 0s linear 0.25s;
+    transition: visibility 0s linear 0.35s;
   }
 
   .panel[data-open] {
@@ -368,7 +469,11 @@ a.link-row .icon:last-child {
   }
 
   .panel-sheet {
-    transition: translate 0.25s ease-out;
+    transition: translate 0.35s ease-in;
+  }
+
+  .panel[data-open] .panel-sheet {
+    transition-timing-function: ease-out;
   }
 }
 
