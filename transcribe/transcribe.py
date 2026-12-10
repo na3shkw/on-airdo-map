@@ -54,6 +54,8 @@ OUT_DIR = Path("/tmp/out")
 
 # venv の中で動かし直すとき、子プロセスに venv のパスを渡す環境変数。あれば venv の中で動いている
 VENV_ENV = "TRANSCRIBE_VENV"
+# 子プロセスに、親が動き始めた時刻（time.monotonic）を渡す環境変数。ログの経過時間を通しで数えるため
+STARTED_ENV = "TRANSCRIBE_STARTED"
 
 # kernels push で動かすときは引数を渡せないので、run_kaggle.py が push 用の写しでこの行を書き換える。
 # 引数なしで実行されたときだけ使う。
@@ -105,18 +107,24 @@ def stream(*cmd: str, env: dict[str, str] | None = None) -> None:
 def own_source() -> str:
     """このスクリプトのソース。
 
+    ファイルとして動いているときは __file__ から読む。
     Jupyter のセルとして動いているときは __file__ がないが、IPython がセルのソースを linecache に入れている。
-    ファイルとして動いているときも、linecache がファイルから読む。
     """
-    frame = inspect.currentframe()
-    source = "".join(linecache.getlines(frame.f_code.co_filename)) if frame else ""
+    file = globals().get("__file__")
+    if file and Path(file).is_file():
+        source = Path(file).read_text(encoding="utf-8")
+    else:
+        frame = inspect.currentframe()
+        source = "".join(linecache.getlines(frame.f_code.co_filename)) if frame else ""
     if "def own_source" not in source:
         raise SystemExit("venv で動かし直すための、このスクリプトのソースを取得できませんでした")
     return source
 
 
-def run_in_venv(argv: list[str], log: "Callable[[str], None]") -> None:
+def run_in_venv(argv: list[str], started: float, log: "Callable[[str], None]") -> None:
     """venv を作って ReazonSpeech を入れ、このスクリプトの写しをその venv の python で動かす。"""
+    # 取得できないときに、インストールを待たずに止まるよう、先に取得する
+    source = own_source()
     venv = Path(tempfile.mkdtemp(prefix="transcribe-venv-"))
     # --without-pip: ensurepip のない Python でも作れるようにする。pip はシステムのものを venv から使う
     run(sys.executable, "-m", "venv", "--without-pip", "--system-site-packages", str(venv))
@@ -124,8 +132,9 @@ def run_in_venv(argv: list[str], log: "Callable[[str], None]") -> None:
     stream(python, "-m", "pip", "install", "-q", "--disable-pip-version-check", REAZONSPEECH)
     log("ReazonSpeech を venv に入れた")
     script = venv / "transcribe.py"
-    script.write_text(own_source(), encoding="utf-8")
-    stream(python, str(script), *argv, env={**os.environ, VENV_ENV: str(venv), "PYTHONUNBUFFERED": "1"})
+    script.write_text(source, encoding="utf-8")
+    env = {**os.environ, VENV_ENV: str(venv), STARTED_ENV: repr(started), "PYTHONUNBUFFERED": "1"}
+    stream(python, str(script), *argv, env=env)
 
 
 def episode_key(value: str) -> str:
@@ -262,12 +271,13 @@ def main() -> None:
     argv = sys.argv[1:] or PUSH_ARGS
     args = parser.parse_args(argv)
 
-    started = time.monotonic()
+    # venv で動かし直した子プロセスでは、親が動き始めた時刻から数える（time.monotonic はプロセスをまたいで共通）
+    started = float(os.environ.get(STARTED_ENV) or time.monotonic())
     def log(msg: str) -> None:
         print(f"[{time.monotonic() - started:6.1f}s] {msg}", flush=True)
 
     if not os.environ.get(VENV_ENV):
-        run_in_venv(argv, log)
+        run_in_venv(argv, started, log)
         return
 
     title, audio_url = find_episode(args.episode)
