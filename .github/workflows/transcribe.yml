@@ -16,15 +16,16 @@ permissions:
   contents: read
   pull-requests: read
 
-concurrency:
-  group: transcribe-${{ github.event.pull_request.number || inputs.pr || inputs.episode }}-${{ github.event.label.name || 'dispatch' }}
-  cancel-in-progress: true
-
 jobs:
   transcribe:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event.label.name == 'needs transcription' && startsWith(github.head_ref, 'ingest/episode-'))
+    # if で飛ばされたジョブはグループに入らないよう、ワークフロー全体ではなくジョブに付ける
+    # （関係のないラベルを付けたときの実行で、文字起こしが取り消されないようにする）
+    concurrency:
+      group: transcribe-${{ github.event.pull_request.number || inputs.pr || inputs.episode }}
+      cancel-in-progress: true
     runs-on: ubuntu-latest
     timeout-minutes: 60
     environment:
