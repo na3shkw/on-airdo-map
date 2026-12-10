@@ -6,7 +6,14 @@
 GPU、ffmpeg、numpy、openssl がある環境（Colab や Kaggle の VM）で動かす。動かし方は README.md を参照。
 <回> は回番号（タイトルの「#99」）か、番号のない回は公開日（UTC の YYYY-MM-DD）で指定する。
 RSS からその回の音声を取得し、<出力先>/transcript-<回>.json と .txt を書き出す。
-ReazonSpeech が入っていなければ、最初に pip で入れる。
+
+ReazonSpeech は、VM の Python に直接入れず、venv に入れて別のプロセスで動かす:
+    Colab の colab run は、スクリプトを Jupyter のカーネルの中で動かす。カーネルはすでに
+    packaging などを読み込んでいるので、同じ Python に pip で入れると、読み込み済みの版と
+    入れ替わった版が混ざって import に失敗する（Colab で packaging の _TrimmedRelease の ImportError）。
+    そこで、システムのパッケージ（torch など）を使い回せる venv（--system-site-packages）を作って
+    ReazonSpeech を入れ、このスクリプトの写しをその venv の python で動かし直す。Kaggle でも同じ動きにする。
+    uv の venv はシステムのパッケージを入っているものと見なさず torch などを入れ直すので、標準の venv と pip を使う。
 
 文字起こしは番組の内容そのものなので、公開される場所や、実行後も残る場所に読める形で置かない。
 結果を残る場所から取り出すしかないとき（run_kaggle.py。Kaggle の Output に残る）は、--encrypt-for で暗号化して置く。
@@ -21,8 +28,10 @@ ReazonSpeech が入っていなければ、最初に pip で入れる。
 
 import argparse
 import email.utils
-import importlib.util
+import inspect
 import json
+import linecache
+import os
 import re
 import subprocess
 import sys
@@ -36,10 +45,15 @@ from pathlib import Path
 from typing import TYPE_CHECKING, Any, TypedDict
 
 if TYPE_CHECKING:
+    from collections.abc import Callable
+
     import numpy as np
 
 # 既定の出力先パス
 OUT_DIR = Path("/tmp/out")
+
+# venv の中で動かし直すとき、子プロセスに venv のパスを渡す環境変数。あれば venv の中で動いている
+VENV_ENV = "TRANSCRIBE_VENV"
 
 # kernels push で動かすときは引数を渡せないので、run_kaggle.py が push 用の写しでこの行を書き換える。
 # 引数なしで実行されたときだけ使う。
@@ -73,6 +87,45 @@ Gap = TypedDict("Gap", {"from": float, "to": float})
 def run(*cmd: str) -> str:
     """コマンドを実行し、標準出力を返す。"""
     return subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
+
+
+def stream(*cmd: str, env: dict[str, str] | None = None) -> None:
+    """コマンドを実行し、出力を 1 行ずつ print し直す。
+
+    Jupyter のカーネルからは、子プロセスが直接書いた出力が見えないことがあるので、受け取って書き直す。
+    """
+    with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, env=env) as proc:
+        assert proc.stdout is not None
+        for line in proc.stdout:
+            print(line, end="", flush=True)
+    if proc.returncode:
+        raise subprocess.CalledProcessError(proc.returncode, cmd)
+
+
+def own_source() -> str:
+    """このスクリプトのソース。
+
+    Jupyter のセルとして動いているときは __file__ がないが、IPython がセルのソースを linecache に入れている。
+    ファイルとして動いているときも、linecache がファイルから読む。
+    """
+    frame = inspect.currentframe()
+    source = "".join(linecache.getlines(frame.f_code.co_filename)) if frame else ""
+    if "def own_source" not in source:
+        raise SystemExit("venv で動かし直すための、このスクリプトのソースを取得できませんでした")
+    return source
+
+
+def run_in_venv(argv: list[str], log: "Callable[[str], None]") -> None:
+    """venv を作って ReazonSpeech を入れ、このスクリプトの写しをその venv の python で動かす。"""
+    venv = Path(tempfile.mkdtemp(prefix="transcribe-venv-"))
+    # --without-pip: ensurepip のない Python でも作れるようにする。pip はシステムのものを venv から使う
+    run(sys.executable, "-m", "venv", "--without-pip", "--system-site-packages", str(venv))
+    python = str(venv / "bin" / "python")
+    stream(python, "-m", "pip", "install", "-q", "--disable-pip-version-check", REAZONSPEECH)
+    log("ReazonSpeech を venv に入れた")
+    script = venv / "transcribe.py"
+    script.write_text(own_source(), encoding="utf-8")
+    stream(python, str(script), *argv, env={**os.environ, VENV_ENV: str(venv), "PYTHONUNBUFFERED": "1"})
 
 
 def episode_key(value: str) -> str:
@@ -206,15 +259,16 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=OUT_DIR, help=f"出力先のディレクトリ（既定: {OUT_DIR}）")
     parser.add_argument("--encrypt-for", metavar="CERT_PEM",
                         help="この証明書（PEM の文字列）で暗号化して <名前>.p7m として書き出す。平文は残さない")
-    args = parser.parse_args(sys.argv[1:] or PUSH_ARGS)
+    argv = sys.argv[1:] or PUSH_ARGS
+    args = parser.parse_args(argv)
 
     started = time.monotonic()
     def log(msg: str) -> None:
         print(f"[{time.monotonic() - started:6.1f}s] {msg}", flush=True)
 
-    if importlib.util.find_spec("reazonspeech") is None:
-        subprocess.run([sys.executable, "-m", "pip", "install", "-q", REAZONSPEECH], check=True)
-        log("ReazonSpeech を入れた")
+    if not os.environ.get(VENV_ENV):
+        run_in_venv(argv, log)
+        return
 
     title, audio_url = find_episode(args.episode)
     log(title)

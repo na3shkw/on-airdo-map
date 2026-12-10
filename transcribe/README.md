@@ -93,6 +93,12 @@ curl -s -X POST https://www.googleapis.com/drive/v3/files \
   -d '{"name": "ON-AIRDO 文字起こし", "mimeType": "application/vnd.google-apps.folder"}' | jq '.id // .error'
 ```
 
+## ReazonSpeech の入れ方について
+
+- Colab（`colab run`）は、スクリプトを Jupyter のカーネルの中で動かす。カーネルは起動時に `packaging` などを読み込み済みのため、同じ Python に pip で入れると、読み込み済みの版と入れ替わった版が混ざって import に失敗することがある。
+- そのため `transcribe.py` は、システムのパッケージ（torch など）を使い回せる venv（`--system-site-packages`）を作って ReazonSpeech を入れ、自分の写しをその venv の Python で動かし直す。Colab でも Kaggle でも同じ動きになる。
+- uv の venv はシステムのパッケージを入っているものと見なさず、torch などを入れ直して時間がかかるため、標準の `venv` と pip を使う。
+
 ## 区切り方について
 
 - ReazonSpeech は長い音声をまとめて渡すと取りこぼすため、15〜25 秒ずつに区切る。
