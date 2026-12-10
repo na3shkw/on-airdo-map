@@ -3,7 +3,6 @@ name: Transcribe episodes
 on:
   pull_request:
     types: [labeled]
-  # PR を取り込む前に、そのブランチのコードで試すときに使う（実行するブランチを選ぶ）
   workflow_dispatch:
     inputs:
       episode:
@@ -34,50 +33,45 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      # 文字起こしする回と、続きを進める PR を決める
-      # ラベルのときは PR のブランチ名（ingest/episode-<回>。複数の回は _ 区切り）から、手動実行のときは入力から
+      # 文字起こしする回と続きを進める PR を決定する
+      # ラベルのときは PR のブランチ名（ingest/episode-<回>。複数の回は _ 区切り）から、手動実行のときは入力からそれぞれ抽出する
       - name: 対象を決める
         id: target
-        env:
-          EVENT: ${{ github.event_name }}
-          HEAD_REF: ${{ github.head_ref }}
-          EVENT_PR: ${{ github.event.pull_request.number }}
-          INPUT_EPISODE: ${{ inputs.episode }}
-          INPUT_PR: ${{ inputs.pr }}
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ "$EVENT" = workflow_dispatch ]; then
-            read -ra episodes <<< "$INPUT_EPISODE"
-            pr="${INPUT_PR//[[:space:]]/}"
-          else
-            read -ra episodes <<< "$(tr _ ' ' <<< "${HEAD_REF#ingest/episode-}")"
-            pr="$EVENT_PR"
-          fi
-          if [ ${#episodes[@]} -eq 0 ]; then
-            echo "::error::回が指定されていません"
-            exit 1
-          fi
-          for episode in "${episodes[@]}"; do
-            if ! [[ $episode =~ ^([0-9]+|[0-9]{4}-[0-9]{2}-[0-9]{2})$ ]]; then
-              echo "::error::回番号か公開日（YYYY-MM-DD）で指定してください: $episode"
-              exit 1
-            fi
-          done
-          if [ -n "$pr" ]; then
-            if ! [[ $pr =~ ^[0-9]+$ ]]; then
-              echo "::error::PR の番号は数字で指定してください: $pr"
-              exit 1
-            fi
-            # 別の PR の続きを進めないよう、PR のブランチ名と回が合っているかを確かめる
-            head=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq .head.ref)
-            expected="ingest/episode-$(IFS=_; echo "${episodes[*]}")"
-            if [ "$head" != "$expected" ]; then
-              echo "::error::PR #$pr のブランチ（$head）が、回から決まるブランチ（$expected）と合いません"
-              exit 1
-            fi
-          fi
-          echo "episodes=${episodes[*]}" >> "$GITHUB_OUTPUT"
-          echo "pr=$pr" >> "$GITHUB_OUTPUT"
+        uses: actions/github-script@v9.0.0
+        with:
+          script: |
+            let episodes, pr;
+            if (context.eventName === 'workflow_dispatch') {
+              const { inputs } = context.payload;
+              episodes = inputs.episode.split(/\s+/).filter(Boolean);
+              pr = (inputs.pr ?? '').trim();
+            } else {
+              const { pull_request } = context.payload;
+              episodes = pull_request.head.ref.replace(/^ingest\/episode-/, '').split('_');
+              pr = String(pull_request.number);
+            }
+
+            if (episodes.length === 0) {
+              return core.setFailed('回が指定されていません');
+            }
+            const invalid = episodes.find((e) => !/^(\d+|\d{4}-\d{2}-\d{2})$/.test(e));
+            if (invalid) {
+              return core.setFailed(`回番号か公開日（YYYY-MM-DD）で指定してください: ${invalid}`);
+            }
+            if (pr) {
+              if (!/^\d+$/.test(pr)) {
+                return core.setFailed(`PR の番号は数字で指定してください: ${pr}`);
+              }
+              // 別の PR の続きを進めないよう、PR のブランチ名と回が合っているかを確かめる
+              const { data } = await github.rest.pulls.get({ ...context.repo, pull_number: Number(pr) });
+              const expected = `ingest/episode-${episodes.join('_')}`;
+              if (data.head.ref !== expected) {
+                return core.setFailed(`PR #${pr} のブランチ（${data.head.ref}）が、回から決まるブランチ（${expected}）と合いません`);
+              }
+            }
+
+            core.setOutput('episodes', episodes.join(' '));
+            core.setOutput('pr', pr);
 
       - uses: jdx/mise-action@v5.3.0
 
@@ -132,7 +126,6 @@ jobs:
           GOOGLE_CLOUD_QUOTA_PROJECT: ${{ vars.GOOGLE_CLOUD_QUOTA_PROJECT }}
         run: uv run --project transcribe --locked transcribe/upload_drive.py "$TRANSCRIPTS"/*
 
-      # ここから先は、続きを進める PR があるときだけ（手動実行で pr が空なら、ここで止める）
       - uses: actions/create-github-app-token@v3.4.0
         if: steps.target.outputs.pr != ''
         id: app

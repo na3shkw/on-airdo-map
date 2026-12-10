@@ -7,13 +7,13 @@ GPU、ffmpeg、numpy、openssl がある環境（Colab や Kaggle の VM）で�
 <回> は回番号（タイトルの「#99」）か、番号のない回は公開日（UTC の YYYY-MM-DD）で指定する。
 RSS からその回の音声を取得し、<出力先>/transcript-<回>.json と .txt を書き出す。
 
-ReazonSpeech は、VM の Python に直接入れず、venv に入れて別のプロセスで動かす:
-    Colab の colab run は、スクリプトを Jupyter のカーネルの中で動かす。カーネルはすでに
-    packaging などを読み込んでいるので、同じ Python に pip で入れると、読み込み済みの版と
-    入れ替わった版が混ざって import に失敗する（Colab で packaging の _TrimmedRelease の ImportError）。
-    そこで、システムのパッケージ（torch など）を使い回せる venv（--system-site-packages）を作って
-    ReazonSpeech を入れ、このスクリプトの写しをその venv の python で動かし直す。Kaggle でも同じ動きにする。
-    uv の venv はシステムのパッケージを入っているものと見なさず torch などを入れ直すので、標準の venv と pip を使う。
+ReazonSpeech は VM の Python 環境へ直接インストールせず、仮想環境（venv）に導入して別プロセスで実行する。
+Colab の実行機能はスクリプトを Jupyter カーネル内で動かすため、カーネルがすでに読み込んでいるパッケージ（packaging など）と、
+pip で後から上書き・更新したパッケージが同一プロセス内で混在する。これにより、Colab では packaging の `_TrimmedRelease` に関する
+ImportError などが起きる。
+これを防ぐため、システム側のパッケージ（torch など）を参照できる仮想環境（`python -m venv --system-site-packages`）を作成して
+ReazonSpeech を入れ、スクリプトのコピーをその仮想環境の `python` で別プロセスとして再実行する。Kaggle 環境でも同様の処理を行う。
+なお、uv で作成した仮想環境はシステム側のパッケージを利用せず torch などを再インストールしようとするため、標準の `venv` と `pip` を使う。
 
 文字起こしは番組の内容そのものなので、公開される場所や、実行後も残る場所に読める形で置かない。
 結果を残る場所から取り出すしかないとき（run_kaggle.py。Kaggle の Output に残る）は、--encrypt-for で暗号化して置く。
