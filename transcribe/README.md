@@ -23,6 +23,17 @@ Colab と Kaggle のどちらでも動かせます。2 つのスクリプトは�
 
 スクリプトは `uv run --project transcribe` で実行します。Colab CLI と Kaggle CLI を含む依存は、`pyproject.toml` に従って uv がインストールします。
 
+### GitHub Actions で動かす
+
+ワークフロー `transcribe.yml` は、次のどちらかで起動します。Colab で失敗したときは Kaggle で動かし、結果を Google ドライブにアップロードします。
+
+- **ラベル**: 取り込みの PR（`ingest/episode-<回>` のブランチ。複数の回は `_` 区切り）に `needs transcription` ラベルを付ける。アップロードのあと、校正のタスクを起動してラベルを外す。
+- **手動実行**: 文字起こしのコードを直した PR を、取り込む前に試すときに使う。Actions の画面で実行するブランチを選ぶか、`gh workflow run transcribe.yml --ref <ブランチ> -f episode=<回> [-f pr=<PR の番号>]` を実行する。
+  - `episode`: 回番号か公開日（`YYYY-MM-DD`）。複数はスペース区切り。
+  - `pr`: 続きを進める取り込みの PR の番号。指定すると、ラベルのときと同じく校正のタスクを起動してラベルを外す。PR のブランチ名が `episode` と合わなければ止める。空なら、アップロードまでで止める。
+
+手動実行は、選んだブランチのワークフローとコードで動きます。ワークフローは Environment `transcribe` のシークレットを使うため、選ぶブランチがその Environment で許可されている必要があります。
+
 ### 認証情報（Application Default Credentials）
 
 Colab と Google ドライブで使います。ほかの用途の ADC と混ざらないよう、専用の gcloud の設定ディレクトリに作り、使うときだけ `GOOGLE_APPLICATION_CREDENTIALS` でそのファイルを指します。
@@ -92,6 +103,12 @@ curl -s -X POST https://www.googleapis.com/drive/v3/files \
   -H "Content-Type: application/json" \
   -d '{"name": "ON-AIRDO 文字起こし", "mimeType": "application/vnd.google-apps.folder"}' | jq '.id // .error'
 ```
+
+## ReazonSpeech の入れ方について
+
+- Colab（`colab run`）は、スクリプトを Jupyter のカーネルの中で動かす。カーネルは起動時に `packaging` などを読み込み済みのため、同じ Python に pip で入れると、読み込み済みの版と入れ替わった版が混ざって import に失敗することがある。
+- そのため `transcribe.py` は、システムのパッケージ（torch など）を使い回せる venv（`--system-site-packages`）を作って ReazonSpeech を入れ、自分の写しをその venv の Python で動かし直す。Colab でも Kaggle でも同じ動きになる。
+- uv の venv はシステムのパッケージを入っているものと見なさず、torch などを入れ直して時間がかかるため、標準の `venv` と pip を使う。
 
 ## 区切り方について
 

@@ -3,17 +3,33 @@ name: Transcribe episodes
 on:
   pull_request:
     types: [labeled]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 回番号か公開日（YYYY-MM-DD）。複数はスペース区切り
+        required: true
+      pr:
+        description: 続きを進める取り込みの PR の番号。空なら Google ドライブへのアップロードまでで止める
+        required: false
 
 permissions:
   contents: read
-
-concurrency:
-  group: transcribe-${{ github.event.pull_request.number }}-${{ github.event.label.name }}
-  cancel-in-progress: true
+  pull-requests: read
 
 jobs:
   transcribe:
-    if: github.event.label.name == 'needs transcription' && startsWith(github.head_ref, 'ingest/episode-')
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.label.name == 'needs transcription' && startsWith(github.head_ref, 'ingest/episode-'))
+    # if で飛ばされたジョブはグループに入らないよう、ワークフロー全体ではなくジョブに付ける
+    # （関係のないラベルを付けたときの実行で、文字起こしが取り消されないようにする）
+    concurrency:
+      # PR の番号と回の番号が同じ数字になっても別のグループになるよう、前置きで分ける
+      group: >-
+        ${{ (github.event.pull_request.number || inputs.pr)
+        && format('transcribe-pr-{0}', github.event.pull_request.number || inputs.pr)
+        || format('transcribe-episode-{0}', inputs.episode) }}
+      cancel-in-progress: true
     runs-on: ubuntu-latest
     timeout-minutes: 60
     environment:
@@ -21,6 +37,46 @@ jobs:
       deployment: false
     steps:
       - uses: actions/checkout@v7.0.1
+
+      # 文字起こしする回と続きを進める PR を決定する
+      # ラベルのときは PR のブランチ名（ingest/episode-<回>。複数の回は _ 区切り）から、手動実行のときは入力からそれぞれ抽出する
+      - name: 対象を決める
+        id: target
+        uses: actions/github-script@v9.0.0
+        with:
+          script: |
+            let episodes, pr;
+            if (context.eventName === 'workflow_dispatch') {
+              const { inputs } = context.payload;
+              episodes = inputs.episode.split(/\s+/).filter(Boolean);
+              pr = (inputs.pr ?? '').trim();
+            } else {
+              const { pull_request } = context.payload;
+              episodes = pull_request.head.ref.replace(/^ingest\/episode-/, '').split('_');
+              pr = String(pull_request.number);
+            }
+
+            if (episodes.length === 0) {
+              return core.setFailed('回が指定されていません');
+            }
+            const invalid = episodes.find((e) => !/^(\d+|\d{4}-\d{2}-\d{2})$/.test(e));
+            if (invalid) {
+              return core.setFailed(`回番号か公開日（YYYY-MM-DD）で指定してください: ${invalid}`);
+            }
+            if (pr) {
+              if (!/^\d+$/.test(pr)) {
+                return core.setFailed(`PR の番号は数字で指定してください: ${pr}`);
+              }
+              // 別の PR の続きを進めないよう、PR のブランチ名と回が合っているかを確かめる
+              const { data } = await github.rest.pulls.get({ ...context.repo, pull_number: Number(pr) });
+              const expected = `ingest/episode-${episodes.join('_')}`;
+              if (data.head.ref !== expected) {
+                return core.setFailed(`PR #${pr} のブランチ（${data.head.ref}）が、回から決まるブランチ（${expected}）と合いません`);
+              }
+            }
+
+            core.setOutput('episodes', episodes.join(' '));
+            core.setOutput('pr', pr);
 
       - uses: jdx/mise-action@v5.3.0
 
@@ -43,10 +99,10 @@ jobs:
         id: colab
         timeout-minutes: 20
         env:
-          HEAD_REF: ${{ github.head_ref }}
+          EPISODES: ${{ steps.target.outputs.episodes }}
         run: |
           failed=()
-          for episode in $(tr _ ' ' <<< "${HEAD_REF#ingest/episode-}"); do
+          for episode in $EPISODES; do
             if ! uv run --project transcribe --locked transcribe/run_colab.py "$episode" --out "$TRANSCRIPTS" --timeout-min 15; then
               echo "::warning::Colab での文字起こしに失敗しました: $episode（Kaggle での実行にフォールバックします）"
               failed+=("$episode")
@@ -76,16 +132,18 @@ jobs:
         run: uv run --project transcribe --locked transcribe/upload_drive.py "$TRANSCRIPTS"/*
 
       - uses: actions/create-github-app-token@v3.4.0
+        if: steps.target.outputs.pr != ''
         id: app
         with:
           client-id: ${{ vars.INGEST_APP_CLIENT_ID }}
           private-key: ${{ secrets.INGEST_APP_PRIVATE_KEY }}
 
       - name: 校正のタスクを起動する
+        if: steps.target.outputs.pr != ''
         env:
           ROUTINE_URL: ${{ vars.INGEST_ROUTINE_URL }}
           ROUTINE_TOKEN: ${{ secrets.INGEST_ROUTINE_TOKEN }}
-          PR: ${{ github.event.pull_request.number }}
+          PR: ${{ steps.target.outputs.pr }}
         run: |
           # 応答にはセッションの URL が含まれる。公開ログに出さないよう、失敗したときも error の部分だけを出す
           body="$RUNNER_TEMP/routine-response.json"
@@ -102,7 +160,8 @@ jobs:
           fi
 
       - name: needs transcription ラベルを外す
+        if: steps.target.outputs.pr != ''
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
-          PR: ${{ github.event.pull_request.number }}
+          PR: ${{ steps.target.outputs.pr }}
         run: gh pr edit "$PR" --remove-label "needs transcription"

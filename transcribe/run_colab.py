@@ -6,6 +6,7 @@
 必要なもの: Colab CLI（google-colab-cli）と、Colab のスコープ付きの Application Default Credentials（README.md を参照）。
 
 1. colab run で、新しい VM（GPU あり）に transcribe.py をアップロードして実行する（引数はそのまま渡せる）
+   （transcribe.py は venv を作って ReazonSpeech を入れ、自分の写しを別のプロセスで動かす。transcribe.py の先頭を参照）
 2. VM の /tmp/out から transcript-<回>.json と .txt を取り出し、<出力先> に書き出す
 3. 成功しても失敗しても VM を返す
 
