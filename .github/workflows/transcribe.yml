@@ -24,7 +24,11 @@ jobs:
     # if で飛ばされたジョブはグループに入らないよう、ワークフロー全体ではなくジョブに付ける
     # （関係のないラベルを付けたときの実行で、文字起こしが取り消されないようにする）
     concurrency:
-      group: transcribe-${{ github.event.pull_request.number || inputs.pr || inputs.episode }}
+      # PR の番号と回の番号が同じ数字になっても別のグループになるよう、前置きで分ける
+      group: >-
+        ${{ (github.event.pull_request.number || inputs.pr)
+        && format('transcribe-pr-{0}', github.event.pull_request.number || inputs.pr)
+        || format('transcribe-episode-{0}', inputs.episode) }}
       cancel-in-progress: true
     runs-on: ubuntu-latest
     timeout-minutes: 60
