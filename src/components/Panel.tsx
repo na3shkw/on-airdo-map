@@ -27,8 +27,20 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
   useEffect(() => {
     const el = scroller.current!;
     if (!open) {
-      el.scrollTo({ top: 0, behavior: 'instant' });
-      return;
+      // ボトムシートは今の高さのまま下へ滑らせ、しまい終わってから位置を戻す。
+      // すぐに戻すと「少しだけ見える」高さまで一瞬で落ち、閉じる動きがほとんど見えない。
+      // シートが滑らない場合（広い画面や、動きを減らす設定のとき）は、そのまま戻す
+      const reset = () => el.scrollTo({ top: 0, behavior: 'instant' });
+      const sheetEl = sheet.current!;
+      if (parseFloat(getComputedStyle(sheetEl).transitionDuration) === 0) {
+        reset();
+        return;
+      }
+      const onEnd = (event: TransitionEvent) => {
+        if (event.target === sheetEl && event.propertyName === 'translate') reset();
+      };
+      sheetEl.addEventListener('transitionend', onEnd);
+      return () => sheetEl.removeEventListener('transitionend', onEnd);
     }
     if (isSheet()) {
       el.scrollTo({ top: stops().half });
@@ -43,12 +55,16 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
     mounted.current = true;
   }, []);
 
-  // シートが見えている高さをCSSに伝え、地図のコントロールをシートの上に逃がす
+  // シートが見えている高さをCSSに伝え、地図のコントロールをシートの上に逃がす。
+  // 全画面まで上げたかどうかも伝える（シート自身の影がスクロール領域に切り取られるので、代わりに領域へ影を付ける）
   useEffect(() => {
     const el = scroller.current!;
     const update = () => {
-      const visible = open && isSheet() ? el.scrollTop + el.clientHeight - sheet.current!.offsetTop : 0;
+      const active = open && isSheet();
+      const { full } = stops();
+      const visible = active ? el.scrollTop + el.clientHeight - full : 0;
       document.documentElement.style.setProperty('--sheet-visible', `${visible}px`);
+      el.toggleAttribute('data-full', active && el.scrollTop >= full - 1);
     };
     update();
     el.addEventListener('scroll', update, { passive: true });
