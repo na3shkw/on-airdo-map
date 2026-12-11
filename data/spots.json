@@ -3797,7 +3797,11 @@
     "name": "一鱗（いちうろこ）酒場",
     "region": "札幌市",
     "url": "https://www.instagram.com/ichiurokosakaba/?hl=ja",
-    "coords": null,
+    "coords": {
+      "lat": 43.05781,
+      "lng": 141.35157,
+      "source": "manual"
+    },
     "categories": [],
     "rss": [
       "一鱗（いちうろこ）酒場（札幌市）"
@@ -3808,7 +3812,11 @@
     "name": "キリン",
     "region": "札幌市",
     "url": "https://www.instagram.com/gyozakirin/",
-    "coords": null,
+    "coords": {
+      "lat": 43.05635,
+      "lng": 141.3494,
+      "source": "manual"
+    },
     "categories": [],
     "rss": [
       "キリン（札幌市）"
@@ -3819,7 +3827,11 @@
     "name": "ホルモン･焼肉 キムチ",
     "region": "札幌市",
     "url": "https://www.instagram.com/yakiniku_kimuchi/",
-    "coords": null,
+    "coords": {
+      "lat": 43.0566,
+      "lng": 141.34942,
+      "source": "manual"
+    },
     "categories": [],
     "rss": [
       "ホルモン･焼肉 キムチ（札幌市）"
