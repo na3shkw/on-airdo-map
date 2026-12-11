@@ -27,11 +27,23 @@ function isValidAccept(accept, entry) {
   return typeof accept?.lat === 'number' && typeof accept?.lng === 'number';
 }
 
+// 他サイトからのフォーム送信（CSRF）で書き換えられないよう、同一オリジンからのJSONだけ受け付ける。
+// フォームはapplication/jsonを送れず、他サイトのfetchで送るとCORSのプリフライトが要る。
+function isSameOriginJson(req) {
+  const type = (req.headers['content-type'] ?? '').split(';')[0].trim().toLowerCase();
+  const site = req.headers['sec-fetch-site'];
+  return type === 'application/json' && (site === undefined || site === 'same-origin');
+}
+
 const middleware = async (req, res, next) => {
   if (!req.url.startsWith(API)) return next();
   try {
     const store = await readStore();
     if (req.method === 'POST') {
+      if (!isSameOriginJson(req)) {
+        res.statusCode = 403;
+        return res.end();
+      }
       const { id, accept } = await body(req);
       if (!store[id] || !isValidAccept(accept, store[id])) {
         res.statusCode = 400;
