@@ -1,5 +1,6 @@
 name: 不具合
 description: 表示や操作がおかしいときに
+labels: [bug]
 body:
   - type: textarea
     id: what
