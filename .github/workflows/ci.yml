@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: $/.github/actions/setup-node-deps
 
@@ -36,3 +38,15 @@ jobs:
 
       - name: ビルド
         run: npm run build
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          PUBLIC_CONTACT_EMAIL: ${{ vars.PUBLIC_CONTACT_EMAIL }}
+
+      # Deploy preview がこのビルド結果をそのままデプロイする
+      - name: ビルド結果をアップロード
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: dist
+          path: dist
+          retention-days: 3
