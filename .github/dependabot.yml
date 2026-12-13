@@ -10,7 +10,6 @@ updates:
       minor-and-patch:
         update-types: [minor, patch]
 
-  # actions.lock は Dependabot が同じ PR で更新する
   - package-ecosystem: github-actions
     directories: ["/", "/.github/actions/*"]
     schedule:
