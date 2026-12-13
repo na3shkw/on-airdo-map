@@ -1,5 +1,7 @@
+import type { ComponentChildren } from 'preact';
 import type { Episode, Other, Spot } from '../lib/data';
 import { episodeTitle, formatDate, googleMapsUrl, linkKind } from '../lib/format';
+import { panelPath, type PanelState } from '../lib/route';
 import { Icon, type IconName } from './Icons';
 
 export interface Lookup {
@@ -27,6 +29,34 @@ function ExternalLink({ href, icon, children }: { href: string; icon: IconName; 
   );
 }
 
+// サイト内の別のスポット・エピソードへのリンク。普通に押したときはページを読み込み直さずパネルを切り替える。
+// 修飾キー付きのクリックや長押しのメニューでは、リンクとして新しいタブで開いたりURLをコピーしたりできる
+function PanelLink({
+  to,
+  onOpen,
+  class: className,
+  children,
+}: {
+  to: PanelState;
+  onOpen: () => void;
+  class: string;
+  children: ComponentChildren;
+}) {
+  return (
+    <a
+      class={className}
+      href={panelPath(to)}
+      onClick={(event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        onOpen();
+      }}
+    >
+      {children}
+    </a>
+  );
+}
+
 function SiteLink({ url }: { url: string }) {
   const { label, icon } = linkKind(url);
   return (
@@ -44,10 +74,10 @@ function OtherItem({ other, lookup, onSpot }: { other: Other; lookup: Lookup; on
       <span class="sub">{[...other.categories, other.region].filter(Boolean).join('・')}</span>
       {other.url && <SiteLink url={other.url} />}
       {spot && (
-        <button type="button" class="link-button link-row" onClick={() => onSpot(spot)}>
+        <PanelLink class="link-row" to={{ type: 'spot', id: spot.id }} onOpen={() => onSpot(spot)}>
           <Icon name="pin" />
           {spot.name}
-        </button>
+        </PanelLink>
       )}
     </li>
   );
@@ -88,10 +118,14 @@ export function SpotPanel({ spot, lookup, onSpot, onEpisode }: { spot: Spot; loo
           const episode = lookup.episode(number)!;
           return (
             <li class="item">
-              <button type="button" class="item-button" onClick={() => onEpisode(episode)}>
+              <PanelLink
+                class="item-link"
+                to={{ type: 'episode', number: episode.number }}
+                onOpen={() => onEpisode(episode)}
+              >
                 <span class="item-title">{episodeTitle(episode.title)}</span>
                 <span class="sub">{formatDate(episode.date)}</span>
-              </button>
+              </PanelLink>
             </li>
           );
         })}
@@ -141,10 +175,10 @@ export function EpisodePanel({ episode, lookup, onSpot }: { episode: Episode; lo
           <ul class="list" role="list">
             {spots.map((spot) => (
               <li class="item">
-                <button type="button" class="item-button" onClick={() => onSpot(spot)}>
+                <PanelLink class="item-link" to={{ type: 'spot', id: spot.id }} onOpen={() => onSpot(spot)}>
                   <span class="item-title">{spot.name}</span>
                   {spot.region && <span class="sub">{spot.region}</span>}
-                </button>
+                </PanelLink>
               </li>
             ))}
           </ul>

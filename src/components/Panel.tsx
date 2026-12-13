@@ -55,6 +55,18 @@ export default function Panel({ open, contentKey, onClose, children }: Props) {
     mounted.current = true;
   }, []);
 
+  // 画面を回転するなどして左パネルからボトムシートに切り替わったら、開いたときと同じく半分の高さにする。
+  // そのままだと、シートが少しだけ見える高さまで縮んでしまう
+  useEffect(() => {
+    if (!open) return;
+    const wide = matchMedia(WIDE);
+    const onChange = () => {
+      if (!wide.matches) scroller.current!.scrollTo({ top: stops().half, behavior: 'instant' });
+    };
+    wide.addEventListener('change', onChange);
+    return () => wide.removeEventListener('change', onChange);
+  }, [open]);
+
   // シートが見えている高さをCSSに伝え、地図のコントロールをシートの上に逃がす。
   // 全画面まで上げたかどうかも伝える（シート自身の影がスクロール領域に切り取られるので、代わりに領域へ影を付ける）
   useEffect(() => {

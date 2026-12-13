@@ -37,6 +37,8 @@ export default function App({ initial }: Props) {
   const topbar = useRef<HTMLElement>(null);
   const dataRef = useRef(data);
   dataRef.current = data;
+  const panelRef = useRef(panel);
+  panelRef.current = panel;
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data.json`)
@@ -52,6 +54,17 @@ export default function App({ initial }: Props) {
     );
     observer.observe(el);
     return () => observer.disconnect();
+  }, []);
+
+  // 画面を回転するなどして左パネルとボトムシートが切り替わったら、表示中のスポット（エピソード）に地図を合わせ直す。
+  // そのままだとピンがパネルやシートの下に隠れることがある
+  useEffect(() => {
+    const wide = matchMedia(WIDE);
+    const onChange = () => {
+      if (panelRef.current) setCamera((current) => current && { ...current });
+    };
+    wide.addEventListener('change', onChange);
+    return () => wide.removeEventListener('change', onChange);
   }, []);
 
   // ブラウザの「戻る」「進む」に合わせてパネルを切り替える
