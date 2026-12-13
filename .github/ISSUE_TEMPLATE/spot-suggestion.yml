@@ -1,5 +1,6 @@
 name: 載っていない場所の提案
 description: 番組で紹介されているのに地図にない場所を教えてください
+labels: ["spot:suggestion"]
 body:
   - type: input
     id: name
