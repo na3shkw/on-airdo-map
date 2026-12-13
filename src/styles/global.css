@@ -126,6 +126,23 @@ a {
   min-block-size: var(--target-size);
 }
 
+/* 小さな文字の行では、アイコンも文字に合わせて小さくする */
+.sub .link-row .icon:first-child {
+  inline-size: 1rem;
+  block-size: 1rem;
+}
+
+/* 運営まわりの行。リンクの押せる範囲は確保しつつ、文字だけの行は詰める */
+.about-links {
+  display: grid;
+  justify-items: start;
+  margin-block: 0.5rem 1rem;
+}
+
+.about-links span.link-row {
+  min-block-size: 0;
+}
+
 a.link-row .icon:last-child {
   inline-size: 0.875em;
   block-size: 0.875em;

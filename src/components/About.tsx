@@ -1,5 +1,5 @@
 import { useRef } from 'preact/hooks';
-import { PODCAST_NAME, PODCAST_URL, SITE_NAME, SITE_NOTICE } from '../config';
+import { CONTACT_EMAIL, PODCAST_NAME, PODCAST_URL, REPO_URL, SITE_NAME, SITE_NOTICE } from '../config';
 import type { Airport } from '../lib/data';
 import { Icon } from './Icons';
 
@@ -61,6 +61,7 @@ export default function About({ airports }: { airports: Airport[] }) {
         </ul>
 
         <p class="sub">掲載内容は収録時点のものです。お出かけの際は各施設の最新情報をご確認ください。</p>
+        <h3>出典・ライセンス</h3>
         <p class="sub">
           一部の場所の座標は、<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">
             © OpenStreetMap contributors
@@ -74,6 +75,21 @@ export default function About({ airports }: { airports: Airport[] }) {
             <span class="visually-hidden">（新しいタブで開く）</span>
           </a>
         </p>
+        <h3>運営・お問い合わせ</h3>
+        <div class="sub about-links">
+          <a class="link-row" href={REPO_URL} target="_blank" rel="noopener noreferrer">
+            <Icon name="github" />
+            GitHubのリポジトリ
+            <span class="visually-hidden">（新しいタブで開く）</span>
+            <Icon name="external" />
+          </a>
+          {CONTACT_EMAIL && (
+            <span class="link-row">
+              <Icon name="at" />
+              お問い合わせ：{CONTACT_EMAIL}
+            </span>
+          )}
+        </div>
         <form method="dialog">
           <button type="submit" class="button">
             閉じる
