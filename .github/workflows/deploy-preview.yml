@@ -83,8 +83,7 @@ jobs:
               target_url: process.env.RUN_URL,
             });
 
-      # PR のコードは実行しない。wrangler.jsonc は main のものを使い、
-      # PR からは CI がビルドした静的ファイルだけを受け取る
+      # デフォルトブランチの wrangler.jsonc を使い、CI がビルドした静的ファイルをデプロイする
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
