@@ -83,12 +83,12 @@ jobs:
               target_url: process.env.RUN_URL,
             });
 
-      # デフォルトブランチの wrangler.jsonc を使い、CI がビルドした静的ファイルをデプロイする
+      # デフォルトブランチの wrangler.jsonc を使い、CI のビルド成果物をデプロイする
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
 
-      - name: CI のビルド結果をダウンロード
+      - name: CI のビルド成果物をダウンロード
         uses: actions/download-artifact@v8.0.2
         with:
           name: dist
