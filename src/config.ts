@@ -29,5 +29,6 @@ export const REPO_URL = 'https://github.com/na3shkw/on-airdo-map';
 // 問い合わせ先のメールアドレス
 export const CONTACT_EMAIL: string | undefined = import.meta.env?.PUBLIC_CONTACT_EMAIL || undefined;
 
-// 広い画面（左パネル）と狭い画面（ボトムシート）の境目。src/styles/global.cssと合わせること
-export const WIDE = '(min-width: 48rem)';
+// 広い画面（左パネル）と狭い画面（ボトムシート）の境目。src/styles/global.cssと合わせること。
+// 横向きのスマホは高さが足りずボトムシートだと地図がほとんど見えないので、左パネルにする
+export const WIDE = '(min-width: 48rem), (min-width: 32rem) and (max-height: 30rem)';

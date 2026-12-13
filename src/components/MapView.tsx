@@ -347,6 +347,12 @@ export default function MapView({ spots, airports, selectedId, highlightIds, cam
         ).find((feature) => feature.properties.id); // スポットにつながっていない空港は押せない
 
       map.on('load', () => {
+        // 地図データの出典は©ボタンに畳んでおく（MapLibreは最初のドラッグまで開いたままにする）。
+        // 開いたままだとスマホでは何行ぶんも地図を覆い、ピンやラベルに重なる。押せばいつでも開ける
+        map
+          .getContainer()
+          .querySelector('.maplibregl-ctrl-attrib.maplibregl-compact-show')
+          ?.classList.remove('maplibregl-compact-show');
         localizeLabels(map);
         addSpotLayers(map);
         map.on('click', (e) => onSelectRef.current(spotAt(e.point)?.properties.id ?? null));
