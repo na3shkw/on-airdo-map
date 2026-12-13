@@ -1,6 +1,6 @@
 name: 場所の誤り・掲載の削除依頼
 description: 位置・名前・URL などの誤りや、掲載内容の削除のご依頼
-labels: [data error]
+labels: [spot correction]
 body:
   - type: input
     id: target

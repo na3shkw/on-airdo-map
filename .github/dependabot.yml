@@ -10,11 +10,11 @@ updates:
       minor-and-patch:
         update-types: [minor, patch]
 
-  # 更新のたびに actions.lock を手で作り直すので、月に一度にまとめる
+  # actions.lock は Dependabot が同じ PR で更新する
   - package-ecosystem: github-actions
-    directory: "/"
+    directories: ["/", "/.github/actions/*"]
     schedule:
-      interval: monthly
+      interval: weekly
     cooldown:
       default-days: 7
     groups:
