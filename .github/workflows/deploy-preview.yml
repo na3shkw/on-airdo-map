@@ -83,13 +83,11 @@ jobs:
               target_url: process.env.RUN_URL,
             });
 
-      # PR のコードは実行しない。設定と wrangler は main のものを使い、
+      # PR のコードは実行しない。wrangler.jsonc は main のものを使い、
       # PR からは CI がビルドした静的ファイルだけを受け取る
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-
-      - uses: $/.github/actions/setup-node-deps
 
       - name: CI のビルド結果をダウンロード
         uses: actions/download-artifact@v8.0.2

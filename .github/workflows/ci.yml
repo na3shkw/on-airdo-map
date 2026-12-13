@@ -42,7 +42,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           PUBLIC_CONTACT_EMAIL: ${{ vars.PUBLIC_CONTACT_EMAIL }}
 
-      # Deploy preview がこのビルド結果をそのままデプロイする
+      # Deploy preview がこのビルド成果物をデプロイする
       - name: ビルド結果をアップロード
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v7.0.2
