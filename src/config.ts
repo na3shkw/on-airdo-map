@@ -23,5 +23,11 @@ export const INITIAL_BOUNDS: [[number, number], [number, number]] = [
 // 番組のページ（Spotify for Creators）
 export const PODCAST_URL = 'https://podcasters.spotify.com/pod/show/airdo';
 
+// ソースコードのリポジトリ
+export const REPO_URL = 'https://github.com/na3shkw/on-airdo-map';
+
+// 問い合わせ先のメールアドレス
+export const CONTACT_EMAIL: string | undefined = import.meta.env?.PUBLIC_CONTACT_EMAIL || undefined;
+
 // 広い画面（左パネル）と狭い画面（ボトムシート）の境目。src/styles/global.cssと合わせること
 export const WIDE = '(min-width: 48rem)';
