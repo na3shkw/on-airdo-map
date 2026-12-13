@@ -78,7 +78,7 @@ jobs:
             core.setOutput('episodes', episodes.join(' '));
             core.setOutput('pr', pr);
 
-      - uses: jdx/mise-action@v5.3.0
+      - uses: jdx/mise-action@v5.5.0
 
       # Python の依存（Colab・Kaggle の CLI を含む）を、文字起こしの前にまとめて入れる
       - name: 依存を入れる
