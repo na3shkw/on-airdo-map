@@ -6,7 +6,7 @@ AIRDO 公式とは無関係の、非公式ファンサイトです。番組の�
 
 ## 必要なもの
 
-- Node.js 24 以上（開発では 26 を使用。[mise](https://mise.jdx.dev/) を使っていれば `mise.toml` に従って切り替わります）
+- Node.js 26 以上（[mise](https://mise.jdx.dev/) を使っていれば `mise.toml` に従って切り替わります）
 
 ## ローカルで動かす
 
