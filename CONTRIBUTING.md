@@ -14,7 +14,7 @@ ON-AIRDO マップに関心を持っていただき、ありがとうござい�
 
 ## 開発の準備
 
-[README.md](README.md) の「ローカルで動かす」のとおりに、`npm install` と `npm run dev` で動かせます。Node.js 24 以上が必要です。
+[README.md](README.md) の「ローカルで動かす」のとおりに、`npm install` と `npm run dev` で動かせます。Node.js 26 以上が必要です。
 
 ## プルリクエストの前に
 
