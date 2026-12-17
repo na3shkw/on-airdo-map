@@ -3836,5 +3836,38 @@
     "rss": [
       "ホルモン･焼肉 キムチ（札幌市）"
     ]
+  },
+  {
+    "id": "jnwsymvlpl",
+    "name": "ファームイントント",
+    "region": "美深町",
+    "url": "https://matsuyama-farm.com/?page_id=24",
+    "coords": null,
+    "categories": [],
+    "rss": [
+      "ファームイントント（美深町）"
+    ]
+  },
+  {
+    "id": "deoqezi563",
+    "name": "きのこ王国",
+    "region": "伊達市・仁木町",
+    "url": "https://www.kinoko-oukoku.com/",
+    "coords": null,
+    "categories": [],
+    "rss": [
+      "きのこ王国（伊達市・仁木町）"
+    ]
+  },
+  {
+    "id": "vkgxtfwn82",
+    "name": "Tarumaeシュークリーム",
+    "region": "千歳市",
+    "url": "https://www.mizunouta.com/facilities/lab/",
+    "coords": null,
+    "categories": [],
+    "rss": [
+      "Tarumaeシュークリーム（千歳市）"
+    ]
   }
 ]
