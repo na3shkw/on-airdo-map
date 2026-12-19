@@ -20,6 +20,14 @@ const ogImage = new URL(`${import.meta.env.BASE_URL}og.jpg`, Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- 画面の色の設定（src/lib/colorScheme.ts）を、描画が始まる前に反映する -->
+    <script is:inline>
+      try {
+        const setting = localStorage.getItem('color-scheme');
+        if (setting === 'light' || setting === 'dark') document.querySelector('meta[name="color-scheme"]').content = setting;
+      } catch {}
+    </script>
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}

@@ -2,6 +2,7 @@ import { useRef } from 'preact/hooks';
 import { CONTACT_EMAIL, PODCAST_NAME, PODCAST_URL, REPO_URL, SITE_NAME, SITE_NOTICE } from '../config';
 import type { Airport } from '../lib/data';
 import { Icon } from './Icons';
+import SchemeChoice from './SchemeChoice';
 
 // 「このサイトについて」。ネイティブの<dialog>をモーダルで開く
 export default function About({ airports }: { airports: Airport[] }) {
@@ -61,6 +62,8 @@ export default function About({ airports }: { airports: Airport[] }) {
         </ul>
 
         <p class="sub">掲載内容は収録時点のものです。お出かけの際は各施設の最新情報をご確認ください。</p>
+        <h3 id="scheme-title">画面の色</h3>
+        <SchemeChoice />
         <h3>出典・ライセンス</h3>
         <p class="sub">
           一部の場所の座標は、<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">
