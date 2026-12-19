@@ -3836,5 +3836,33 @@
     "rss": [
       "ホルモン･焼肉 キムチ（札幌市）"
     ]
+  },
+  {
+    "id": "jnwsymvlpl",
+    "name": "ファームイントント",
+    "region": "美深町",
+    "url": "https://matsuyama-farm.com/?page_id=24",
+    "coords": {
+      "lat": 44.55769,
+      "lng": 142.59424,
+      "source": "manual"
+    },
+    "categories": [],
+    "rss": [
+      "ファームイントント（美深町）"
+    ]
+  },
+  {
+    "id": "a087r3tj5j",
+    "name": "水の謌 パティシエラボ",
+    "region": "千歳市",
+    "url": null,
+    "coords": {
+      "lat": 42.7737,
+      "lng": 141.40376,
+      "source": "manual"
+    },
+    "categories": [],
+    "rss": []
   }
 ]

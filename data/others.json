@@ -388,11 +388,12 @@
   {
     "id": "7h8wmmiqwn",
     "name": "きのこ王国",
-    "region": null,
+    "region": "伊達市・仁木町",
     "url": "https://www.kinoko-oukoku.com/",
     "categories": [],
     "rss": [
-      "きのこ王国"
+      "きのこ王国",
+      "きのこ王国（伊達市・仁木町）"
     ]
   },
   {
@@ -1020,6 +1021,17 @@
     "categories": [],
     "rss": [
       "カルビー「じゃがいも道」（ 「ほたて醤油味」は新千歳空港にあるカルビー直営店『カルビープラス』限定です）"
+    ]
+  },
+  {
+    "id": "vkgxtfwn82",
+    "name": "水の謌 パティシエラボの「Tarumaeシュークリーム」",
+    "region": "千歳市",
+    "url": "https://www.mizunouta.com/facilities/lab/",
+    "categories": [],
+    "spotId": "a087r3tj5j",
+    "rss": [
+      "Tarumaeシュークリーム（千歳市）"
     ]
   }
 ]
