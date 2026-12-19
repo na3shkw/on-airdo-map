@@ -388,7 +388,7 @@
   {
     "id": "7h8wmmiqwn",
     "name": "きのこ王国",
-    "region": null,
+    "region": "伊達市・仁木町",
     "url": "https://www.kinoko-oukoku.com/",
     "categories": [],
     "rss": [
@@ -1033,13 +1033,5 @@
     "rss": [
       "Tarumaeシュークリーム（千歳市）"
     ]
-  },
-  {
-    "id": "pthqh8omnc",
-    "name": "えりも町の気候",
-    "region": "えりも町",
-    "url": null,
-    "categories": [],
-    "rss": []
   }
 ]

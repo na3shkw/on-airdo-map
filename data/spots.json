@@ -3842,7 +3842,11 @@
     "name": "ファームイントント",
     "region": "美深町",
     "url": "https://matsuyama-farm.com/?page_id=24",
-    "coords": null,
+    "coords": {
+      "lat": 44.55769,
+      "lng": 142.59424,
+      "source": "manual"
+    },
     "categories": [],
     "rss": [
       "ファームイントント（美深町）"
@@ -3853,7 +3857,11 @@
     "name": "水の謌 パティシエラボ",
     "region": "千歳市",
     "url": null,
-    "coords": null,
+    "coords": {
+      "lat": 42.7737,
+      "lng": 141.40376,
+      "source": "manual"
+    },
     "categories": [],
     "rss": []
   }
