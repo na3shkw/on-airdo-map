@@ -48,6 +48,7 @@ npm run data:fetch -- --text
 |---|---|---|
 | `SITE_URL` | 公開先の URL（例：`https://example.com`）。OGP・canonical・サイトマップの絶対 URL に使う。公開時は必ず指定する | `http://localhost:4321` |
 | `PUBLIC_MAP_STYLE_URL` | 地図のスタイルの URL | OpenFreeMap の Liberty スタイル |
+| `PUBLIC_MAP_STYLE_URL_DARK` | ダークモードで使う地図のスタイルの URL | OpenFreeMap の Dark スタイル（`PUBLIC_MAP_STYLE_URL` を設定したときはそれと同じ） |
 | `PUBLIC_CONTACT_EMAIL` | 問い合わせ先のメールアドレス | 未設定なら表示しない |
 
 地図のスタイルを差し替える場合は、ピンのラベルに使うフォント（[src/config.ts](src/config.ts) の `MAP_LABEL_FONT`）を、そのスタイルが提供しているものに合わせてください。
