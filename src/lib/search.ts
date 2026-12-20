@@ -41,12 +41,21 @@ const MAX_SPOTS = 8;
 const MAX_EPISODES = 6;
 const LATEST_EPISODES = 5;
 
+// エピソード番号として処理する検索語句の正規表現
+const EPISODE_NUMBER_PATTERN = /^(?:#|第)?\s*(\d+)\s*回?$/;
+
+function parseEpisodeNumber(query: string): number | undefined {
+  const match = EPISODE_NUMBER_PATTERN.exec(query.normalize('NFKC').toLowerCase().trim());
+  return match ? Number(match[1]) : undefined;
+}
+
 export function search(index: SearchIndex, query: string): SearchResult {
   const terms = query.split(/\s+/).map(normalize).filter(Boolean);
   // 入力が空のときは最新のエピソードを出す
   if (!terms.length) {
     return { spots: [], episodes: index.episodes.slice(0, LATEST_EPISODES).map((e) => e.episode) };
   }
+  const number = parseEpisodeNumber(query);
   const matches = (text: string) => terms.every((term) => text.includes(term));
   return {
     // 名前の先頭で一致するものを先に、次にピンの優先順位の順
@@ -58,8 +67,10 @@ export function search(index: SearchIndex, query: string): SearchResult {
       )
       .slice(0, MAX_SPOTS)
       .map((s) => s.spot),
+    // 番号が一致する回を優先し、続けてタイトルや紹介されたものの名前で一致した回
     episodes: index.episodes
-      .filter((e) => matches(e.text))
+      .filter((e) => e.episode.number === number || matches(e.text))
+      .sort((a, b) => Number(b.episode.number === number) - Number(a.episode.number === number))
       .slice(0, MAX_EPISODES)
       .map((e) => e.episode),
   };
