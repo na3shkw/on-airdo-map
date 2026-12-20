@@ -2,12 +2,25 @@
   --gap: 0.75rem;
   --panel-w: 24rem;
   --peek: 6.75rem; /* ボトムシートが「少しだけ見える」ときの高さ */
-  --surface: #fff;
-  --text: #1f2933;
-  --text-sub: #52606d;
-  --line: #e4e7eb;
-  --accent: #1971c2;
-  --accent-bg: #e7f5ff;
+  /* 色はライト・ダークの順 */
+  --surface: light-dark(#fff, #1f2933);
+  --text: light-dark(#1f2933, #e4e7eb);
+  --text-sub: light-dark(#52606d, #9aa5b1);
+  --line: light-dark(#e4e7eb, #3e4c59);
+  --border: #7b8794;
+  --accent: light-dark(#1971c2, #74c0fc);
+  --accent-bg: light-dark(#e7f5ff, #1c3d5a);
+  --accent-text: light-dark(#1864ab, #a5d8ff);
+  --on-accent: light-dark(#fff, #102a43);
+  --episode-bg: light-dark(#fff4e6, #4a2c0c);
+  --episode-text: light-dark(#9c4a04, #ffc078);
+  --note-bg: light-dark(#fff9db, #3d3714);
+  /* 地図のピンと空港の色。src/components/MapView.tsxのPALETTEと合わせる */
+  --pin: light-dark(#1971c2, #3a73ad);
+  --pin-fill: light-dark(#fff, #e4e7eb);
+  --airport: light-dark(#1c3d5a, #2f5578);
+  --airport-off: light-dark(#6c757d, #9aa5b1);
+  --airport-off-fill: light-dark(#fff, #323f4b);
   --shadow: 0 1px 4px rgb(0 0 0 / 0.3);
   --sheet-shadow: 0 -1px 6px rgb(0 0 0 / 0.25);
   --target-size: 24px;
@@ -17,11 +30,19 @@
   --top-inset: max(var(--gap), env(safe-area-inset-top, 0px));
   /* 検索バーの下端より少し下。パネルの中身とボトムシートはここから始まる */
   --below-topbar: calc(var(--top-inset) + var(--topbar-h, 6.75rem) + var(--gap));
-  color-scheme: light;
+  /* 端末の設定に合わせる。サイト内で選んだ設定（src/lib/colorScheme.ts）はmetaに入るので、それを優先する */
+  color-scheme: light dark;
   --font: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
   font-family: var(--font);
   line-height: 1.5;
   color: var(--text);
+
+  &:has(> head > meta[name='color-scheme'][content='light']) {
+    color-scheme: light;
+  }
+  &:has(> head > meta[name='color-scheme'][content='dark']) {
+    color-scheme: dark;
+  }
 }
 
 /* タッチ操作では操作対象を大きくする */
@@ -93,7 +114,8 @@ a {
   border: 0;
   border-radius: 50%;
   background: none;
-  color: var(--text-sub);
+  /* ボタンのアイコンは、地図の右下のボタンも含めて通常の文字色にそろえる */
+  color: var(--text);
   cursor: pointer;
 }
 
@@ -145,7 +167,7 @@ a.link-row .icon:last-child:not(:first-child) {
   border-radius: 0.5rem;
   background: var(--accent);
   font: inherit;
-  color: #fff;
+  color: var(--on-accent);
   cursor: pointer;
 }
 
@@ -174,14 +196,69 @@ a.link-row .icon:last-child:not(:first-child) {
   padding-inline-start: env(safe-area-inset-left, 0px);
 }
 
+/*
+ * 右下のボタン（拡大・縮小、出典）は縦に並べ、隙間はgapでそろえる。
+ * MapLibreはボタンごとに余白を付けて浮かせているので、それを外す
+ */
 .map .maplibregl-ctrl-bottom-right {
-  padding-inline-end: env(safe-area-inset-right, 0px);
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 10px;
+  padding-inline-end: calc(10px + env(safe-area-inset-right, 0px));
+  padding-block-end: calc(10px + env(safe-area-inset-bottom, 0px));
 }
 
-/* ズームボタン。角丸と影を検索バーなど他の浮いている部品に合わせる */
+.map .maplibregl-ctrl-bottom-right .maplibregl-ctrl {
+  float: none;
+  margin: 0;
+}
+
+/* ズームボタン。角丸と影と背景を、検索バーなど地図に重ねたほかの要素に合わせる */
 .map .maplibregl-ctrl-group {
   border-radius: 0.5rem;
+  background: var(--surface);
   box-shadow: var(--shadow);
+}
+
+.map .maplibregl-ctrl-group button + button {
+  border-block-start-color: var(--line);
+}
+
+/* 地図のボタン。出典の「©」はbuttonではなくsummaryなので、クラスで含める */
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button) {
+  color: var(--text);
+}
+
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button):not(:disabled):hover {
+  background-color: var(--line);
+}
+
+/*
+ * 拡大・縮小のアイコン。MapLibreのアイコンは色が固定の画像なので消し、＋と−を擬似要素で作って文字色にする。
+ * MapLibreのセレクターと詳細度が同じだとCSSの読み込み順によっては画像が残るので、ボタンのクラスまで指定する
+ */
+.map .maplibregl-ctrl button:is(.maplibregl-ctrl-zoom-in, .maplibregl-ctrl-zoom-out) .maplibregl-ctrl-icon {
+  position: relative;
+  background: none;
+}
+
+.map .maplibregl-ctrl button:is(.maplibregl-ctrl-zoom-in, .maplibregl-ctrl-zoom-out) .maplibregl-ctrl-icon::before,
+.map .maplibregl-ctrl button.maplibregl-ctrl-zoom-in .maplibregl-ctrl-icon::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  inline-size: 0.75rem;
+  block-size: 2px;
+  border-radius: 1px;
+  background: currentColor;
+  /* 強制カラーモードでも背景色を消さず、文字色にする */
+  forced-color-adjust: none;
+}
+
+.map .maplibregl-ctrl button.maplibregl-ctrl-zoom-in .maplibregl-ctrl-icon::after {
+  rotate: 90deg;
 }
 
 .map .maplibregl-ctrl-group button {
@@ -196,6 +273,19 @@ a.link-row .icon:last-child:not(:first-child) {
 
 .map .maplibregl-ctrl-group button:last-child {
   border-radius: 0 0 0.5rem 0.5rem;
+}
+
+/*
+ * フォーカスの枠はキーボード操作のときだけ出す。
+ * MapLibreはクリックでも影の枠を出し、その枠は強制カラーモードで消えるので、outlineにする
+ */
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button):focus {
+  box-shadow: none;
+}
+
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /*
@@ -218,7 +308,8 @@ a.link-row .icon:last-child:not(:first-child) {
   box-sizing: border-box;
   min-block-size: var(--map-button);
   padding: 0 var(--map-button) 0 0;
-  border-radius: calc(var(--map-button) / 2);
+  /* 角丸は上に並ぶ拡大・縮小などのボタンに合わせる */
+  border-radius: 0.5rem;
   background: var(--surface);
   color: var(--text-sub);
   box-shadow: var(--shadow);
@@ -227,14 +318,13 @@ a.link-row .icon:last-child:not(:first-child) {
 .map .maplibregl-ctrl-attrib.maplibregl-compact-show {
   /* 1行目の文字を「©」ボタンの高さの中央にそろえる */
   padding: calc((var(--map-button) - 1.125rem) / 2) var(--map-button) calc((var(--map-button) - 1.125rem) / 2) 0.75rem;
-  border-radius: 0.75rem;
 }
 
-/* ヘッダーの「i」（このサイトについて）と区別できるよう、アイコンは「©」にする。色はヘッダーのボタンに合わせる */
+/* ヘッダーの「i」（このサイトについて）と区別できるよう、アイコンは「©」にする。色は上に並ぶ拡大・縮小などのボタンに合わせる */
 .map .maplibregl-ctrl-attrib-button {
   inline-size: var(--map-button);
   block-size: var(--map-button);
-  border-radius: 50%;
+  border-radius: 0.5rem;
   background: none;
 }
 
@@ -245,28 +335,12 @@ a.link-row .icon:last-child:not(:first-child) {
   margin: auto;
   inline-size: 1.25rem;
   block-size: 1.25rem;
-  background: var(--text-sub);
+  background: currentColor;
+  /* 強制カラーモードでもマスクしたアイコンを消さず、文字色にする */
+  forced-color-adjust: none;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M14.5 9.5A3.5 3.5 0 1 0 14.5 14.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
-@media (hover: hover) {
-  .map .maplibregl-ctrl-attrib-button:hover {
-    background: var(--line);
-  }
-}
-
-/* MapLibreはクリックでもフォーカスの枠を出すので、キーボード操作のときだけにする */
-.map .maplibregl-ctrl-attrib-button:focus:not(:focus-visible) {
-  box-shadow: none;
-}
-
-/* 強制カラーモードでは背景のマスクが見えなくなるので、文字色で塗る */
-@media (forced-colors: active) {
-  .map .maplibregl-ctrl-attrib-button::before {
-    forced-color-adjust: none;
-    background: ButtonText;
-  }
-}
 
 /* ---- 左上に浮かせる検索バー ---- */
 
@@ -298,7 +372,7 @@ a.link-row .icon:last-child:not(:first-child) {
   border-radius: 1rem;
   background: var(--accent-bg);
   font-size: 0.6875rem;
-  color: #1864ab;
+  color: var(--accent-text);
   white-space: nowrap;
 }
 
@@ -309,8 +383,12 @@ a.link-row .icon:last-child:not(:first-child) {
 .search {
   position: relative;
   display: flex;
-  border: 1px solid #7b8794;
+  border: 1px solid var(--border);
   border-radius: 0.5rem;
+}
+
+.search .icon-button {
+  color: var(--text-sub);
 }
 
 .search input {
@@ -531,12 +609,12 @@ a.link-row .icon:last-child:not(:first-child) {
 
 .panel-kind-spot {
   background: var(--accent-bg);
-  color: #1864ab;
+  color: var(--accent-text);
 }
 
 .panel-kind-episode {
-  background: #fff4e6;
-  color: #9c4a04;
+  background: var(--episode-bg);
+  color: var(--episode-text);
 }
 
 .panel h2 {
@@ -568,7 +646,7 @@ a.link-row .icon:last-child:not(:first-child) {
   margin: 0.5rem 0 0;
   padding: 0.25rem 0.5rem;
   border-radius: 0.375rem;
-  background: #fff9db;
+  background: var(--note-bg);
   font-size: 0.8125rem;
 }
 
@@ -684,6 +762,7 @@ a.link-row .icon:last-child:not(:first-child) {
   padding: 1.25rem;
   border: 0;
   border-radius: 0.75rem;
+  background: var(--surface);
   color: inherit;
   box-shadow: var(--shadow);
 }
@@ -706,6 +785,83 @@ a.link-row .icon:last-child:not(:first-child) {
 .about :is(p, li) {
   word-break: normal;
   text-wrap: pretty;
+}
+
+/* 画面の色の選択。3つの選択肢をセグメントボタンとして横に並べ、選択中のものに色を付ける */
+.scheme {
+  display: flex;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.scheme label {
+  position: relative;
+  display: inline-flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-block-size: max(2.25rem, var(--target-size));
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--border);
+  font-size: 0.875rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* 隣どうしの枠線を重ねて1本にする */
+.scheme label + label {
+  margin-inline-start: -1px;
+}
+
+.scheme label:first-of-type {
+  border-start-start-radius: 0.5rem;
+  border-end-start-radius: 0.5rem;
+}
+
+.scheme label:last-of-type {
+  border-start-end-radius: 0.5rem;
+  border-end-end-radius: 0.5rem;
+}
+
+/*
+ * 太陽のアイコンは細い線が多く軽く見えるので、数値上は中央でも中身が右に寄って見える。
+ * 右の余白を少し広げて、中身を2pxほど左へずらす
+ */
+.scheme label[data-scheme='light'] {
+  padding-inline-end: calc(0.5rem + 4px);
+}
+
+.scheme label:hover {
+  background: var(--line);
+}
+
+/* 選んでいるもの。色だけでなく太字でも示す */
+.scheme label:has(:checked) {
+  z-index: 1;
+  border-color: var(--accent);
+  background: var(--accent-bg);
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.scheme label:has(:focus-visible) {
+  z-index: 2;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ラジオボタンの丸は隠し、ラベル全体を押せるようにする。キーボード操作と読み上げはそのまま使える */
+.scheme input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scheme .icon {
+  inline-size: 1rem;
+  block-size: 1rem;
 }
 
 .about form {
@@ -744,24 +900,25 @@ a.link-row .icon:last-child:not(:first-child) {
 }
 
 .legend-pin {
-  background: radial-gradient(circle, #fff 0 30%, var(--accent) 32%);
+  background: radial-gradient(circle, var(--pin-fill) 0 30%, var(--pin) 32%);
 }
 
 .legend-airport-airdo {
-  background: #1c3d5a;
-  color: #fff;
+  background: var(--airport);
+  color: var(--pin-fill);
 }
 
 .legend-airport {
-  border: 1.5px solid #6c757d;
-  color: #6c757d;
+  border: 1.5px solid var(--airport-off);
+  background: var(--airport-off-fill);
+  color: var(--airport-off);
 }
 
 /* 地図と同じく、ピンの色の輪で囲む */
 .legend-airport-spot {
   box-shadow:
-    0 0 0 2px #fff,
-    0 0 0 4px var(--accent);
+    0 0 0 2px var(--pin-fill),
+    0 0 0 4px var(--pin);
 }
 
 /* ---- 404 ---- */
