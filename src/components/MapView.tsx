@@ -231,9 +231,10 @@ function applyColors(map: MapLibreMap, palette: Palette) {
   }
 }
 
-// 地図のスタイルを切り替えるとき、ピンのデータとレイヤー（絞り込みや濃さを含む）を新しいスタイルへ引き継ぐ
+// 地図のスタイルを切り替えるとき、ピンのデータとレイヤー（絞り込みや濃さを含む）を新しいスタイルへ引き継ぐ。
+// 最初の読み込み中に切り替わったときはまだピンがないので、そのまま返す（style.loadでaddSpotLayersが作る）
 function keepSpotLayers(prev: StyleSpecification | undefined, next: StyleSpecification): StyleSpecification {
-  if (!prev) return next;
+  if (!prev?.sources.spots || !prev.sources.airports) return next;
   return {
     ...next,
     sources: { ...next.sources, spots: prev.sources.spots, airports: prev.sources.airports },
