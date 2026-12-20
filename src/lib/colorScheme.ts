@@ -14,7 +14,7 @@ function parse(value: string | null): SchemeSetting {
   return value === 'light' || value === 'dark' ? value : null;
 }
 
-/** 保存されている設定。保存できない環境ではいま画面に当たっている設定 */
+/** 保存されている設定。保存できない環境では現在のmetaの設定 */
 export function readSetting(): SchemeSetting {
   try {
     return parse(localStorage.getItem(KEY));

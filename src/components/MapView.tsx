@@ -52,7 +52,7 @@ function boundsOf(ids: string[], spots: Spot[]): { bounds: [[number, number], [n
 }
 
 // ピンと空港のアイコンの色（fillは縁取りや中の点・飛行機の白）と、名前の文字色（textとhalo）。
-// 暗い地図では、鮮やかな色だとぎらつくので、明るさはほぼそのままで彩度を落とす。
+// 暗い地図では彩度の高い色が目立ちすぎるので、明度はほぼそのままで彩度を落とす。
 // 凡例の色（src/styles/global.cssの--pinなど）と合わせること
 const PALETTE = {
   light: {
@@ -189,7 +189,7 @@ function localizeLabels(map: MapLibreMap) {
   }
 }
 
-// ピンの画像。地図のスタイルを切り替えると消えるので、そのたびに地図の明暗に合わせて登録し直す
+// ピンのアイコン画像。地図のスタイルを切り替えると消えるので、そのたびに地図の明暗に合わせて登録し直す
 function addImages(map: MapLibreMap, palette: Palette) {
   // 画像名は、地図のスタイルが持っている画像と重ならないようapp-を付ける
   const images: [string, ImageData][] = [

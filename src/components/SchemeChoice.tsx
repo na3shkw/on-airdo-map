@@ -10,7 +10,7 @@ const OPTIONS: [SchemeSetting, string, IconName][] = [
 
 // 画面の色（ライト・ダーク）の選択。「このサイトについて」の中に、3つの選択肢を横に並べる
 export default function SchemeChoice() {
-  // サーバーで描くときは設定を読めないので、読み込み後に合わせる
+  // サーバーサイドレンダリングでは設定を読めないので、読み込み後に反映する
   const [setting, setSetting] = useState<SchemeSetting>(null);
   useEffect(() => {
     const sync = () => setSetting(readSetting());

@@ -2,7 +2,7 @@
   --gap: 0.75rem;
   --panel-w: 24rem;
   --peek: 6.75rem; /* ボトムシートが「少しだけ見える」ときの高さ */
-  /* 色はライト・ダークの順。OSの設定に合わせて切り替わる */
+  /* 色はライト・ダークの順 */
   --surface: light-dark(#fff, #1f2933);
   --text: light-dark(#1f2933, #e4e7eb);
   --text-sub: light-dark(#52606d, #9aa5b1);
@@ -214,7 +214,7 @@ a.link-row .icon:last-child:not(:first-child) {
   margin: 0;
 }
 
-/* ズームボタン。角丸と影と背景を検索バーなど他の浮いている部品に合わせる */
+/* ズームボタン。角丸と影と背景を、検索バーなど地図に重ねたほかの要素に合わせる */
 .map .maplibregl-ctrl-group {
   border-radius: 0.5rem;
   background: var(--surface);
@@ -225,29 +225,40 @@ a.link-row .icon:last-child:not(:first-child) {
   border-block-start-color: var(--line);
 }
 
-.map .maplibregl-ctrl button:not(:disabled):hover {
+/* 地図のボタン。出典の「©」はbuttonではなくsummaryなので、クラスで含める */
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button) {
+  color: var(--text);
+}
+
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button):not(:disabled):hover {
   background-color: var(--line);
 }
 
-/* ボタンの絵。MapLibreの画像は色が決まっているので、形だけ借りて文字色で塗る */
-.map .maplibregl-ctrl button .maplibregl-ctrl-icon {
-  background: var(--text);
-  mask: center / 1.25rem no-repeat;
+/*
+ * 拡大・縮小のアイコン。MapLibreのアイコンは色が固定の画像なので消し、＋と−を擬似要素で作って文字色にする。
+ * MapLibreのセレクターと詳細度が同じだとCSSの読み込み順によっては画像が残るので、ボタンのクラスまで指定する
+ */
+.map .maplibregl-ctrl button:is(.maplibregl-ctrl-zoom-in, .maplibregl-ctrl-zoom-out) .maplibregl-ctrl-icon {
+  position: relative;
+  background: none;
 }
 
-.map .maplibregl-ctrl button.maplibregl-ctrl-zoom-in .maplibregl-ctrl-icon {
-  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");
+.map .maplibregl-ctrl button:is(.maplibregl-ctrl-zoom-in, .maplibregl-ctrl-zoom-out) .maplibregl-ctrl-icon::before,
+.map .maplibregl-ctrl button.maplibregl-ctrl-zoom-in .maplibregl-ctrl-icon::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  inline-size: 0.75rem;
+  block-size: 2px;
+  border-radius: 1px;
+  background: currentColor;
+  /* 強制カラーモードでも背景色を消さず、文字色にする */
+  forced-color-adjust: none;
 }
 
-.map .maplibregl-ctrl button.maplibregl-ctrl-zoom-out .maplibregl-ctrl-icon {
-  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M5 12h14'/%3E%3C/svg%3E");
-}
-
-@media (forced-colors: active) {
-  .map .maplibregl-ctrl button .maplibregl-ctrl-icon {
-    forced-color-adjust: none;
-    background: ButtonText;
-  }
+.map .maplibregl-ctrl button.maplibregl-ctrl-zoom-in .maplibregl-ctrl-icon::after {
+  rotate: 90deg;
 }
 
 .map .maplibregl-ctrl-group button {
@@ -264,11 +275,17 @@ a.link-row .icon:last-child:not(:first-child) {
   border-radius: 0 0 0.5rem 0.5rem;
 }
 
-/* キーボード操作のときのフォーカスの枠。MapLibreの影の枠は強制カラーモードで消えるので、outlineにする */
-.map .maplibregl-ctrl button:focus:focus-visible {
+/*
+ * フォーカスの枠はキーボード操作のときだけ出す。
+ * MapLibreはクリックでも影の枠を出し、その枠は強制カラーモードで消えるので、outlineにする
+ */
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button):focus {
+  box-shadow: none;
+}
+
+.map .maplibregl-ctrl :is(button, .maplibregl-ctrl-attrib-button):focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
-  box-shadow: none;
 }
 
 /*
@@ -318,28 +335,12 @@ a.link-row .icon:last-child:not(:first-child) {
   margin: auto;
   inline-size: 1.25rem;
   block-size: 1.25rem;
-  background: var(--text);
+  background: currentColor;
+  /* 強制カラーモードでもマスクしたアイコンを消さず、文字色にする */
+  forced-color-adjust: none;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M14.5 9.5A3.5 3.5 0 1 0 14.5 14.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
-@media (hover: hover) {
-  .map .maplibregl-ctrl-attrib-button:hover {
-    background: var(--line);
-  }
-}
-
-/* MapLibreはクリックでもフォーカスの枠を出すので、キーボード操作のときだけにする */
-.map .maplibregl-ctrl-attrib-button:focus:not(:focus-visible) {
-  box-shadow: none;
-}
-
-/* 強制カラーモードでは背景のマスクが見えなくなるので、文字色で塗る */
-@media (forced-colors: active) {
-  .map .maplibregl-ctrl-attrib-button::before {
-    forced-color-adjust: none;
-    background: ButtonText;
-  }
-}
 
 /* ---- 左上に浮かせる検索バー ---- */
 
@@ -786,7 +787,7 @@ a.link-row .icon:last-child:not(:first-child) {
   text-wrap: pretty;
 }
 
-/* 画面の色の選択。3つの選択肢を1つのボタンの列のように横に並べ、選んだものを塗る */
+/* 画面の色の選択。3つの選択肢をセグメントボタンとして横に並べ、選択中のものに色を付ける */
 .scheme {
   display: flex;
   margin: 0.5rem 0 0;
