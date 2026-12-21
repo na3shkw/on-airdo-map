@@ -1,0 +1,72 @@
+name: Dependabot allowScripts
+
+# Dependabot が上げたパッケージが allowScripts に版つきで載っているとき、
+# その版をロックファイルに合わせて PR に追加コミットする。
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "**/package-lock.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dependabot-allow-scripts-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  update:
+    # Dependabot が push したときだけ動く。このジョブ自身の push では動かない
+    if: github.actor == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.head_ref }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: mise.toml
+
+      - name: allowScripts の版をロックファイルに合わせる
+        id: sync
+        run: |
+          for dir in . worker; do
+            (
+              cd "$dir"
+              [ "$(npm pkg get allowScripts)" = "{}" ] && exit 0
+              npm ci --ignore-scripts --no-audit --no-fund
+              # allowScripts に版つきで載っているパッケージのうち、版が変わったものだけ承認し直す
+              names=$(npm install-scripts ls --json | jq -r --argjson allow "$(npm pkg get allowScripts)" \
+                '.allowScripts[].name | select(. as $n | $allow | keys | any(startswith($n + "@")))')
+              [ -z "$names" ] || npm approve-scripts $names
+            )
+          done
+          git diff --quiet || echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # GITHUB_TOKEN の push では CI が動かないので、App のトークンで push する
+      - uses: actions/create-github-app-token@v3.4.0
+        if: steps.sync.outputs.changed
+        id: app
+        with:
+          client-id: ${{ vars.INGEST_APP_CLIENT_ID }}
+          private-key: ${{ secrets.INGEST_APP_PRIVATE_KEY }}
+
+      - name: PR に追加コミットする
+        if: steps.sync.outputs.changed
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          APP_SLUG: ${{ steps.app.outputs.app-slug }}
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          bot="${APP_SLUG}[bot]"
+          git config user.name "$bot"
+          git config user.email "$(gh api "/users/$bot" --jq .id)+$bot@users.noreply.github.com"
+          git commit -am "allowScripts の版をロックファイルに合わせる"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${BRANCH}"
