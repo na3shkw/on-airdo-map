@@ -1,15 +1,14 @@
 name: Dependabot allowScripts
 
-# Dependabot が上げたパッケージが allowScripts に版つきで載っているとき、
-# その版をロックファイルに合わせて PR に追加コミットする。
+# Dependabot が更新したパッケージが allowScripts にバージョン付きで記載されているとき、
+# そのバージョンをロックファイルに合わせて PR に追加コミットする。
 on:
   pull_request:
     types: [opened, synchronize, reopened]
     paths:
       - "**/package-lock.json"
 
-permissions:
-  contents: read
+permissions: {}
 
 concurrency:
   group: dependabot-allow-scripts-${{ github.event.pull_request.number }}
@@ -17,10 +16,11 @@ concurrency:
 
 jobs:
   update:
-    # Dependabot が push したときだけ動く。このジョブ自身の push では動かない
-    if: github.actor == 'dependabot[bot]'
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
     defaults:
       run:
         shell: bash
@@ -28,45 +28,40 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           ref: ${{ github.head_ref }}
-          persist-credentials: false
 
       - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: mise.toml
 
-      - name: allowScripts の版をロックファイルに合わせる
-        id: sync
+      - name: allowScripts のバージョンをロックファイルに合わせる
         run: |
+          # install script が未承認のパッケージのうち、allowScripts にバージョン付きで記載されているもの
+          filter='.allowScripts[].name | select(. as $name | $allow | keys | any(startswith($name + "@")))'
+
           for dir in . worker; do
-            (
-              cd "$dir"
-              [ "$(npm pkg get allowScripts)" = "{}" ] && exit 0
-              npm ci --ignore-scripts --no-audit --no-fund
-              # allowScripts に版つきで載っているパッケージのうち、版が変わったものだけ承認し直す
-              names=$(npm install-scripts ls --json | jq -r --argjson allow "$(npm pkg get allowScripts)" \
-                '.allowScripts[].name | select(. as $n | $allow | keys | any(startswith($n + "@")))')
-              [ -z "$names" ] || npm approve-scripts $names
-            )
+            cd "$GITHUB_WORKSPACE/$dir"
+            allow=$(npm pkg get allowScripts)
+            if [ "$allow" = "{}" ]; then
+              continue
+            fi
+
+            npm ci --ignore-scripts --no-audit --no-fund
+            pending=$(npm install-scripts ls --json)
+            names=$(jq -r --argjson allow "$allow" "$filter" <<< "$pending")
+            if [ -n "$names" ]; then
+              # 記載済みのエントリが、インストールされたバージョンに書き換わる
+              npm approve-scripts $names
+            fi
           done
-          git diff --quiet || echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      # GITHUB_TOKEN の push では CI が動かないので、App のトークンで push する
-      - uses: actions/create-github-app-token@v3.4.0
-        if: steps.sync.outputs.changed
-        id: app
-        with:
-          client-id: ${{ vars.INGEST_APP_CLIENT_ID }}
-          private-key: ${{ secrets.INGEST_APP_PRIVATE_KEY }}
-
+      # GITHUB_TOKEN の push で動く CI は、PR の画面で承認すると実行される
       - name: PR に追加コミットする
-        if: steps.sync.outputs.changed
-        env:
-          GH_TOKEN: ${{ steps.app.outputs.token }}
-          APP_SLUG: ${{ steps.app.outputs.app-slug }}
-          BRANCH: ${{ github.head_ref }}
         run: |
-          bot="${APP_SLUG}[bot]"
-          git config user.name "$bot"
-          git config user.email "$(gh api "/users/$bot" --jq .id)+$bot@users.noreply.github.com"
-          git commit -am "allowScripts の版をロックファイルに合わせる"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${BRANCH}"
+          if git diff --quiet; then
+            echo "allowScripts はロックファイルと一致している"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am "allowScripts のバージョンをロックファイルに合わせる"
+          git push
