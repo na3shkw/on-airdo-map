@@ -24,6 +24,11 @@ jobs:
 
       - uses: $/.github/actions/setup-node-deps
 
+      # allowScripts の整合性を確かめるため、worker の依存もインストールする
+      - uses: $/.github/actions/setup-node-deps
+        with:
+          working-directory: worker
+
       - name: 型チェック
         run: npm run check
 

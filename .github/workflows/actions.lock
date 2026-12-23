@@ -23,6 +23,9 @@ workflows:
         - 'actions/create-github-app-token@v3.4.0'
         - 'actions/github-script@v9.0.0'
         - 'actions/setup-node@v7.2.0'
+    '.github/workflows/sync-dependabot-allow-scripts.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/setup-node@v7.2.0'
     '.github/workflows/transcribe.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
