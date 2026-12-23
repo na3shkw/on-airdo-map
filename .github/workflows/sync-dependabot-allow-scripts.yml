@@ -1,4 +1,4 @@
-name: Dependabot allowScripts
+name: Sync Dependabot allowScripts
 
 # Dependabot が更新したパッケージが allowScripts にバージョン付きで記載されているとき、
 # そのバージョンをロックファイルに合わせて PR に追加コミットする。
@@ -11,11 +11,11 @@ on:
 permissions: {}
 
 concurrency:
-  group: dependabot-allow-scripts-${{ github.event.pull_request.number }}
+  group: sync-dependabot-allow-scripts-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
 jobs:
-  update:
+  sync:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -46,8 +46,7 @@ jobs:
             fi
 
             npm ci --ignore-scripts --no-audit --no-fund
-            pending=$(npm install-scripts ls --json)
-            names=$(jq -r --argjson allow "$allow" "$filter" <<< "$pending")
+            names=$(npm install-scripts ls --json | jq -r --argjson allow "$allow" "$filter")
             if [ -n "$names" ]; then
               # 記載済みのエントリが、インストールされたバージョンに書き換わる
               npm approve-scripts $names

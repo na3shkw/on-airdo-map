@@ -1,5 +1,5 @@
 name: Node のセットアップと依存のインストール
-description: mise.toml の Node をインストールし npm ci を実行する（allowScripts で承認されていない install script があると失敗する）
+description: mise.toml の Node をインストールし npm ci を実行する
 
 inputs:
   working-directory:
