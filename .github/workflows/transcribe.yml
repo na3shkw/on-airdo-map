@@ -78,7 +78,7 @@ jobs:
             core.setOutput('episodes', episodes.join(' '));
             core.setOutput('pr', pr);
 
-      - uses: jdx/mise-action@v5.6.1
+      - uses: jdx/mise-action@v5.6.2
 
       # Python の依存（Colab・Kaggle の CLI を含む）を、文字起こしの前にまとめて入れる
       - name: 依存を入れる
@@ -131,7 +131,7 @@ jobs:
           GOOGLE_CLOUD_QUOTA_PROJECT: ${{ vars.GOOGLE_CLOUD_QUOTA_PROJECT }}
         run: uv run --project transcribe --locked transcribe/upload_drive.py "$TRANSCRIPTS"/*
 
-      - uses: actions/create-github-app-token@v3.4.0
+      - uses: actions/create-github-app-token@v3.5.0
         if: steps.target.outputs.pr != ''
         id: app
         with:
