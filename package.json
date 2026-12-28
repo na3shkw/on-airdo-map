@@ -19,7 +19,7 @@
     "lint:text": "textlint \"**/*.md\""
   },
   "dependencies": {
-    "maplibre-gl": "^6.22.0",
+    "maplibre-gl": "^6.23.0",
     "preact": "^11.3.0"
   },
   "devDependencies": {
